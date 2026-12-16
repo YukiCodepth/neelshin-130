@@ -1,0 +1,243 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+MACRO neelshin_ams_top
+  CLASS BLOCK ;
+  FOREIGN neelshin_ams_top 0.000 0.000 ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 213.120 BY 136.080 ;
+  SYMMETRY X Y ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER TopMetal1 ;
+        RECT 106.280 134.080 108.280 136.080 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER TopMetal1 ;
+        RECT 112.280 134.080 114.280 136.080 ;
+    END
+  END VSS
+  PIN VDDA_1V8
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER TopMetal1 ;
+        RECT 210.780 54.000 212.780 56.000 ;
+    END
+  END VDDA_1V8
+  PIN VREG_1V2
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER TopMetal1 ;
+        RECT 210.780 32.000 212.780 34.000 ;
+    END
+  END VREG_1V2
+  PIN clk_ref_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 17.020 0.400 17.420 ;
+    END
+  END clk_ref_i
+  PIN rst_n_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 50.620 0.400 51.020 ;
+    END
+  END rst_n_i
+  PIN ams_tdc_en_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 84.220 0.400 84.620 ;
+    END
+  END ams_tdc_en_i
+  PIN ams_rosc_en_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 0.000 117.820 0.400 118.220 ;
+    END
+  END ams_rosc_en_i
+  PIN clk_div4_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 87.640 0.000 88.040 0.600 ;
+    END
+  END clk_div4_i
+  PIN ams_ldo_en_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 102.980 0.200 103.580 0.800 ;
+    END
+  END ams_ldo_en_i
+  PIN ams_sens_mux_i
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal3 ;
+        RECT 114.980 0.200 115.580 0.800 ;
+    END
+  END ams_sens_mux_i
+  PIN sens_ain_i
+    DIRECTION INPUT ;
+    USE ANALOG ;
+    PORT
+      LAYER Metal3 ;
+        RECT 212.320 109.700 212.920 110.300 ;
+    END
+  END sens_ain_i
+  PIN vref_test_o
+    DIRECTION OUTPUT ;
+    USE ANALOG ;
+    PORT
+      LAYER Metal3 ;
+        RECT 212.320 74.700 212.920 75.300 ;
+    END
+  END vref_test_o
+  PIN dco_cnt_gray_o[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 5.080 135.680 5.480 136.080 ;
+    END
+  END dco_cnt_gray_o[0]
+  PIN dco_cnt_gray_o[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 10.840 135.680 11.240 136.080 ;
+    END
+  END dco_cnt_gray_o[1]
+  PIN dco_cnt_gray_o[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 16.600 135.680 17.000 136.080 ;
+    END
+  END dco_cnt_gray_o[2]
+  PIN dco_cnt_gray_o[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 22.360 135.680 22.760 136.080 ;
+    END
+  END dco_cnt_gray_o[3]
+  PIN dco_cnt_gray_o[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 28.120 135.680 28.520 136.080 ;
+    END
+  END dco_cnt_gray_o[4]
+  PIN dco_cnt_gray_o[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 33.880 135.680 34.280 136.080 ;
+    END
+  END dco_cnt_gray_o[5]
+  PIN dco_cnt_gray_o[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 39.640 135.680 40.040 136.080 ;
+    END
+  END dco_cnt_gray_o[6]
+  PIN dco_cnt_gray_o[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 45.400 135.680 45.800 136.080 ;
+    END
+  END dco_cnt_gray_o[7]
+  PIN tdc_code_o[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 51.160 135.680 51.560 136.080 ;
+    END
+  END tdc_code_o[0]
+  PIN tdc_code_o[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 56.920 135.680 57.320 136.080 ;
+    END
+  END tdc_code_o[1]
+  PIN tdc_code_o[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 62.680 135.680 63.080 136.080 ;
+    END
+  END tdc_code_o[2]
+  PIN tdc_code_o[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 68.440 135.680 68.840 136.080 ;
+    END
+  END tdc_code_o[3]
+  PIN tdc_code_o[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 74.200 135.680 74.600 136.080 ;
+    END
+  END tdc_code_o[4]
+  PIN rosc_clk_o
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER Metal2 ;
+        RECT 79.960 135.680 80.360 136.080 ;
+    END
+  END rosc_clk_o
+  OBS
+    LAYER Metal1 ;
+      RECT 0.500 0.500 212.620 135.580 ;
+    LAYER Metal2 ;
+      RECT 0.500 0.500 212.620 135.580 ;
+    LAYER Metal3 ;
+      RECT 0.500 0.500 212.620 135.580 ;
+    LAYER Metal4 ;
+      RECT 0.500 0.500 212.620 135.580 ;
+    LAYER Metal5 ;
+      RECT 0.500 0.500 212.620 135.580 ;
+    LAYER TopMetal1 ;
+      RECT 0.500 0.500 212.620 135.580 ;
+  END
+END neelshin_ams_top
+
+END LIBRARY

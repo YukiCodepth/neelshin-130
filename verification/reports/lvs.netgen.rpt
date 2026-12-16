@@ -1,0 +1,922 @@
+
+Circuit 1 cell sg13g2_decap_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_decap_8                  |Circuit 2: sg13g2_decap_8                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_decap_8 and sg13g2_decap_8 are equivalent.
+
+Circuit 1 cell sg13g2_Filler2000 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_Filler2000               |Circuit 2: sg13g2_Filler2000               
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_Filler2000 and sg13g2_Filler2000 are equivalent.
+
+Cell sg13g2_fill_1 (0) disconnected node: VDD
+Cell sg13g2_fill_1 (0) disconnected node: VSS
+Cell sg13g2_fill_1 (1) disconnected node: VDD
+Cell sg13g2_fill_1 (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: sg13g2_fill_1                   |Circuit 2: sg13g2_fill_1                   
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_fill_1 and sg13g2_fill_1 are equivalent.
+
+Circuit 1 cell sg13g2_decap_4 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_decap_4                  |Circuit 2: sg13g2_decap_4                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_decap_4 and sg13g2_decap_4 are equivalent.
+
+Circuit 1 cell sg13g2_Filler400 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_Filler400                |Circuit 2: sg13g2_Filler400                
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_Filler400 and sg13g2_Filler400 are equivalent.
+
+Cell sg13g2_fill_2 (0) disconnected node: VDD
+Cell sg13g2_fill_2 (0) disconnected node: VSS
+Cell sg13g2_fill_2 (1) disconnected node: VDD
+Cell sg13g2_fill_2 (1) disconnected node: VSS
+
+Subcircuit pins:
+Circuit 1: sg13g2_fill_2                   |Circuit 2: sg13g2_fill_2                   
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_fill_2 and sg13g2_fill_2 are equivalent.
+
+Circuit 1 cell sg13g2_Filler4000 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_Filler4000               |Circuit 2: sg13g2_Filler4000               
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_Filler4000 and sg13g2_Filler4000 are equivalent.
+
+Circuit 1 cell sg13g2_dlygate4sd3_1 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_dlygate4sd3_1            |Circuit 2: sg13g2_dlygate4sd3_1            
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_dlygate4sd3_1 and sg13g2_dlygate4sd3_1 are equivalent.
+
+Circuit 1 cell sg13g2_antennanp is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_antennanp                |Circuit 2: sg13g2_antennanp                
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_antennanp and sg13g2_antennanp are equivalent.
+
+Cell sg13g2_ip__bondpad_70x70 (0) disconnected node: pad
+
+Subcircuit pins:
+Circuit 1: sg13g2_ip__bondpad_70x70        |Circuit 2: sg13g2_ip__bondpad_70x70        
+-------------------------------------------|-------------------------------------------
+pad                                        |pad                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_ip__bondpad_70x70 and sg13g2_ip__bondpad_70x70 are equivalent.
+
+Circuit 1 cell sg13g2_Filler200 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_Filler200                |Circuit 2: sg13g2_Filler200                
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_Filler200 and sg13g2_Filler200 are equivalent.
+
+Circuit 1 cell sg13g2_inv_8 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_inv_8                    |Circuit 2: sg13g2_inv_8                    
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_inv_8 and sg13g2_inv_8 are equivalent.
+
+Circuit 1 cell sg13g2_IOPadVss is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadVss                 |Circuit 2: sg13g2_IOPadVss                 
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadVss and sg13g2_IOPadVss are equivalent.
+
+Circuit 1 cell sg13g2_IOPadOut30mA is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadOut30mA             |Circuit 2: sg13g2_IOPadOut30mA             
+-------------------------------------------|-------------------------------------------
+c2p                                        |c2p                                        
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+pad                                        |pad                                        
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadOut30mA and sg13g2_IOPadOut30mA are equivalent.
+
+Circuit 1 cell sg13g2_IOPadAnalog is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadAnalog              |Circuit 2: sg13g2_IOPadAnalog              
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+pad                                        |pad                                        
+padbare                                    |padbare                                    
+padres                                     |padres                                     
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadAnalog and sg13g2_IOPadAnalog are equivalent.
+
+Circuit 1 cell sg13g2_Corner is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_Corner                   |Circuit 2: sg13g2_Corner                   
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_Corner and sg13g2_Corner are equivalent.
+
+Circuit 1 cell sg13g2_IOPadIOVss is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadIOVss               |Circuit 2: sg13g2_IOPadIOVss               
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadIOVss and sg13g2_IOPadIOVss are equivalent.
+
+Circuit 1 cell sg13g2_tiehi is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_tiehi                    |Circuit 2: sg13g2_tiehi                    
+-------------------------------------------|-------------------------------------------
+L_HI                                       |L_HI                                       
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_tiehi and sg13g2_tiehi are equivalent.
+
+Circuit 1 cell sg13g2_IOPadIOVdd is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadIOVdd               |Circuit 2: sg13g2_IOPadIOVdd               
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadIOVdd and sg13g2_IOPadIOVdd are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: sg13g2_ip__jku                  |Circuit 2: sg13g2_ip__jku                  
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_ip__jku and sg13g2_ip__jku are equivalent.
+
+Circuit 1 cell sg13g2_IOPadIn is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadIn                  |Circuit 2: sg13g2_IOPadIn                  
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+p2c                                        |p2c                                        
+pad                                        |pad                                        
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadIn and sg13g2_IOPadIn are equivalent.
+
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[8]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[7]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[8]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[7]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: VSS
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: VDD
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: VDDARRAY
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[9]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[6]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[9]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[6]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[10]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[5]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[10]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[5]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[11]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[4]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[11]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[4]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[12]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[3]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[12]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[3]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[13]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[2]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[13]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[2]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[14]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[1]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[14]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[1]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[15]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DIN[0]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[15]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DOUT[0]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_ADDR[0]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_ADDR[1]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_ADDR[2]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_ADDR[3]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_ADDR[4]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_ADDR[5]
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_CLK
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_REN
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_WEN
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_MEN
+Cell RM_IHPSG13_1P_64x16_c2 (0) disconnected node: A_DLY
+
+Subcircuit pins:
+Circuit 1: RM_IHPSG13_1P_64x16_c2          |Circuit 2: RM_IHPSG13_1P_64x16_c2          
+-------------------------------------------|-------------------------------------------
+A_DIN[8]                                   |A_DIN[8]                                   
+A_DIN[7]                                   |A_DIN[7]                                   
+A_DOUT[8]                                  |A_DOUT[8]                                  
+A_DOUT[7]                                  |A_DOUT[7]                                  
+VSS                                        |\VSS                                       
+VDD                                        |\VDD                                       
+VDDARRAY                                   |\VDDARRAY                                  
+A_DIN[9]                                   |A_DIN[9]                                   
+A_DIN[6]                                   |A_DIN[6]                                   
+A_DOUT[9]                                  |A_DOUT[9]                                  
+A_DOUT[6]                                  |A_DOUT[6]                                  
+A_DIN[10]                                  |A_DIN[10]                                  
+A_DIN[5]                                   |A_DIN[5]                                   
+A_DOUT[10]                                 |A_DOUT[10]                                 
+A_DOUT[5]                                  |A_DOUT[5]                                  
+A_DIN[11]                                  |A_DIN[11]                                  
+A_DIN[4]                                   |A_DIN[4]                                   
+A_DOUT[11]                                 |A_DOUT[11]                                 
+A_DOUT[4]                                  |A_DOUT[4]                                  
+A_DIN[12]                                  |A_DIN[12]                                  
+A_DIN[3]                                   |A_DIN[3]                                   
+A_DOUT[12]                                 |A_DOUT[12]                                 
+A_DOUT[3]                                  |A_DOUT[3]                                  
+A_DIN[13]                                  |A_DIN[13]                                  
+A_DIN[2]                                   |A_DIN[2]                                   
+A_DOUT[13]                                 |A_DOUT[13]                                 
+A_DOUT[2]                                  |A_DOUT[2]                                  
+A_DIN[14]                                  |A_DIN[14]                                  
+A_DIN[1]                                   |A_DIN[1]                                   
+A_DOUT[14]                                 |A_DOUT[14]                                 
+A_DOUT[1]                                  |A_DOUT[1]                                  
+A_DIN[15]                                  |A_DIN[15]                                  
+A_DIN[0]                                   |A_DIN[0]                                   
+A_DOUT[15]                                 |A_DOUT[15]                                 
+A_DOUT[0]                                  |A_DOUT[0]                                  
+A_ADDR[0]                                  |A_ADDR[0]                                  
+A_ADDR[1]                                  |A_ADDR[1]                                  
+A_ADDR[2]                                  |A_ADDR[2]                                  
+A_ADDR[3]                                  |A_ADDR[3]                                  
+A_ADDR[4]                                  |A_ADDR[4]                                  
+A_ADDR[5]                                  |A_ADDR[5]                                  
+A_CLK                                      |A_CLK                                      
+A_REN                                      |A_REN                                      
+A_WEN                                      |A_WEN                                      
+A_MEN                                      |A_MEN                                      
+A_DLY                                      |A_DLY                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes RM_IHPSG13_1P_64x16_c2 and RM_IHPSG13_1P_64x16_c2 are equivalent.
+
+Cell neelshin_dig_top (0) disconnected node: VDD
+Cell neelshin_dig_top (0) disconnected node: VSS
+Cell neelshin_dig_top (0) disconnected node: ams_ldo_en_o
+Cell neelshin_dig_top (0) disconnected node: ams_rosc_en_o
+Cell neelshin_dig_top (0) disconnected node: ams_sens_mux_o
+Cell neelshin_dig_top (0) disconnected node: ams_tdc_en_o
+Cell neelshin_dig_top (0) disconnected node: ant_sw_o[0]
+Cell neelshin_dig_top (0) disconnected node: ant_sw_o[1]
+Cell neelshin_dig_top (0) disconnected node: ant_sw_o[2]
+Cell neelshin_dig_top (0) disconnected node: ant_sw_o[3]
+Cell neelshin_dig_top (0) disconnected node: clk_aon_i
+Cell neelshin_dig_top (0) disconnected node: clk_i
+Cell neelshin_dig_top (0) disconnected node: dbg_clk_div_o
+Cell neelshin_dig_top (0) disconnected node: dbg_in_i[0]
+Cell neelshin_dig_top (0) disconnected node: dbg_in_i[1]
+Cell neelshin_dig_top (0) disconnected node: dbg_in_i[2]
+Cell neelshin_dig_top (0) disconnected node: dbg_in_i[3]
+Cell neelshin_dig_top (0) disconnected node: dbg_oe_o[0]
+Cell neelshin_dig_top (0) disconnected node: dbg_oe_o[1]
+Cell neelshin_dig_top (0) disconnected node: dbg_oe_o[2]
+Cell neelshin_dig_top (0) disconnected node: dbg_oe_o[3]
+Cell neelshin_dig_top (0) disconnected node: dbg_out_o[0]
+Cell neelshin_dig_top (0) disconnected node: dbg_out_o[1]
+Cell neelshin_dig_top (0) disconnected node: dbg_out_o[2]
+Cell neelshin_dig_top (0) disconnected node: dbg_out_o[3]
+Cell neelshin_dig_top (0) disconnected node: dco_acq_o[0]
+Cell neelshin_dig_top (0) disconnected node: dco_acq_o[1]
+Cell neelshin_dig_top (0) disconnected node: dco_acq_o[2]
+Cell neelshin_dig_top (0) disconnected node: dco_acq_o[3]
+Cell neelshin_dig_top (0) disconnected node: dco_acq_o[4]
+Cell neelshin_dig_top (0) disconnected node: dco_acq_o[5]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[0]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[1]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[2]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[3]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[4]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[5]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[6]
+Cell neelshin_dig_top (0) disconnected node: dco_cnt_gray_i[7]
+Cell neelshin_dig_top (0) disconnected node: dco_dith_o
+Cell neelshin_dig_top (0) disconnected node: dco_pvt_o[0]
+Cell neelshin_dig_top (0) disconnected node: dco_pvt_o[1]
+Cell neelshin_dig_top (0) disconnected node: dco_pvt_o[2]
+Cell neelshin_dig_top (0) disconnected node: dco_pvt_o[3]
+Cell neelshin_dig_top (0) disconnected node: dco_pvt_o[4]
+Cell neelshin_dig_top (0) disconnected node: dco_pvt_o[5]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[0]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[1]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[2]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[3]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[4]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[5]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[6]
+Cell neelshin_dig_top (0) disconnected node: dco_trk_o[7]
+Cell neelshin_dig_top (0) disconnected node: ext_tamper_n_i
+Cell neelshin_dig_top (0) disconnected node: irq_alarm_o
+Cell neelshin_dig_top (0) disconnected node: pll_lock_o
+Cell neelshin_dig_top (0) disconnected node: rf_dco_en_o
+Cell neelshin_dig_top (0) disconnected node: rf_pa_en_o
+Cell neelshin_dig_top (0) disconnected node: rf_pa_pwr_o[0]
+Cell neelshin_dig_top (0) disconnected node: rf_pa_pwr_o[1]
+Cell neelshin_dig_top (0) disconnected node: rosc_clk_i
+Cell neelshin_dig_top (0) disconnected node: rst_n_i
+Cell neelshin_dig_top (0) disconnected node: spi_cs_n_i
+Cell neelshin_dig_top (0) disconnected node: spi_miso_o
+Cell neelshin_dig_top (0) disconnected node: spi_mosi_i
+Cell neelshin_dig_top (0) disconnected node: spi_sclk_i
+Cell neelshin_dig_top (0) disconnected node: sram_addr_o[0]
+Cell neelshin_dig_top (0) disconnected node: sram_addr_o[1]
+Cell neelshin_dig_top (0) disconnected node: sram_addr_o[2]
+Cell neelshin_dig_top (0) disconnected node: sram_addr_o[3]
+Cell neelshin_dig_top (0) disconnected node: sram_addr_o[4]
+Cell neelshin_dig_top (0) disconnected node: sram_addr_o[5]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[0]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[10]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[11]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[12]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[13]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[14]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[15]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[1]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[2]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[3]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[4]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[5]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[6]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[7]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[8]
+Cell neelshin_dig_top (0) disconnected node: sram_din_o[9]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[0]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[10]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[11]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[12]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[13]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[14]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[15]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[1]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[2]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[3]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[4]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[5]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[6]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[7]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[8]
+Cell neelshin_dig_top (0) disconnected node: sram_dout_i[9]
+Cell neelshin_dig_top (0) disconnected node: sram_men_o
+Cell neelshin_dig_top (0) disconnected node: sram_ren_o
+Cell neelshin_dig_top (0) disconnected node: sram_wen_o
+Cell neelshin_dig_top (0) disconnected node: tdc_code_i[0]
+Cell neelshin_dig_top (0) disconnected node: tdc_code_i[1]
+Cell neelshin_dig_top (0) disconnected node: tdc_code_i[2]
+Cell neelshin_dig_top (0) disconnected node: tdc_code_i[3]
+Cell neelshin_dig_top (0) disconnected node: tdc_code_i[4]
+Cell neelshin_dig_top (0) disconnected node: tx_active_o
+
+Subcircuit pins:
+Circuit 1: neelshin_dig_top                |Circuit 2: neelshin_dig_top                
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+ams_ldo_en_o                               |ams_ldo_en_o                               
+ams_rosc_en_o                              |ams_rosc_en_o                              
+ams_sens_mux_o                             |ams_sens_mux_o                             
+ams_tdc_en_o                               |ams_tdc_en_o                               
+ant_sw_o[0]                                |ant_sw_o[0]                                
+ant_sw_o[1]                                |ant_sw_o[1]                                
+ant_sw_o[2]                                |ant_sw_o[2]                                
+ant_sw_o[3]                                |ant_sw_o[3]                                
+clk_aon_i                                  |clk_aon_i                                  
+clk_i                                      |clk_i                                      
+dbg_clk_div_o                              |dbg_clk_div_o                              
+dbg_in_i[0]                                |dbg_in_i[0]                                
+dbg_in_i[1]                                |dbg_in_i[1]                                
+dbg_in_i[2]                                |dbg_in_i[2]                                
+dbg_in_i[3]                                |dbg_in_i[3]                                
+dbg_oe_o[0]                                |dbg_oe_o[0]                                
+dbg_oe_o[1]                                |dbg_oe_o[1]                                
+dbg_oe_o[2]                                |dbg_oe_o[2]                                
+dbg_oe_o[3]                                |dbg_oe_o[3]                                
+dbg_out_o[0]                               |dbg_out_o[0]                               
+dbg_out_o[1]                               |dbg_out_o[1]                               
+dbg_out_o[2]                               |dbg_out_o[2]                               
+dbg_out_o[3]                               |dbg_out_o[3]                               
+dco_acq_o[0]                               |dco_acq_o[0]                               
+dco_acq_o[1]                               |dco_acq_o[1]                               
+dco_acq_o[2]                               |dco_acq_o[2]                               
+dco_acq_o[3]                               |dco_acq_o[3]                               
+dco_acq_o[4]                               |dco_acq_o[4]                               
+dco_acq_o[5]                               |dco_acq_o[5]                               
+dco_cnt_gray_i[0]                          |dco_cnt_gray_i[0]                          
+dco_cnt_gray_i[1]                          |dco_cnt_gray_i[1]                          
+dco_cnt_gray_i[2]                          |dco_cnt_gray_i[2]                          
+dco_cnt_gray_i[3]                          |dco_cnt_gray_i[3]                          
+dco_cnt_gray_i[4]                          |dco_cnt_gray_i[4]                          
+dco_cnt_gray_i[5]                          |dco_cnt_gray_i[5]                          
+dco_cnt_gray_i[6]                          |dco_cnt_gray_i[6]                          
+dco_cnt_gray_i[7]                          |dco_cnt_gray_i[7]                          
+dco_dith_o                                 |dco_dith_o                                 
+dco_pvt_o[0]                               |dco_pvt_o[0]                               
+dco_pvt_o[1]                               |dco_pvt_o[1]                               
+dco_pvt_o[2]                               |dco_pvt_o[2]                               
+dco_pvt_o[3]                               |dco_pvt_o[3]                               
+dco_pvt_o[4]                               |dco_pvt_o[4]                               
+dco_pvt_o[5]                               |dco_pvt_o[5]                               
+dco_trk_o[0]                               |dco_trk_o[0]                               
+dco_trk_o[1]                               |dco_trk_o[1]                               
+dco_trk_o[2]                               |dco_trk_o[2]                               
+dco_trk_o[3]                               |dco_trk_o[3]                               
+dco_trk_o[4]                               |dco_trk_o[4]                               
+dco_trk_o[5]                               |dco_trk_o[5]                               
+dco_trk_o[6]                               |dco_trk_o[6]                               
+dco_trk_o[7]                               |dco_trk_o[7]                               
+ext_tamper_n_i                             |ext_tamper_n_i                             
+irq_alarm_o                                |irq_alarm_o                                
+pll_lock_o                                 |pll_lock_o                                 
+rf_dco_en_o                                |rf_dco_en_o                                
+rf_pa_en_o                                 |rf_pa_en_o                                 
+rf_pa_pwr_o[0]                             |rf_pa_pwr_o[0]                             
+rf_pa_pwr_o[1]                             |rf_pa_pwr_o[1]                             
+rosc_clk_i                                 |rosc_clk_i                                 
+rst_n_i                                    |rst_n_i                                    
+spi_cs_n_i                                 |spi_cs_n_i                                 
+spi_miso_o                                 |spi_miso_o                                 
+spi_mosi_i                                 |spi_mosi_i                                 
+spi_sclk_i                                 |spi_sclk_i                                 
+sram_addr_o[0]                             |sram_addr_o[0]                             
+sram_addr_o[1]                             |sram_addr_o[1]                             
+sram_addr_o[2]                             |sram_addr_o[2]                             
+sram_addr_o[3]                             |sram_addr_o[3]                             
+sram_addr_o[4]                             |sram_addr_o[4]                             
+sram_addr_o[5]                             |sram_addr_o[5]                             
+sram_din_o[0]                              |sram_din_o[0]                              
+sram_din_o[10]                             |sram_din_o[10]                             
+sram_din_o[11]                             |sram_din_o[11]                             
+sram_din_o[12]                             |sram_din_o[12]                             
+sram_din_o[13]                             |sram_din_o[13]                             
+sram_din_o[14]                             |sram_din_o[14]                             
+sram_din_o[15]                             |sram_din_o[15]                             
+sram_din_o[1]                              |sram_din_o[1]                              
+sram_din_o[2]                              |sram_din_o[2]                              
+sram_din_o[3]                              |sram_din_o[3]                              
+sram_din_o[4]                              |sram_din_o[4]                              
+sram_din_o[5]                              |sram_din_o[5]                              
+sram_din_o[6]                              |sram_din_o[6]                              
+sram_din_o[7]                              |sram_din_o[7]                              
+sram_din_o[8]                              |sram_din_o[8]                              
+sram_din_o[9]                              |sram_din_o[9]                              
+sram_dout_i[0]                             |sram_dout_i[0]                             
+sram_dout_i[10]                            |sram_dout_i[10]                            
+sram_dout_i[11]                            |sram_dout_i[11]                            
+sram_dout_i[12]                            |sram_dout_i[12]                            
+sram_dout_i[13]                            |sram_dout_i[13]                            
+sram_dout_i[14]                            |sram_dout_i[14]                            
+sram_dout_i[15]                            |sram_dout_i[15]                            
+sram_dout_i[1]                             |sram_dout_i[1]                             
+sram_dout_i[2]                             |sram_dout_i[2]                             
+sram_dout_i[3]                             |sram_dout_i[3]                             
+sram_dout_i[4]                             |sram_dout_i[4]                             
+sram_dout_i[5]                             |sram_dout_i[5]                             
+sram_dout_i[6]                             |sram_dout_i[6]                             
+sram_dout_i[7]                             |sram_dout_i[7]                             
+sram_dout_i[8]                             |sram_dout_i[8]                             
+sram_dout_i[9]                             |sram_dout_i[9]                             
+sram_men_o                                 |sram_men_o                                 
+sram_ren_o                                 |sram_ren_o                                 
+sram_wen_o                                 |sram_wen_o                                 
+tdc_code_i[0]                              |tdc_code_i[0]                              
+tdc_code_i[1]                              |tdc_code_i[1]                              
+tdc_code_i[2]                              |tdc_code_i[2]                              
+tdc_code_i[3]                              |tdc_code_i[3]                              
+tdc_code_i[4]                              |tdc_code_i[4]                              
+tx_active_o                                |tx_active_o                                
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes neelshin_dig_top and neelshin_dig_top are equivalent.
+
+Cell neelshin_ams_top (0) disconnected node: VDD
+Cell neelshin_ams_top (0) disconnected node: VSS
+Cell neelshin_ams_top (0) disconnected node: VDDA_1V8
+Cell neelshin_ams_top (0) disconnected node: VREG_1V2
+Cell neelshin_ams_top (0) disconnected node: clk_ref_i
+Cell neelshin_ams_top (0) disconnected node: rst_n_i
+Cell neelshin_ams_top (0) disconnected node: ams_tdc_en_i
+Cell neelshin_ams_top (0) disconnected node: ams_rosc_en_i
+Cell neelshin_ams_top (0) disconnected node: clk_div4_i
+Cell neelshin_ams_top (0) disconnected node: ams_ldo_en_i
+Cell neelshin_ams_top (0) disconnected node: ams_sens_mux_i
+Cell neelshin_ams_top (0) disconnected node: sens_ain_i
+Cell neelshin_ams_top (0) disconnected node: vref_test_o
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[0]
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[1]
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[2]
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[3]
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[4]
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[5]
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[6]
+Cell neelshin_ams_top (0) disconnected node: dco_cnt_gray_o[7]
+Cell neelshin_ams_top (0) disconnected node: tdc_code_o[0]
+Cell neelshin_ams_top (0) disconnected node: tdc_code_o[1]
+Cell neelshin_ams_top (0) disconnected node: tdc_code_o[2]
+Cell neelshin_ams_top (0) disconnected node: tdc_code_o[3]
+Cell neelshin_ams_top (0) disconnected node: tdc_code_o[4]
+Cell neelshin_ams_top (0) disconnected node: rosc_clk_o
+
+Subcircuit pins:
+Circuit 1: neelshin_ams_top                |Circuit 2: neelshin_ams_top                
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+VDDA_1V8                                   |VDDA_1V8                                   
+VREG_1V2                                   |VREG_1V2                                   
+clk_ref_i                                  |clk_ref_i                                  
+rst_n_i                                    |rst_n_i                                    
+ams_tdc_en_i                               |ams_tdc_en_i                               
+ams_rosc_en_i                              |ams_rosc_en_i                              
+clk_div4_i                                 |clk_div4_i                                 
+ams_ldo_en_i                               |ams_ldo_en_i                               
+ams_sens_mux_i                             |ams_sens_mux_i                             
+sens_ain_i                                 |sens_ain_i                                 
+vref_test_o                                |vref_test_o                                
+dco_cnt_gray_o[0]                          |dco_cnt_gray_o[0]                          
+dco_cnt_gray_o[1]                          |dco_cnt_gray_o[1]                          
+dco_cnt_gray_o[2]                          |dco_cnt_gray_o[2]                          
+dco_cnt_gray_o[3]                          |dco_cnt_gray_o[3]                          
+dco_cnt_gray_o[4]                          |dco_cnt_gray_o[4]                          
+dco_cnt_gray_o[5]                          |dco_cnt_gray_o[5]                          
+dco_cnt_gray_o[6]                          |dco_cnt_gray_o[6]                          
+dco_cnt_gray_o[7]                          |dco_cnt_gray_o[7]                          
+tdc_code_o[0]                              |tdc_code_o[0]                              
+tdc_code_o[1]                              |tdc_code_o[1]                              
+tdc_code_o[2]                              |tdc_code_o[2]                              
+tdc_code_o[3]                              |tdc_code_o[3]                              
+tdc_code_o[4]                              |tdc_code_o[4]                              
+rosc_clk_o                                 |rosc_clk_o                                 
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes neelshin_ams_top and neelshin_ams_top are equivalent.
+
+
+Subcircuit pins:
+Circuit 1: sg13g2_ip__jku_names            |Circuit 2: sg13g2_ip__jku_names            
+-------------------------------------------|-------------------------------------------
+(no pins)                                  |(no pins)                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_ip__jku_names and sg13g2_ip__jku_names are equivalent.
+
+Circuit 1 cell sg13g2_IOPadVdd is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadVdd                 |Circuit 2: sg13g2_IOPadVdd                 
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadVdd and sg13g2_IOPadVdd are equivalent.
+
+Circuit 1 cell sg13g2_buf_16 is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_buf_16                   |Circuit 2: sg13g2_buf_16                   
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_buf_16 and sg13g2_buf_16 are equivalent.
+
+Circuit 1 cell sg13g2_IOPadInOut30mA is a black box; will not flatten Circuit 2
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadInOut30mA           |Circuit 2: sg13g2_IOPadInOut30mA           
+-------------------------------------------|-------------------------------------------
+c2p                                        |c2p                                        
+c2p_en                                     |c2p_en                                     
+iovdd                                      |iovdd                                      
+iovss                                      |iovss                                      
+p2c                                        |p2c                                        
+pad                                        |pad                                        
+vdd                                        |vdd                                        
+vss                                        |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_IOPadInOut30mA and sg13g2_IOPadInOut30mA are equivalent.
+
+Cell neelshin_rf_tx_top (0) disconnected node: VDD_DCO
+Cell neelshin_rf_tx_top (0) disconnected node: VDD_PA
+Cell neelshin_rf_tx_top (0) disconnected node: VSS
+Cell neelshin_rf_tx_top (0) disconnected node: RF_PA_EN
+Cell neelshin_rf_tx_top (0) disconnected node: PA_PWR0
+Cell neelshin_rf_tx_top (0) disconnected node: PA_PWR1
+Cell neelshin_rf_tx_top (0) disconnected node: RF_DCO_EN
+Cell neelshin_rf_tx_top (0) disconnected node: PVT0
+Cell neelshin_rf_tx_top (0) disconnected node: PVT1
+Cell neelshin_rf_tx_top (0) disconnected node: PVT2
+Cell neelshin_rf_tx_top (0) disconnected node: PVT3
+Cell neelshin_rf_tx_top (0) disconnected node: PVT4
+Cell neelshin_rf_tx_top (0) disconnected node: PVT5
+Cell neelshin_rf_tx_top (0) disconnected node: CLK_DIV4
+Cell neelshin_rf_tx_top (0) disconnected node: PA_OUT_P
+Cell neelshin_rf_tx_top (0) disconnected node: PA_OUT_N
+Cell neelshin_rf_tx_top (0) disconnected node: TANK_P
+Cell neelshin_rf_tx_top (0) disconnected node: TANK_N
+Cell neelshin_rf_tx_top (0) disconnected node: ACQ0
+Cell neelshin_rf_tx_top (0) disconnected node: ACQ1
+Cell neelshin_rf_tx_top (0) disconnected node: ACQ2
+Cell neelshin_rf_tx_top (0) disconnected node: ACQ3
+Cell neelshin_rf_tx_top (0) disconnected node: ACQ4
+Cell neelshin_rf_tx_top (0) disconnected node: ACQ5
+Cell neelshin_rf_tx_top (0) disconnected node: DCO_DITH
+Cell neelshin_rf_tx_top (0) disconnected node: TRK0
+Cell neelshin_rf_tx_top (0) disconnected node: TRK1
+Cell neelshin_rf_tx_top (0) disconnected node: TRK2
+Cell neelshin_rf_tx_top (0) disconnected node: TRK3
+Cell neelshin_rf_tx_top (0) disconnected node: TRK4
+Cell neelshin_rf_tx_top (0) disconnected node: TRK5
+Cell neelshin_rf_tx_top (0) disconnected node: TRK6
+Cell neelshin_rf_tx_top (0) disconnected node: TRK7
+Cell neelshin_rf_tx_top (1) disconnected node: VDD_DCO
+Cell neelshin_rf_tx_top (1) disconnected node: VDD_PA
+Cell neelshin_rf_tx_top (1) disconnected node: VSS
+Cell neelshin_rf_tx_top (1) disconnected node: RF_PA_EN
+Cell neelshin_rf_tx_top (1) disconnected node: PA_PWR0
+Cell neelshin_rf_tx_top (1) disconnected node: PA_PWR1
+Cell neelshin_rf_tx_top (1) disconnected node: RF_DCO_EN
+Cell neelshin_rf_tx_top (1) disconnected node: PVT0
+Cell neelshin_rf_tx_top (1) disconnected node: PVT1
+Cell neelshin_rf_tx_top (1) disconnected node: PVT2
+Cell neelshin_rf_tx_top (1) disconnected node: PVT3
+Cell neelshin_rf_tx_top (1) disconnected node: PVT4
+Cell neelshin_rf_tx_top (1) disconnected node: PVT5
+Cell neelshin_rf_tx_top (1) disconnected node: CLK_DIV4
+Cell neelshin_rf_tx_top (1) disconnected node: PA_OUT_P
+Cell neelshin_rf_tx_top (1) disconnected node: PA_OUT_N
+Cell neelshin_rf_tx_top (1) disconnected node: TANK_P
+Cell neelshin_rf_tx_top (1) disconnected node: TANK_N
+Cell neelshin_rf_tx_top (1) disconnected node: ACQ0
+Cell neelshin_rf_tx_top (1) disconnected node: ACQ1
+Cell neelshin_rf_tx_top (1) disconnected node: ACQ2
+Cell neelshin_rf_tx_top (1) disconnected node: ACQ3
+Cell neelshin_rf_tx_top (1) disconnected node: ACQ4
+Cell neelshin_rf_tx_top (1) disconnected node: ACQ5
+Cell neelshin_rf_tx_top (1) disconnected node: DCO_DITH
+Cell neelshin_rf_tx_top (1) disconnected node: TRK0
+Cell neelshin_rf_tx_top (1) disconnected node: TRK1
+Cell neelshin_rf_tx_top (1) disconnected node: TRK2
+Cell neelshin_rf_tx_top (1) disconnected node: TRK3
+Cell neelshin_rf_tx_top (1) disconnected node: TRK4
+Cell neelshin_rf_tx_top (1) disconnected node: TRK5
+Cell neelshin_rf_tx_top (1) disconnected node: TRK6
+Cell neelshin_rf_tx_top (1) disconnected node: TRK7
+
+Subcircuit pins:
+Circuit 1: neelshin_rf_tx_top              |Circuit 2: neelshin_rf_tx_top              
+-------------------------------------------|-------------------------------------------
+VDD_DCO                                    |VDD_DCO                                    
+VDD_PA                                     |VDD_PA                                     
+VSS                                        |VSS                                        
+RF_PA_EN                                   |RF_PA_EN                                   
+PA_PWR0                                    |PA_PWR0                                    
+PA_PWR1                                    |PA_PWR1                                    
+RF_DCO_EN                                  |RF_DCO_EN                                  
+PVT0                                       |PVT0                                       
+PVT1                                       |PVT1                                       
+PVT2                                       |PVT2                                       
+PVT3                                       |PVT3                                       
+PVT4                                       |PVT4                                       
+PVT5                                       |PVT5                                       
+CLK_DIV4                                   |CLK_DIV4                                   
+PA_OUT_P                                   |PA_OUT_P                                   
+PA_OUT_N                                   |PA_OUT_N                                   
+TANK_P                                     |TANK_P                                     
+TANK_N                                     |TANK_N                                     
+ACQ0                                       |ACQ0                                       
+ACQ1                                       |ACQ1                                       
+ACQ2                                       |ACQ2                                       
+ACQ3                                       |ACQ3                                       
+ACQ4                                       |ACQ4                                       
+ACQ5                                       |ACQ5                                       
+DCO_DITH                                   |DCO_DITH                                   
+TRK0                                       |TRK0                                       
+TRK1                                       |TRK1                                       
+TRK2                                       |TRK2                                       
+TRK3                                       |TRK3                                       
+TRK4                                       |TRK4                                       
+TRK5                                       |TRK5                                       
+TRK6                                       |TRK6                                       
+TRK7                                       |TRK7                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes neelshin_rf_tx_top and neelshin_rf_tx_top are equivalent.
+
+Cell neelshin_top (0) disconnected node: sg13g2_ip__jku:jku_logo/(no pins)
+Cell neelshin_top (0) disconnected node: sg13g2_ip__jku_names:jku_names/(no pins)
+Cell neelshin_top (1) disconnected node: jku_logo/(no pins)
+Cell neelshin_top (1) disconnected node: jku_names/(no pins)
+Class neelshin_top (0):  Merged 6445 parallel devices.
+Class neelshin_top (1):  Merged 6445 parallel devices.
+Cell neelshin_top (0) disconnected node: sg13g2_ip__jku:jku_logo/(no pins)
+Cell neelshin_top (0) disconnected node: sg13g2_ip__jku_names:jku_names/(no pins)
+Cell neelshin_top (1) disconnected node: jku_logo/(no pins)
+Cell neelshin_top (1) disconnected node: jku_names/(no pins)
+Subcircuit summary:
+Circuit 1: neelshin_top                    |Circuit 2: neelshin_top                    
+-------------------------------------------|-------------------------------------------
+sg13g2_decap_8 (6295->1)                   |sg13g2_decap_8 (6295->1)                   
+sg13g2_Filler2000 (28)                     |sg13g2_Filler2000 (28)                     
+sg13g2_fill_1 (51->1)                      |sg13g2_fill_1 (51->1)                      
+sg13g2_decap_4 (74->1)                     |sg13g2_decap_4 (74->1)                     
+sg13g2_Filler400 (56)                      |sg13g2_Filler400 (56)                      
+sg13g2_fill_2 (26->1)                      |sg13g2_fill_2 (26->1)                      
+sg13g2_Filler4000 (44)                     |sg13g2_Filler4000 (44)                     
+sg13g2_dlygate4sd3_1 (65)                  |sg13g2_dlygate4sd3_1 (65)                  
+sg13g2_antennanp (14->11)                  |sg13g2_antennanp (14->11)                  
+sg13g2_ip__bondpad_70x70 (32)              |sg13g2_ip__bondpad_70x70 (32)              
+sg13g2_Filler200 (8)                       |sg13g2_Filler200 (8)                       
+sg13g2_inv_8 (1)                           |sg13g2_inv_8 (1)                           
+sg13g2_IOPadVss (1)                        |sg13g2_IOPadVss (1)                        
+sg13g2_IOPadOut30mA (9)                    |sg13g2_IOPadOut30mA (9)                    
+sg13g2_IOPadAnalog (8)                     |sg13g2_IOPadAnalog (8)                     
+sg13g2_Corner (4)                          |sg13g2_Corner (4)                          
+sg13g2_IOPadIOVss (1)                      |sg13g2_IOPadIOVss (1)                      
+sg13g2_tiehi (1)                           |sg13g2_tiehi (1)                           
+sg13g2_IOPadIOVdd (1)                      |sg13g2_IOPadIOVdd (1)                      
+sg13g2_ip__jku (1)                         |sg13g2_ip__jku (1)                         
+sg13g2_IOPadIn (7)                         |sg13g2_IOPadIn (7)                         
+RM_IHPSG13_1P_64x16_c2 (1)                 |RM_IHPSG13_1P_64x16_c2 (1)                 
+neelshin_dig_top (1)                       |neelshin_dig_top (1)                       
+neelshin_ams_top (1)                       |neelshin_ams_top (1)                       
+sg13g2_ip__jku_names (1)                   |sg13g2_ip__jku_names (1)                   
+sg13g2_IOPadVdd (1)                        |sg13g2_IOPadVdd (1)                        
+sg13g2_buf_16 (3)                          |sg13g2_buf_16 (3)                          
+sg13g2_IOPadInOut30mA (4)                  |sg13g2_IOPadInOut30mA (4)                  
+neelshin_rf_tx_top (1)                     |neelshin_rf_tx_top (1)                     
+Number of devices: 295                     |Number of devices: 295                     
+Number of nets: 233                        |Number of nets: 233                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 5 symmetries.
+
+Subcircuit pins:
+Circuit 1: neelshin_top                    |Circuit 2: neelshin_top                    
+-------------------------------------------|-------------------------------------------
+analog_PAD[2]                              |analog_PAD[2]                              
+analog_PAD[3]                              |analog_PAD[3]                              
+analog_PAD[1]                              |analog_PAD[1]                              
+analog_PAD[0]                              |analog_PAD[0]                              
+analog_PAD[4]                              |analog_PAD[4]                              
+analog_PAD[5]                              |analog_PAD[5]                              
+analog_PAD[7]                              |analog_PAD[7]                              
+analog_PAD[6]                              |analog_PAD[6]                              
+bidir_PAD[0]                               |bidir_PAD[0]                               
+bidir_PAD[1]                               |bidir_PAD[1]                               
+bidir_PAD[2]                               |bidir_PAD[2]                               
+bidir_PAD[3]                               |bidir_PAD[3]                               
+clk_PAD                                    |clk_PAD                                    
+input_PAD[0]                               |input_PAD[0]                               
+input_PAD[2]                               |input_PAD[2]                               
+input_PAD[3]                               |input_PAD[3]                               
+input_PAD[4]                               |input_PAD[4]                               
+output_PAD[5]                              |output_PAD[5]                              
+output_PAD[0]                              |output_PAD[0]                              
+output_PAD[4]                              |output_PAD[4]                              
+output_PAD[8]                              |output_PAD[8]                              
+output_PAD[3]                              |output_PAD[3]                              
+output_PAD[7]                              |output_PAD[7]                              
+output_PAD[2]                              |output_PAD[2]                              
+output_PAD[6]                              |output_PAD[6]                              
+output_PAD[1]                              |output_PAD[1]                              
+rst_n_PAD                                  |rst_n_PAD                                  
+input_PAD[1]                               |input_PAD[1]                               
+IOVDD                                      |IOVDD                                      
+IOVSS                                      |IOVSS                                      
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes neelshin_top and neelshin_top are equivalent.
+
+The following subcircuits were treated as black boxes,
+and their contents were not compared:
+  Circuit (1): sg13g2_decap_8 sg13g2_Filler2000 sg13g2_decap_4 sg13g2_Filler400 sg13g2_Filler4000 sg13g2_dlygate4sd3_1 sg13g2_antennanp sg13g2_Filler200 sg13g2_inv_8 sg13g2_IOPadVss sg13g2_IOPadOut30mA sg13g2_IOPadAnalog sg13g2_Corner sg13g2_IOPadIOVss sg13g2_tiehi sg13g2_IOPadIOVdd sg13g2_IOPadIn sg13g2_IOPadVdd sg13g2_buf_16 sg13g2_IOPadInOut30mA
+
+Final result: Circuits match uniquely.
+.

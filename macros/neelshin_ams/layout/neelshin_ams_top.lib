@@ -1,0 +1,81 @@
+library (neelshin_ams_top) {
+  technology (cmos);
+  delay_model : table_lookup;
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1mA";
+  pulling_resistance_unit : "1kohm";
+  capacitive_load_unit (1, pf);
+  nom_process : 1.0;
+  nom_voltage : 1.2;
+  nom_temperature : 25.0;
+  operating_conditions (tt_1p2V_25C) {
+    process : 1.0;
+    voltage : 1.2;
+    temperature : 25.0;
+  }
+  default_operating_conditions : tt_1p2V_25C;
+  input_threshold_pct_fall : 50.0;
+  input_threshold_pct_rise : 50.0;
+  output_threshold_pct_fall : 50.0;
+  output_threshold_pct_rise : 50.0;
+  slew_lower_threshold_pct_fall : 20.0;
+  slew_lower_threshold_pct_rise : 20.0;
+  slew_upper_threshold_pct_fall : 80.0;
+  slew_upper_threshold_pct_rise : 80.0;
+
+  type (bus_8) {
+    base_type : array;
+    data_type : bit;
+    bit_width : 8;
+    bit_from : 7;
+    bit_to : 0;
+    downto : true;
+  }
+  type (bus_5) {
+    base_type : array;
+    data_type : bit;
+    bit_width : 5;
+    bit_from : 4;
+    bit_to : 0;
+    downto : true;
+  }
+
+  cell (neelshin_ams_top) {
+    dont_touch : true;
+    dont_use : true;
+    is_macro_cell : true;
+    area : 29001.370;
+
+    pg_pin (VDD)      { pg_type : primary_power;   voltage_name : VDD; }
+    pg_pin (VSS)      { pg_type : primary_ground;  voltage_name : VSS; }
+    pg_pin (VDDA_1V8) { pg_type : primary_power; voltage_name : VDDA_1V8; }
+    pg_pin (VREG_1V2) { pg_type : primary_power; voltage_name : VREG_1V2; }
+
+    pin (clk_ref_i)      { direction : input;  clock : true; capacitance : 0.05; related_power_pin : VDD; related_ground_pin : VSS; }
+    pin (rst_n_i)        { direction : input;  capacitance : 0.02; related_power_pin : VDD; related_ground_pin : VSS; }
+    pin (clk_div4_i)     { direction : input;  clock : true; capacitance : 0.05; related_power_pin : VDD; related_ground_pin : VSS; }
+    pin (ams_tdc_en_i)   { direction : input;  capacitance : 0.02; related_power_pin : VDD; related_ground_pin : VSS; }
+    pin (ams_rosc_en_i)  { direction : input;  capacitance : 0.02; related_power_pin : VDD; related_ground_pin : VSS; }
+    pin (ams_ldo_en_i)   { direction : input;  capacitance : 0.02; related_power_pin : VDD; related_ground_pin : VSS; }
+    pin (ams_sens_mux_i) { direction : input;  capacitance : 0.02; related_power_pin : VDD; related_ground_pin : VSS; }
+    pin (sens_ain_i)     { direction : input;  capacitance : 0.05; related_power_pin : VDDA_1V8; related_ground_pin : VSS; }
+    pin (vref_test_o)    { direction : output; max_capacitance : 1.0; related_power_pin : VDDA_1V8; related_ground_pin : VSS; }
+    pin (rosc_clk_o)     { direction : output; max_capacitance : 0.5; related_power_pin : VDD; related_ground_pin : VSS; }
+
+    bus (dco_cnt_gray_o) {
+      bus_type : bus_8;
+      direction : output;
+      max_capacitance : 0.5;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+    }
+    bus (tdc_code_o) {
+      bus_type : bus_5;
+      direction : output;
+      max_capacitance : 0.5;
+      related_power_pin : VDD;
+      related_ground_pin : VSS;
+    }
+  }
+}

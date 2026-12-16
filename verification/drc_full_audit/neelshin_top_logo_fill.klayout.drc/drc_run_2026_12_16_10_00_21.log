@@ -1,0 +1,9 @@
+16-Dec-2026 11:00:21 | INFO    | KLayout version detected: 0.30.14 (required >= 0.30.5)
+16-Dec-2026 11:00:21 | INFO    | Using DRC JSON file: /foss/pdks/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+16-Dec-2026 11:00:21 | INFO    | Running IHP-SG13G2 main checks on design /foss/designs/neelshin-130/verification/drc_full_audit/neelshin_top_logo_fill.drctmp.gds, topcell: neelshin_top_logo_fill
+16-Dec-2026 11:37:29 | ERROR   | ==================================================================================
+16-Dec-2026 11:37:29 | ERROR   | ❌ --- KLayout DRC Check Failed: Violations were detected in the layout. --- ❌
+16-Dec-2026 11:37:29 | ERROR   | ==================================================================================
+16-Dec-2026 11:37:29 | ERROR   | Violated rules are : {'Pad.fR_M3', 'Pad.fR_M5', 'Pad.fR_TM2', 'Pad.fR_M4', 'Pad.fR_TM1'}
+
+16-Dec-2026 11:37:29 | INFO    | Total DRC Run time: 2228.17 seconds (including execution, analysis, and reporting)

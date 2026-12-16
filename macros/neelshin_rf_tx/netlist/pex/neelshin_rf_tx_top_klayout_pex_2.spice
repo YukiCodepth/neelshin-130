@@ -1,0 +1,2083 @@
+* NGSPICE file created from neelshin_rf_tx_top_pex.ext - technology: ihp-sg13g2
+
+.subckt neelshin_rf_tx_top_pex VDD_DCO VDD_PA VSS RF_PA_EN PA_PWR0 PA_PWR1 RF_DCO_EN PVT0
++ PVT1 PVT2 PVT3 PVT4 PVT5 CLK_DIV4 PA_OUT_P PA_OUT_N TANK_P ACQ0 ACQ1 ACQ2 ACQ3 ACQ4
++ ACQ5 DCO_DITH TRK0 TRK1 TRK2 TRK3 TRK4 TRK5 TRK6 TRK7
+X0 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0.21395n ps=0.90696m w=0.2u l=0.13u
+X1 a_57300_58600# RF_PA_EN VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X2 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X3 a_29534_7900# a_23300_16100# a_29534_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=3.3016p ps=24.56u w=0.2u l=0.13u
+X4 a_57394_72200# neelshin_prescaler_div4_0.CLK_IN a_57300_72200# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X5 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X6 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X7 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0.10756n ps=0.458m w=0.2u l=0.13u
+X8 a_56594_38200# neelshin_prescaler_div4_0.CLK_IN a_56594_41600# VDD_DCO sg13_lv_pmos ad=0.304p pd=1.98u as=0.544p ps=3.88u w=1.6u l=0.13u
+X9 a_62354_41600# a_56568_38164# VSS VSS sg13_lv_nmos ad=0.228p pd=1.58u as=0.408p ps=3.08u w=1.2u l=0.13u
+X10 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X11 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=54.3648p ps=0.23352m w=0.2u l=0.13u
+X12 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X13 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X14 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X15 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X16 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X17 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X18 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=58.6152p ps=0.2634m w=0.45u l=0.22u
+X19 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=7.5432p ps=45u w=0.45u l=0.22u
+X20 VDD_PA a_57341_66102# a_61588_69800# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X21 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X22 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X23 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=29.4312p ps=0.1386m w=0.45u l=0.22u
+X24 a_70154_38200# a_62354_41600# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.544p ps=3.88u w=1.6u l=0.13u
+X25 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X26 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X27 a_32714_7900# TRK1 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X28 a_24200_87014# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.26u
+X29 a_65852_72200# a_61588_72200# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X30 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X31 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X32 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X33 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=13.7952p ps=68.39999u w=0.2u l=0.13u
+X34 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X35 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X36 a_57300_85800# a_58722_86502# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X37 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X38 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X39 CLK_DIV4 a_67541_38662# VSS VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.408p ps=3.08u w=1.2u l=0.13u
+X40 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X41 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X42 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X43 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X44 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X45 VDD_PA a_65852_58600# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.3325p pd=2.13u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X46 a_32714_7900# TRK1 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X47 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=27.3184p ps=0.12344m w=0.2u l=0.13u
+X48 PA_OUT_N a_60156_92600# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X49 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X50 a_48554_2500# ACQ5 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X51 a_29546_2500# ACQ1 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X52 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X53 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X54 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X55 VDD_PA a_65852_92600# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X56 a_60156_79000# a_57394_79000# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X57 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X58 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X59 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X60 a_6594_50400# PVT3 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X61 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X62 a_36122_7900# a_23300_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=7.0336p ps=40.88u w=0.2u l=0.13u
+X63 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X64 VDD_PA a_65852_92600# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X65 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X66 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X67 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X68 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=14.8392p ps=76.2u w=0.45u l=0.22u
+X69 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X70 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X71 a_27394_13300# TRK6 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X72 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X73 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X74 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X75 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X76 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X77 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X78 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X79 a_61588_65400# a_57341_66102# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X80 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X81 a_29534_7900# TRK0 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X82 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X83 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X84 VDD_PA a_65852_85800# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X85 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X86 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X87 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X88 a_64318_45000# RF_PA_EN VDD_PA VDD_PA sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X89 CLK_DIV4 a_67541_38662# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.816p pd=5.48u as=0.816p ps=5.48u w=2.4u l=0.13u
+X90 a_27394_2500# TANK_P a_27394_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=3.4104p ps=25.92u w=0.45u l=0.22u
+X91 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X92 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X93 VSS a_60156_85800# PA_OUT_P VSS sg13_lv_nmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X94 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X95 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X96 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X97 a_56594_41600# neelshin_prescaler_div4_0.CLK_IN a_56594_38200# VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.304p ps=1.98u w=1.6u l=0.13u
+X98 VSS a_56568_38164# a_62354_41600# VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.228p ps=1.58u w=1.2u l=0.13u
+X99 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X100 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X101 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X102 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X103 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X104 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X105 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X106 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X107 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X108 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X109 a_61588_92600# a_57341_66102# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X110 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X111 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X112 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X113 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X114 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X115 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X116 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X117 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X118 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X119 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X120 PA_OUT_N a_65852_79000# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X121 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X122 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X123 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X124 VDD_PA a_57341_66102# a_61588_97000# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X125 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X126 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X127 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X128 VDD_PA a_50500_58100# a_50500_50014# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X129 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X130 PA_OUT_N a_65852_79000# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X131 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X132 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X133 a_58722_72902# a_58775_45000# VDD_PA VDD_PA sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X134 a_67594_38200# a_67541_38662# VSS VSS sg13_lv_nmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X135 a_3700_40400# a_6594_35000# a_2500_40400# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X136 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X137 TANK_P a_23300_16100# cap_cmim l=6.5u w=6.5u
+X138 a_60156_58600# a_57394_58600# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X139 a_6594_27300# PVT0 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X140 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X141 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X142 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X143 a_57394_65400# a_57341_66102# a_57300_65400# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X144 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X145 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X146 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X147 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X148 a_3700_63500# a_6594_58100# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X149 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X150 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X151 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X152 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X153 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X154 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X155 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X156 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X157 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X158 a_61588_79000# a_58775_45000# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X159 VDD_PA a_61588_58600# a_65852_58600# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X160 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X161 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X162 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X163 a_3700_63500# VSS VSS rppd l=30u w=0.5u
+X164 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X165 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X166 VDD_PA a_49300_50014# a_57341_66102# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X167 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X168 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X169 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X170 a_65852_65400# a_61588_65400# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X171 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X172 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X173 TANK_P a_2500_48100# cap_cmim l=3.6u w=3.6u
+X174 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X175 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X176 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X177 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X178 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X179 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X180 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X181 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X182 a_60156_85800# a_57394_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X183 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X184 a_57394_92600# a_57341_66102# a_57300_92600# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X185 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X186 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X187 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X188 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X189 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X190 PA_OUT_P a_60156_85800# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X191 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X192 a_29546_2500# TANK_P a_29546_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=4.5648p ps=31.56u w=0.45u l=0.22u
+X193 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X194 VDD_PA a_61588_85800# a_65852_85800# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X195 TANK_P a_3700_48100# cap_cmim l=3.6u w=3.6u
+X196 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X197 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X198 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X199 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X200 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X201 a_56594_41600# a_56568_38164# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.304p pd=1.98u as=0.544p ps=3.88u w=1.6u l=0.13u
+X202 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X203 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X204 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X205 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X206 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X207 a_2500_55800# VSS VSS rppd l=30u w=0.5u
+X208 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X209 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X210 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X211 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X212 a_32978_2500# ACQ2 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X213 a_61588_58600# neelshin_prescaler_div4_0.CLK_IN VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X214 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X215 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X216 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X217 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X218 VDD_PA a_65852_79000# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X219 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X220 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X221 a_6594_50400# PVT3 VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X222 a_21694_86900# a_20494_86900# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X223 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X224 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X225 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X226 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X227 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X228 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X229 a_29546_2500# TANK_P a_29546_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X230 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X231 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X232 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X233 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X234 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X235 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X236 a_57300_79000# a_58722_72902# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X237 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X238 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X239 a_3700_40400# VSS VSS rppd l=30u w=0.5u
+X240 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X241 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X242 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X243 a_61588_58600# a_57394_45000# a_61588_63000# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X244 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X245 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X246 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X247 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X248 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X249 a_61588_85800# neelshin_prescaler_div4_0.CLK_IN VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X250 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X251 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X252 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X253 VDD_PA a_65852_85800# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X254 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X255 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X256 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X257 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X258 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X259 PA_OUT_P a_65852_72200# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X260 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X261 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X262 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X263 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X264 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X265 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X266 a_65852_92600# a_61588_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X267 PA_OUT_P a_65852_72200# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X268 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X269 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X270 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X271 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X272 a_61588_85800# a_64318_45000# a_61588_90200# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X273 VDD_DCO a_56568_38164# a_56594_41600# VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.304p ps=1.98u w=1.6u l=0.13u
+X274 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X275 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X276 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X277 a_57394_58600# neelshin_prescaler_div4_0.CLK_IN a_57300_58600# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X278 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X279 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X280 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X281 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X282 a_36122_7900# a_23300_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X283 a_50500_50014# a_50500_58100# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X284 a_2500_32700# VSS VSS rppd l=30u w=0.5u
+X285 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X286 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X287 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X288 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X289 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X290 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X291 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X292 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X293 a_64224_45000# PA_PWR1 VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X294 a_67541_38662# a_70154_38200# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.544p ps=3.88u w=1.6u l=0.13u
+X295 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X296 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X297 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X298 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X299 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X300 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X301 VDD_PA a_50500_58100# a_50500_50014# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X302 VDD_PA a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X303 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X304 a_3700_48100# a_6594_42700# a_2500_48100# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X305 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X306 a_36890_2500# ACQ3 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X307 a_6594_58100# PVT4 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X308 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X309 VDD_DCO a_20494_86900# a_21694_86900# VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X310 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X311 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X312 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X313 a_27394_18700# TRK7 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X314 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X315 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X316 a_60156_79000# a_57394_79000# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X317 a_3700_48100# a_6594_42700# a_2500_48100# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X318 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X319 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X320 a_57394_85800# neelshin_prescaler_div4_0.CLK_IN a_57300_85800# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X321 a_49300_50014# a_49300_58100# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X322 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X323 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X324 VDD_PA a_49300_58100# a_49300_50014# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X325 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X326 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X327 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X328 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X329 a_32714_7900# a_23300_16100# a_32714_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=4.3224p ps=29.28u w=0.2u l=0.13u
+X330 VDD_PA a_61588_79000# a_65852_79000# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X331 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X332 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X333 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X334 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X335 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X336 PA_OUT_N a_65852_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X337 a_57394_58600# RF_PA_EN VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X338 a_57341_66102# a_49300_50014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X339 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X340 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X341 VDD_PA a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X342 VDD_PA a_49300_58100# a_49300_50014# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X343 VDD_PA a_49300_50014# a_57341_66102# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X344 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X345 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X346 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X347 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X348 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X349 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X350 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X351 a_2500_32700# a_6594_27300# a_3700_32700# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X352 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X353 a_36122_7900# a_22100_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X354 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X355 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X356 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X357 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X358 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X359 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X360 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X361 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X362 TANK_P a_49300_58100# cap_cmim l=9u w=9u
+X363 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X364 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X365 VDD_PA a_65852_72200# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X366 a_29546_2500# TANK_P a_29546_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X367 a_57394_85800# a_58722_86502# VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X368 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X369 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X370 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X371 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X372 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X373 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X374 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X375 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X376 a_32978_2500# ACQ2 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X377 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X378 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X379 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X380 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X381 VSS a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X382 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X383 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X384 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X385 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X386 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X387 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X388 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X389 a_41762_2500# ACQ4 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X390 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X391 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X392 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X393 PA_OUT_N a_60156_79000# VSS VSS sg13_lv_nmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X394 TANK_P a_2500_48100# cap_cmim l=3.6u w=3.6u
+X395 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X396 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X397 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X398 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X399 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X400 a_3700_71200# VSS VSS rppd l=30u w=0.5u
+X401 PA_OUT_N a_65852_65400# VDD_PA VDD_PA sg13_lv_pmos ad=0.3325p pd=2.13u as=0.595p ps=4.18u w=1.75u l=0.13u
+X402 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X403 a_68874_38200# a_67594_38200# VSS VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.408p ps=3.08u w=1.2u l=0.13u
+X404 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X405 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X406 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X407 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X408 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X409 VSS a_49300_50014# a_57341_66102# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X410 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X411 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X412 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X413 a_61588_79000# a_58775_45000# a_61588_83400# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X414 a_58775_45000# PA_PWR0 VDD_PA VDD_PA sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X415 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X416 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X417 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X418 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X419 a_57341_66102# a_49300_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X420 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X421 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X422 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X423 VDD_PA a_65852_85800# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X424 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X425 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X426 a_3700_32700# a_6594_27300# a_2500_32700# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X427 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X428 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X429 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X430 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X431 a_57341_66102# a_49300_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X432 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X433 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X434 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X435 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X436 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X437 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X438 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X439 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X440 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X441 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X442 a_39986_7900# TRK3 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X443 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X444 TANK_P VSS cap_cmim l=36u w=36u
+X445 a_2500_63500# VSS VSS rppd l=30u w=0.5u
+X446 a_67594_41600# a_67541_38662# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.544p ps=3.88u w=1.6u l=0.13u
+X447 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X448 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X449 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X450 a_60156_72200# a_57394_72200# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X451 TANK_P a_50500_58100# cap_cmim l=9u w=9u
+X452 a_61588_79000# a_57341_66102# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X453 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X454 TANK_P a_3700_40400# cap_cmim l=3.6u w=3.6u
+X455 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X456 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X457 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X458 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X459 VDD_PA a_61588_72200# a_65852_72200# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X460 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X461 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X462 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X463 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X464 a_27394_7900# a_23300_16100# a_27394_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=3.3016p ps=24.56u w=0.2u l=0.13u
+X465 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X466 a_36890_2500# ACQ3 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X467 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X468 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X469 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X470 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X471 a_27394_2500# ACQ0 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X472 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X473 a_36122_7900# TRK2 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X474 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X475 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X476 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X477 a_29534_7900# a_22100_16100# a_29534_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X478 PA_OUT_P a_65852_58600# VDD_PA VDD_PA sg13_lv_pmos ad=0.3325p pd=2.13u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X479 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X480 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X481 VSS a_60156_92600# PA_OUT_N VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X482 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X483 a_23300_16100# TANK_P VSS rppd l=40u w=0.5u
+X484 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X485 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X486 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X487 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X488 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X489 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X490 a_3700_48100# VSS VSS rppd l=30u w=0.5u
+X491 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X492 VDD_PA a_65852_65400# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.3325p pd=2.13u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X493 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X494 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X495 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X496 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X497 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X498 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X499 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X500 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X501 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X502 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X503 PA_OUT_N a_65852_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X504 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X505 a_57394_79000# a_58722_72902# VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X506 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X507 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X508 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X509 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X510 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X511 PA_OUT_P a_65852_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X512 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X513 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X514 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X515 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X516 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X517 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X518 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X519 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X520 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X521 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X522 a_20494_86900# RF_DCO_EN VDD_DCO VDD_DCO sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X523 a_56568_38164# neelshin_prescaler_div4_0.CLK_IN a_60914_38200# VSS sg13_lv_nmos ad=0.228p pd=1.58u as=0.408p ps=3.08u w=1.2u l=0.13u
+X524 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X525 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X526 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X527 PA_OUT_N a_65852_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X528 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X529 PA_OUT_P a_65852_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X530 a_65852_72200# a_61588_72200# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X531 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X532 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X533 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X534 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X535 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X536 a_57394_79000# a_57341_66102# a_57300_79000# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X537 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X538 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X539 a_2500_40400# VSS VSS rppd l=30u w=0.5u
+X540 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X541 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X542 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X543 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X544 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X545 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X546 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X547 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X548 a_61588_63000# neelshin_prescaler_div4_0.CLK_IN VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X549 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X550 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X551 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X552 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X553 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X554 a_61588_72200# a_58775_45000# a_61588_76600# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X555 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X556 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X557 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X558 VDD_PA a_65852_79000# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X559 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X560 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X561 a_41762_2500# ACQ4 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X562 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X563 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X564 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X565 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X566 a_32714_7900# a_22100_16100# a_32714_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X567 a_24200_87014# a_20494_86900# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X568 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X569 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X570 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X571 a_64318_45000# RF_PA_EN a_64224_45000# VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X572 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X573 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X574 a_49300_58100# a_49300_50014# VSS rppd l=40u w=0.5u
+X575 a_61588_90200# neelshin_prescaler_div4_0.CLK_IN VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X576 VDD_PA a_57394_58600# a_60156_58600# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X577 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X578 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X579 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X580 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X581 a_2500_40400# a_6594_35000# a_3700_40400# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X582 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X583 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X584 a_60156_65400# a_57394_65400# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X585 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X586 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X587 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X588 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X589 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X590 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X591 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X592 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X593 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X594 VDD_PA a_65852_92600# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X595 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X596 a_60914_38200# neelshin_prescaler_div4_0.CLK_IN a_56568_38164# VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.228p ps=1.58u w=1.2u l=0.13u
+X597 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X598 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X599 a_57341_66102# a_49300_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X600 a_59474_38200# neelshin_prescaler_div4_0.CLK_IN a_58034_38200# VSS sg13_lv_nmos ad=0.228p pd=1.58u as=0.408p ps=3.08u w=1.2u l=0.13u
+X601 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X602 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X603 VDD_PA a_61588_65400# a_65852_65400# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X604 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X605 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X606 a_58775_45000# RF_PA_EN VDD_PA VDD_PA sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X607 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X608 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X609 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X610 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X611 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X612 TANK_P TANK_P cap_cmim l=13.4u w=13.4u
+X613 a_57394_58600# neelshin_prescaler_div4_0.CLK_IN VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X614 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X615 VDD_PA a_57394_85800# a_60156_85800# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X616 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X617 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X618 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X619 VSS a_60156_85800# PA_OUT_P VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X620 a_58722_72902# a_58775_45000# VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X621 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X622 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X623 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X624 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X625 a_20494_86900# RF_DCO_EN VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X626 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X627 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X628 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X629 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X630 a_32714_7900# a_23300_16100# a_32714_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X631 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X632 a_57394_72200# a_58722_72902# VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X633 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X634 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X635 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X636 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X637 TANK_P TANK_P cap_cmim l=13.4u w=13.4u
+X638 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X639 a_27394_2500# ACQ0 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X640 a_57394_85800# neelshin_prescaler_div4_0.CLK_IN VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X641 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X642 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X643 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X644 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X645 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X646 a_27394_7900# DCO_DITH VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X647 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X648 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X649 VSS a_20494_86900# a_24200_87014# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X650 PA_OUT_N a_65852_79000# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X651 a_65852_65400# a_61588_65400# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X652 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X653 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X654 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X655 a_39986_7900# TRK3 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X656 TANK_P a_2500_40400# cap_cmim l=3.6u w=3.6u
+X657 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X658 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X659 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X660 a_3700_40400# a_6594_35000# a_2500_40400# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X661 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X662 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X663 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X664 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X665 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X666 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X667 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X668 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X669 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X670 TANK_P a_3700_40400# cap_cmim l=3.6u w=3.6u
+X671 a_61588_63000# a_57394_45000# a_61588_58600# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X672 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X673 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X674 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X675 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X676 a_58034_38200# neelshin_prescaler_div4_0.CLK_IN a_59474_38200# VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.228p ps=1.58u w=1.2u l=0.13u
+X677 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X678 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X679 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X680 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X681 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X682 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X683 PA_OUT_P a_65852_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X684 a_65852_92600# a_61588_92600# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X685 a_21694_86900# a_24200_87014# VSS rppd l=7.5u w=1u
+X686 a_61588_65400# a_57394_45000# a_61588_69800# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X687 a_60156_92600# a_57394_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X688 a_2500_71200# VSS VSS rppd l=30u w=0.5u
+X689 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X690 VDD_PA a_65852_72200# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X691 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X692 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X693 a_60914_38200# a_59474_38200# VSS VSS sg13_lv_nmos ad=0.228p pd=1.58u as=0.408p ps=3.08u w=1.2u l=0.13u
+X694 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X695 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X696 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X697 VDD_PA a_61588_92600# a_65852_92600# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X698 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X699 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X700 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X701 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X702 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X703 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X704 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X705 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X706 a_61588_90200# a_64318_45000# a_61588_85800# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X707 a_61588_83400# a_57341_66102# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X708 TANK_P a_2500_32700# cap_cmim l=3.6u w=3.6u
+X709 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X710 a_67594_38200# a_62354_41600# a_67594_41600# VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.544p ps=3.88u w=1.6u l=0.13u
+X711 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X712 VSS a_50500_58100# a_50500_50014# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X713 a_36122_7900# a_23300_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X714 a_2500_40400# a_6594_35000# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X715 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X716 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X717 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X718 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X719 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X720 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X721 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X722 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X723 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X724 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X725 a_50500_50014# a_50500_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X726 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X727 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X728 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X729 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X730 a_21694_86900# a_20494_86900# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X731 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X732 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X733 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X734 VDD_PA a_57394_79000# a_60156_79000# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X735 a_50500_50014# a_50500_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X736 a_2500_48100# a_6594_42700# a_3700_48100# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X737 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X738 a_51362_7900# TRK5 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X739 VSS a_49300_58100# a_49300_50014# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X740 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X741 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X742 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X743 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X744 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X745 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X746 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X747 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X748 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X749 PA_OUT_P a_60156_72200# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X750 a_2500_48100# a_6594_42700# a_3700_48100# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X751 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X752 VDD_PA a_65852_92600# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X753 a_36122_7900# a_22100_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X754 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X755 a_58722_86502# a_64318_45000# VDD_PA VDD_PA sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X756 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X757 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X758 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X759 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X760 VDD_PA a_65852_85800# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X761 a_49300_50014# a_49300_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X762 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X763 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X764 a_2500_48100# VSS VSS rppd l=30u w=0.5u
+X765 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X766 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X767 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X768 a_57394_65400# RF_PA_EN VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X769 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X770 a_57394_79000# a_57341_66102# VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X771 a_49300_50014# a_49300_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X772 VSS a_59474_38200# a_60914_38200# VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.228p ps=1.58u w=1.2u l=0.13u
+X773 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X774 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X775 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X776 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X777 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X778 PA_OUT_P a_65852_72200# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X779 a_65852_58600# a_61588_58600# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X780 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X781 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X782 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X783 a_61588_92600# a_64318_45000# a_61588_97000# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X784 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X785 a_27394_18700# TRK7 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X786 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X787 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X788 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X789 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X790 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X791 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X792 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X793 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X794 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X795 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X796 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X797 a_2500_71200# a_6594_65800# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X798 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X799 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X800 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X801 a_62354_41600# a_56568_38164# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.456p pd=2.78u as=0.816p ps=5.48u w=2.4u l=0.13u
+X802 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X803 a_65852_85800# a_61588_85800# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X804 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X805 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X806 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X807 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X808 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X809 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X810 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X811 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X812 VDD_PA a_50500_58100# a_50500_50014# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X813 VDD_PA a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X814 a_44762_7900# TRK4 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X815 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X816 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X817 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X818 VDD_PA a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X819 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X820 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X821 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X822 VSS a_60156_72200# PA_OUT_P VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X823 a_3700_48100# a_6594_42700# a_2500_48100# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X824 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X825 a_57341_66102# a_49300_50014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X826 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X827 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X828 a_61588_83400# a_58775_45000# a_61588_79000# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X829 a_61588_76600# neelshin_prescaler_div4_0.CLK_IN VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X830 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X831 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X832 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X833 VDD_PA a_49300_50014# a_57341_66102# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X834 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X835 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X836 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X837 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X838 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X839 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X840 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X841 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X842 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X843 VDD_PA a_49300_58100# a_49300_50014# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X844 VDD_PA a_49300_50014# a_57341_66102# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X845 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X846 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X847 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X848 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X849 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X850 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X851 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X852 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X853 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X854 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X855 VDD_PA a_49300_50014# a_57341_66102# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X856 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X857 TANK_P a_2500_40400# cap_cmim l=3.6u w=3.6u
+X858 a_57394_92600# a_58722_86502# VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X859 a_3700_40400# a_6594_35000# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X860 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X861 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X862 VDD_PA a_57394_72200# a_60156_72200# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X863 a_50500_58100# a_50500_50014# VSS rppd l=40u w=0.5u
+X864 a_57394_45000# RF_PA_EN VDD_PA VDD_PA sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X865 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X866 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X867 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X868 TANK_P a_22100_16100# cap_cmim l=6.5u w=6.5u
+X869 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X870 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X871 PA_OUT_N a_60156_65400# VSS VSS sg13_lv_nmos ad=0.3325p pd=2.13u as=0.595p ps=4.18u w=1.75u l=0.13u
+X872 a_2500_48100# a_6594_42700# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X873 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X874 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X875 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X876 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X877 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X878 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X879 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X880 a_58681_45000# PA_PWR0 VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X881 VDD_DCO a_56568_38164# a_62354_41600# VDD_DCO sg13_lv_pmos ad=0.816p pd=5.48u as=0.456p ps=2.78u w=2.4u l=0.13u
+X882 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X883 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X884 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X885 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X886 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X887 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X888 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X889 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X890 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X891 a_59474_38200# neelshin_prescaler_div4_0.CLK_IN VDD_DCO VDD_DCO sg13_lv_pmos ad=0.304p pd=1.98u as=0.544p ps=3.88u w=1.6u l=0.13u
+X892 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X893 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X894 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X895 VDD_PA a_65852_58600# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.595p pd=4.18u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X896 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X897 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X898 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X899 a_57394_72200# neelshin_prescaler_div4_0.CLK_IN VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X900 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X901 PA_OUT_N a_60156_92600# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X902 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X903 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X904 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X905 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X906 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X907 PA_OUT_N a_65852_65400# VDD_PA VDD_PA sg13_lv_pmos ad=0.3325p pd=2.13u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X908 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X909 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X910 PA_OUT_N a_60156_92600# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X911 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X912 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X913 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X914 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X915 VDD_PA a_65852_92600# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X916 a_60156_72200# a_57394_72200# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X917 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X918 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X919 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X920 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X921 VDD_PA a_65852_85800# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X922 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X923 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X924 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X925 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X926 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X927 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X928 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X929 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X930 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X931 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X932 a_27394_7900# a_22100_16100# a_27394_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X933 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X934 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X935 VDD_PA a_65852_85800# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X936 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X937 a_6594_27300# PVT0 VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X938 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X939 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X940 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X941 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X942 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X943 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X944 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X945 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X946 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X947 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X948 a_29534_7900# TRK0 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X949 a_3700_71200# a_6594_65800# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X950 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X951 VDD_PA neelshin_prescaler_div4_0.CLK_IN a_61588_63000# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X952 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X953 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X954 VSS a_60156_65400# PA_OUT_N VSS sg13_lv_nmos ad=0.595p pd=4.18u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X955 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X956 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X957 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X958 a_61588_76600# a_58775_45000# a_61588_72200# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X959 a_61588_69800# a_57341_66102# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X960 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X961 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X962 VDD_DCO neelshin_prescaler_div4_0.CLK_IN a_59474_38200# VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.304p ps=1.98u w=1.6u l=0.13u
+X963 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X964 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X965 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X966 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X967 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X968 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X969 a_36122_7900# a_22100_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X970 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X971 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X972 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X973 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X974 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X975 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X976 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X977 a_2500_55800# a_6594_50400# a_3700_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X978 a_56568_38164# a_59474_38200# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.304p pd=1.98u as=0.544p ps=3.88u w=1.6u l=0.13u
+X979 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X980 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X981 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X982 VDD_PA neelshin_prescaler_div4_0.CLK_IN a_61588_90200# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X983 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.26u
+X984 TANK_P a_3700_48100# cap_cmim l=3.6u w=3.6u
+X985 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X986 VSS a_60156_92600# PA_OUT_N VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X987 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X988 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X989 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X990 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X991 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X992 a_57341_66102# a_49300_50014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X993 PA_OUT_N a_65852_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X994 VDD_PA a_57394_65400# a_60156_65400# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X995 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X996 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X997 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X998 a_36122_7900# a_23300_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X999 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1000 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1001 PA_OUT_N a_65852_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1002 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1003 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1004 a_65852_79000# a_61588_79000# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1005 PA_OUT_P a_60156_58600# VSS VSS sg13_lv_nmos ad=0.3325p pd=2.13u as=0.595p ps=4.18u w=1.75u l=0.13u
+X1006 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1007 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1008 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1009 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1010 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1011 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1012 a_6594_35000# PVT1 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1013 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1014 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1015 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1016 a_61588_72200# a_58775_45000# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1017 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1018 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1019 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1020 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1021 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1022 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1023 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1024 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1025 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1026 a_57394_65400# a_57341_66102# VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1027 a_3700_48100# a_6594_42700# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X1028 PA_OUT_P a_60156_85800# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1029 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1030 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1031 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1032 PA_OUT_P a_60156_85800# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X1033 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1034 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1035 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1036 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1037 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1038 a_60156_65400# a_57394_65400# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1039 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1040 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1041 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1042 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1043 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1044 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X1045 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1046 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1047 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X1048 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X1049 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1050 TANK_P a_2500_55800# cap_cmim l=3.6u w=3.6u
+X1051 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1052 VDD_PA a_65852_79000# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1053 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1054 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1055 VDD_DCO a_59474_38200# a_56568_38164# VDD_DCO sg13_lv_pmos ad=0.544p pd=3.88u as=0.304p ps=1.98u w=1.6u l=0.13u
+X1056 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1057 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1058 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1059 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X1060 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X1061 a_61588_97000# a_57341_66102# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1062 a_58775_45000# RF_PA_EN a_58681_45000# VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1063 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X1064 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1065 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1066 a_58034_38200# a_56594_38200# VSS VSS sg13_lv_nmos ad=0.228p pd=1.58u as=0.408p ps=3.08u w=1.2u l=0.13u
+X1067 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1068 a_2500_40400# a_6594_35000# a_3700_40400# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1069 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1070 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1071 TANK_P a_3700_32700# cap_cmim l=3.6u w=3.6u
+X1072 a_60156_92600# a_57394_92600# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1073 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1074 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1075 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1076 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1077 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1078 a_70154_38200# a_62354_41600# a_68874_38200# VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.408p ps=3.08u w=1.2u l=0.13u
+X1079 VSS a_24200_87014# a_24200_87014# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.26u
+X1080 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1081 VSS a_60156_58600# PA_OUT_P VSS sg13_lv_nmos ad=0.595p pd=4.18u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X1082 a_6594_58100# PVT4 VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X1083 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1084 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1085 a_65852_58600# a_61588_58600# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1086 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1087 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1088 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1089 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1090 VDD_PA a_57394_92600# a_60156_92600# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1091 a_61588_69800# a_57394_45000# a_61588_65400# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1092 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1093 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1094 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1095 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1096 a_57300_72200# a_58722_72902# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1097 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1098 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1099 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1100 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1101 a_6594_65800# PVT5 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1102 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1103 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X1104 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1105 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1106 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1107 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1108 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1109 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X1110 a_2500_55800# a_6594_50400# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X1111 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1112 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1113 a_51362_7900# TRK5 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X1114 TANK_P a_3700_48100# cap_cmim l=3.6u w=3.6u
+X1115 VDD_PA a_57341_66102# a_61588_83400# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1116 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1117 VSS a_60156_85800# PA_OUT_P VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1118 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1119 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1120 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.26u
+X1121 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1122 a_65852_85800# a_61588_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1123 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1124 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1125 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1126 a_57394_92600# a_57341_66102# VDD_PA VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1127 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1128 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1129 a_36122_7900# TRK2 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X1130 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1131 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1132 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1133 a_32978_2500# TANK_P a_32978_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1134 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1135 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1136 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1137 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1138 a_50500_50014# a_50500_58100# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1139 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1140 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1141 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1142 VDD_PA a_50500_58100# a_50500_50014# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1143 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1144 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1145 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1146 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1147 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1148 a_67541_38662# a_62354_41600# a_71434_38200# VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.408p ps=3.08u w=1.2u l=0.13u
+X1149 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1150 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1151 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1152 VDD_DCO a_20494_86900# a_21694_86900# VDD_DCO sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1153 a_61588_65400# a_57394_45000# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1154 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1155 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1156 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1157 a_3700_48100# a_6594_42700# a_2500_48100# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1158 VSS a_56594_38200# a_58034_38200# VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.228p ps=1.58u w=1.2u l=0.13u
+X1159 a_27394_2500# TANK_P a_27394_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X1160 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1161 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1162 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1163 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1164 a_44762_7900# a_23300_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1165 a_2500_63500# a_6594_58100# a_3700_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1166 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1167 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1168 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1169 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1170 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X1171 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1172 PA_OUT_N a_65852_92600# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1173 a_49300_50014# a_49300_58100# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1174 a_6594_35000# PVT1 VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X1175 VDD_PA a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1176 VDD_PA a_49300_58100# a_49300_50014# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1177 a_64318_45000# PA_PWR1 VDD_PA VDD_PA sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1178 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1179 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1180 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1181 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1182 a_60156_58600# a_57394_58600# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1183 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1184 a_61588_92600# a_64318_45000# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1185 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1186 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1187 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1188 a_6594_42700# PVT2 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1189 TANK_P a_2500_48100# cap_cmim l=3.6u w=3.6u
+X1190 PA_OUT_P a_65852_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1191 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X1192 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1193 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1194 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1195 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1196 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1197 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1198 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1199 VDD_PA a_65852_72200# PA_OUT_P VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1200 a_2500_32700# a_6594_27300# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X1201 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1202 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1203 a_61588_97000# a_64318_45000# a_61588_92600# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1204 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1205 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1206 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1207 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1208 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1209 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1210 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1211 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1212 a_60156_85800# a_57394_85800# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1213 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1214 a_3700_55800# a_6594_50400# a_2500_55800# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1215 a_36890_2500# TANK_P a_36890_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1216 VSS a_50500_58100# a_50500_50014# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1217 VSS a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1218 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1219 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1220 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1221 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1222 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1223 a_50500_50014# a_50500_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1224 a_58722_86502# a_64318_45000# VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X1225 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1226 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1227 VSS a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1228 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1229 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1230 a_44762_7900# TRK4 VDD_DCO VDD_DCO sg13_lv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.13u
+X1231 a_57300_65400# RF_PA_EN VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1232 a_50500_50014# a_50500_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1233 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1234 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1235 TANK_P TANK_P a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1236 a_2500_48100# a_6594_42700# a_3700_48100# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1237 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1238 PA_OUT_N a_60156_79000# VSS VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X1239 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1240 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1241 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1242 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1243 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1244 PA_OUT_P a_60156_72200# VSS VSS sg13_lv_nmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1245 a_2500_48100# a_6594_42700# a_3700_48100# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1246 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X1247 a_48554_2500# ACQ5 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X1248 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1249 VSS a_49300_58100# a_49300_50014# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1250 VSS a_49300_50014# a_57341_66102# VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1251 a_29546_2500# ACQ1 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X1252 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1253 VDD_PA a_65852_92600# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1254 VDD_PA neelshin_prescaler_div4_0.CLK_IN a_61588_76600# VDD_PA sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X1255 a_49300_50014# a_49300_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1256 a_57341_66102# a_49300_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1257 a_56594_38200# a_56568_38164# VSS VSS sg13_lv_nmos ad=0.152p pd=1.18u as=0.272p ps=2.28u w=0.8u l=0.13u
+X1258 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1259 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1260 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1261 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1262 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1263 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1264 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1265 a_22100_16100# TANK_P VSS rppd l=40u w=0.5u
+X1266 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1267 a_65852_79000# a_61588_79000# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X1268 a_6594_65800# PVT5 VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X1269 VSS a_49300_50014# a_57341_66102# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1270 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X1271 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1272 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1273 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1274 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1275 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1276 a_49300_50014# a_49300_58100# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1277 a_57341_66102# a_49300_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1278 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1279 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X1280 a_27394_7900# DCO_DITH VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X1281 a_57300_92600# a_58722_86502# VSS VSS sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X1282 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1283 a_3700_55800# a_6594_50400# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X1284 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1285 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1286 a_36122_7900# a_22100_16100# a_36122_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1287 a_30500_91300# TANK_P TANK_P VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1288 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1289 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1290 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1291 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1292 a_57341_66102# a_49300_50014# VDD_PA VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1293 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1294 a_32714_7900# a_22100_16100# a_32714_7900# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X1295 a_39986_7900# a_23300_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1296 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1297 TANK_P a_3700_55800# cap_cmim l=3.6u w=3.6u
+X1298 a_30500_91300# VSS cap_cmim l=44u w=44u
+X1299 a_61588_58600# a_57394_45000# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1300 a_3700_55800# VSS VSS rppd l=30u w=0.5u
+X1301 VDD_DCO TANK_P TANK_P VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1302 VSS a_24200_87014# a_30500_91300# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1303 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1304 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X1305 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1306 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1307 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1308 a_41762_2500# TANK_P a_41762_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1309 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1310 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1311 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1312 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1313 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1314 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1315 TANK_P a_2500_63500# cap_cmim l=3.6u w=3.6u
+X1316 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1317 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1318 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1319 a_61588_72200# neelshin_prescaler_div4_0.CLK_IN VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1320 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1321 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1322 a_44762_7900# a_22100_16100# a_44762_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1323 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1324 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1325 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1326 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1327 TANK_P a_2500_48100# cap_cmim l=3.6u w=3.6u
+X1328 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1329 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1330 a_61588_85800# a_64318_45000# VSS VSS sg13_lv_nmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=0.13u
+X1331 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1332 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1333 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1334 TANK_P a_3700_63500# cap_cmim l=3.6u w=3.6u
+X1335 VSS a_60156_92600# PA_OUT_N VSS sg13_lv_nmos ad=0.51p pd=3.68u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1336 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1337 VSS a_60156_79000# PA_OUT_N VSS sg13_lv_nmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1338 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1339 a_30500_91300# a_24200_87014# VSS VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.26u
+X1340 VDD_PA a_65852_65400# PA_OUT_N VDD_PA sg13_lv_pmos ad=0.595p pd=4.18u as=0.3325p ps=2.13u w=1.75u l=0.13u
+X1341 VDD_PA a_50500_50014# neelshin_prescaler_div4_0.CLK_IN VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1342 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1343 PA_OUT_P a_65852_58600# VDD_PA VDD_PA sg13_lv_pmos ad=0.3325p pd=2.13u as=0.595p ps=4.18u w=1.75u l=0.13u
+X1344 a_48554_2500# TANK_P a_48554_2500# VDD_DCO sg13_lv_pmos ad=85.49999f pd=0.83u as=0 ps=0 w=0.45u l=0.22u
+X1345 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1346 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1347 a_29546_2500# TANK_P a_29546_2500# VDD_DCO sg13_lv_pmos ad=0.153p pd=1.58u as=0 ps=0 w=0.45u l=0.22u
+X1348 VSS a_56568_38164# a_56594_38200# VSS sg13_lv_nmos ad=0.272p pd=2.28u as=0.152p ps=1.18u w=0.8u l=0.13u
+X1349 TANK_P a_3700_48100# cap_cmim l=3.6u w=3.6u
+X1350 a_51362_7900# a_22100_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1351 a_39986_7900# a_22100_16100# a_39986_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1352 a_57394_45000# RF_PA_EN VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X1353 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1354 a_27394_13300# TRK6 VSS VSS sg13_lv_nmos ad=0.136p pd=1.48u as=0.136p ps=1.48u w=0.4u l=0.13u
+X1355 a_51362_7900# a_23300_16100# a_51362_7900# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1356 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1357 a_6594_42700# PVT2 VSS VSS sg13_lv_nmos ad=0.17p pd=1.68u as=0.17p ps=1.68u w=0.5u l=0.13u
+X1358 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1359 a_3700_63500# a_6594_58100# a_2500_63500# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1360 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1361 a_71434_38200# a_70154_38200# VSS VSS sg13_lv_nmos ad=0.408p pd=3.08u as=0.408p ps=3.08u w=1.2u l=0.13u
+X1362 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=0.104p pd=1.34u as=0 ps=0 w=0.2u l=0.13u
+X1363 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1364 a_3700_71200# a_6594_65800# a_2500_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1365 a_3700_32700# a_6594_27300# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X1366 TANK_P a_2500_71200# cap_cmim l=3.6u w=3.6u
+X1367 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1368 TANK_P a_3700_71200# cap_cmim l=3.6u w=3.6u
+X1369 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1370 PA_OUT_P a_65852_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.285p ps=1.88u w=1.5u l=0.13u
+X1371 a_27394_13300# a_22100_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1372 a_2500_63500# a_6594_58100# VDD_DCO VDD_DCO sg13_lv_pmos ad=0.204p pd=1.88u as=0.204p ps=1.88u w=0.6u l=0.5u
+X1373 a_27394_18700# a_23300_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1374 a_27394_13300# a_23300_16100# a_27394_13300# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1375 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1376 a_27394_18700# a_22100_16100# a_27394_18700# VDD_DCO sg13_lv_pmos ad=59f pd=0.74u as=0 ps=0 w=0.2u l=0.13u
+X1377 a_2500_71200# a_6594_65800# a_3700_71200# VSS sg13_lv_nmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1378 VDD_PA a_49300_50014# a_57341_66102# VDD_PA sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1379 TANK_P TANK_P VDD_DCO VDD_DCO sg13_lv_pmos ad=0.38p pd=2.38u as=0.38p ps=2.38u w=2u l=0.13u
+X1380 PA_OUT_P a_65852_85800# VDD_PA VDD_PA sg13_lv_pmos ad=0.285p pd=1.88u as=0.51p ps=3.68u w=1.5u l=0.13u
+X1381 a_3700_32700# VSS VSS rppd l=30u w=0.5u
+C0 a_57341_66102# a_58722_86502# 1.39929f
+C1 a_57341_66102# a_57394_92600# 1.00742f
+C2 a_57341_66102# a_64318_45000# 1.15554f
+C3 a_57341_66102# a_61588_92600# 0.40985f
+C4 a_57341_66102# a_60156_92600# 0.36535f
+C5 a_57341_66102# a_61588_97000# 0.11808f
+C6 a_57341_66102# a_57300_92600# 0.21654f
+C7 a_57341_66102# neelshin_prescaler_div4_0.CLK_IN 7.41016f
+C8 a_57341_66102# a_58722_72902# 1.18844f
+C9 a_57341_66102# a_57394_79000# 1.00742f
+C10 a_57341_66102# a_58775_45000# 0.49955f
+C11 a_57341_66102# a_61588_79000# 0.40985f
+C12 a_57341_66102# a_60156_79000# 0.36535f
+C13 a_57341_66102# a_61588_83400# 0.11808f
+C14 a_57341_66102# a_57300_79000# 0.21654f
+C15 a_57341_66102# a_57394_65400# 1.00742f
+C16 a_57341_66102# a_57394_45000# 0.46544f
+C17 a_57341_66102# a_61588_65400# 0.40985f
+C18 a_57341_66102# a_60156_65400# 0.36535f
+C19 a_57341_66102# a_61588_69800# 0.11808f
+C20 a_57341_66102# a_57300_65400# 0.21654f
+C21 a_57341_66102# a_49300_58100# 0.14178f
+C22 a_57341_66102# a_49300_50014# 2.98396f
+C23 a_57341_66102# a_50500_58100# 0.13875f
+C24 a_57341_66102# a_50500_50014# 0.23766f
+C25 a_57341_66102# VDD_PA 5.93326f
+C26 a_57341_66102# RF_PA_EN 0.99724f
+C27 a_58722_86502# a_57394_92600# 0.71704f
+C28 a_58722_86502# a_64318_45000# 15.9482f
+C29 a_58722_86502# a_57300_92600# 0.38774f
+C30 a_58722_86502# neelshin_prescaler_div4_0.CLK_IN 1.40514f
+C31 a_58722_86502# a_57394_85800# 0.71704f
+C32 a_58722_86502# a_57300_85800# 0.38774f
+C33 a_58722_86502# a_58722_72902# 0.14556f
+C34 a_58722_86502# a_58775_45000# 7.17001f
+C35 a_58722_86502# a_57394_45000# 0.08949f
+C36 a_58722_86502# a_49300_58100# 0.01823f
+C37 a_58722_86502# a_49300_50014# 0.01823f
+C38 a_58722_86502# a_50500_58100# 0.02506f
+C39 a_58722_86502# a_50500_50014# 0.01823f
+C40 a_58722_86502# a_58681_45000# 0.52615f
+C41 a_58722_86502# a_64224_45000# 0.53558f
+C42 a_58722_86502# VDD_PA 1.29825f
+C43 a_58722_86502# RF_PA_EN 0.30798f
+C44 a_58722_86502# PA_PWR0 0.10408f
+C45 a_58722_86502# PA_PWR1 0.10346f
+C46 a_57394_92600# a_64318_45000# 0.76836f
+C47 a_57394_92600# a_60156_92600# 0.78105f
+C48 a_57394_92600# a_57300_92600# 0.4218f
+C49 a_57394_92600# VDD_PA 1.97751f
+C50 a_64318_45000# a_61588_92600# 1.03452f
+C51 a_64318_45000# a_60156_92600# 0.25429f
+C52 a_64318_45000# a_61588_97000# 0.44094f
+C53 a_64318_45000# a_57300_92600# 0.02597f
+C54 a_64318_45000# neelshin_prescaler_div4_0.CLK_IN 7.64701f
+C55 a_64318_45000# a_57394_85800# 0.76836f
+C56 a_64318_45000# a_61588_85800# 1.03452f
+C57 a_64318_45000# a_60156_85800# 0.25429f
+C58 a_64318_45000# a_61588_90200# 0.44094f
+C59 a_64318_45000# a_57300_85800# 0.02597f
+C60 a_64318_45000# a_58722_72902# 1.68302f
+C61 a_64318_45000# a_58775_45000# 0.20157f
+C62 a_64318_45000# a_57394_45000# 0.08044f
+C63 a_64318_45000# a_49300_58100# 0.02244f
+C64 a_64318_45000# a_49300_50014# 0.02244f
+C65 a_64318_45000# a_50500_58100# 0.02506f
+C66 a_64318_45000# a_50500_50014# 0.01823f
+C67 a_64318_45000# a_64224_45000# 0.29088f
+C68 a_64318_45000# VDD_PA 2.08228f
+C69 a_64318_45000# RF_PA_EN 1.13521f
+C70 a_64318_45000# PA_PWR0 0.1133f
+C71 a_64318_45000# PA_PWR1 1.04827f
+C72 a_61588_92600# a_60156_92600# 0.99008f
+C73 a_61588_92600# a_61588_97000# 0.4137f
+C74 a_61588_92600# a_65852_92600# 0.80115f
+C75 a_61588_92600# VDD_PA 0.96178f
+C76 a_60156_92600# a_61588_97000# 0.03882f
+C77 a_60156_92600# a_65852_92600# 0.56948f
+C78 a_60156_92600# a_57300_92600# 0.02366f
+C79 a_60156_92600# VDD_PA 0.88844f
+C80 a_60156_92600# PA_OUT_N 0.44137f
+C81 a_61588_97000# VDD_PA 1.66648f
+C82 a_65852_92600# VDD_PA 2.42447f
+C83 a_65852_92600# PA_OUT_N 0.40889f
+C84 a_30500_91300# a_24200_87014# 1.55532f
+C85 a_30500_91300# VDD_DCO 0.86057f
+C86 a_30500_91300# TANK_P 10.4838f
+C87 neelshin_prescaler_div4_0.CLK_IN a_57394_85800# 1.00742f
+C88 neelshin_prescaler_div4_0.CLK_IN a_61588_85800# 0.40985f
+C89 neelshin_prescaler_div4_0.CLK_IN a_60156_85800# 0.36535f
+C90 neelshin_prescaler_div4_0.CLK_IN a_61588_90200# 0.11808f
+C91 neelshin_prescaler_div4_0.CLK_IN a_57300_85800# 0.21654f
+C92 neelshin_prescaler_div4_0.CLK_IN a_58722_72902# 1.20712f
+C93 neelshin_prescaler_div4_0.CLK_IN a_58775_45000# 0.52124f
+C94 neelshin_prescaler_div4_0.CLK_IN a_57394_72200# 1.00742f
+C95 neelshin_prescaler_div4_0.CLK_IN a_61588_72200# 0.40985f
+C96 neelshin_prescaler_div4_0.CLK_IN a_60156_72200# 0.36535f
+C97 neelshin_prescaler_div4_0.CLK_IN a_61588_76600# 0.11808f
+C98 neelshin_prescaler_div4_0.CLK_IN a_57300_72200# 0.21654f
+C99 neelshin_prescaler_div4_0.CLK_IN a_57394_45000# 0.48485f
+C100 neelshin_prescaler_div4_0.CLK_IN a_57394_58600# 1.00742f
+C101 neelshin_prescaler_div4_0.CLK_IN a_61588_58600# 0.40985f
+C102 neelshin_prescaler_div4_0.CLK_IN a_60156_58600# 0.36535f
+C103 neelshin_prescaler_div4_0.CLK_IN a_61588_63000# 0.11808f
+C104 neelshin_prescaler_div4_0.CLK_IN a_57300_58600# 0.21654f
+C105 neelshin_prescaler_div4_0.CLK_IN a_49300_58100# 1.73534f
+C106 neelshin_prescaler_div4_0.CLK_IN a_49300_50014# 0.38962f
+C107 neelshin_prescaler_div4_0.CLK_IN a_50500_58100# 0.10959f
+C108 neelshin_prescaler_div4_0.CLK_IN a_50500_50014# 2.05324f
+C109 neelshin_prescaler_div4_0.CLK_IN a_56568_38164# 2.11764f
+C110 neelshin_prescaler_div4_0.CLK_IN a_59474_38200# 1.00681f
+C111 neelshin_prescaler_div4_0.CLK_IN a_56594_41600# 0.47533f
+C112 neelshin_prescaler_div4_0.CLK_IN a_56594_38200# 0.30151f
+C113 neelshin_prescaler_div4_0.CLK_IN a_62354_41600# 0.34657f
+C114 neelshin_prescaler_div4_0.CLK_IN a_58034_38200# 0.1115f
+C115 neelshin_prescaler_div4_0.CLK_IN a_60914_38200# 0.08979f
+C116 neelshin_prescaler_div4_0.CLK_IN VDD_PA 6.19877f
+C117 neelshin_prescaler_div4_0.CLK_IN VDD_DCO 1.14548f
+C118 neelshin_prescaler_div4_0.CLK_IN RF_PA_EN 1.3451f
+C119 a_57394_85800# a_60156_85800# 0.78105f
+C120 a_57394_85800# a_57300_85800# 0.4218f
+C121 a_57394_85800# VDD_PA 1.97751f
+C122 a_61588_85800# a_60156_85800# 0.99008f
+C123 a_61588_85800# a_61588_90200# 0.4137f
+C124 a_61588_85800# a_65852_85800# 0.80115f
+C125 a_61588_85800# VDD_PA 0.96178f
+C126 a_60156_85800# a_61588_90200# 0.03882f
+C127 a_60156_85800# a_65852_85800# 0.56948f
+C128 a_60156_85800# a_57300_85800# 0.02366f
+C129 a_60156_85800# VDD_PA 0.88844f
+C130 a_60156_85800# PA_OUT_P 0.44137f
+C131 a_61588_90200# VDD_PA 1.66648f
+C132 a_65852_85800# VDD_PA 2.42447f
+C133 a_65852_85800# PA_OUT_P 0.40889f
+C134 a_21694_86900# a_20494_86900# 0.27709f
+C135 a_21694_86900# a_24200_87014# 0.07972f
+C136 a_21694_86900# VDD_DCO 0.79729f
+C137 a_21694_86900# TANK_P 0.02823f
+C138 a_20494_86900# a_24200_87014# 0.29764f
+C139 a_20494_86900# VDD_DCO 1.07658f
+C140 a_20494_86900# TANK_P 0.06756f
+C141 a_20494_86900# RF_DCO_EN 0.25136f
+C142 a_24200_87014# TANK_P 0.21007f
+C143 a_24200_87014# RF_DCO_EN 0.04711f
+C144 a_58722_72902# a_57394_79000# 0.71704f
+C145 a_58722_72902# a_58775_45000# 11.4911f
+C146 a_58722_72902# a_57300_79000# 0.38774f
+C147 a_58722_72902# a_57394_72200# 0.71704f
+C148 a_58722_72902# a_57300_72200# 0.38774f
+C149 a_58722_72902# a_57394_45000# 4.28444f
+C150 a_58722_72902# a_49300_58100# 0.01823f
+C151 a_58722_72902# a_49300_50014# 0.01823f
+C152 a_58722_72902# a_50500_58100# 0.02506f
+C153 a_58722_72902# a_50500_50014# 0.01823f
+C154 a_58722_72902# a_58681_45000# 0.01048f
+C155 a_58722_72902# a_64224_45000# 0.03085f
+C156 a_58722_72902# VDD_PA 1.31983f
+C157 a_58722_72902# RF_PA_EN 0.34369f
+C158 a_58722_72902# PA_PWR0 0.10445f
+C159 a_58722_72902# PA_PWR1 0.13402f
+C160 a_57394_79000# a_58775_45000# 0.76836f
+C161 a_57394_79000# a_60156_79000# 0.78105f
+C162 a_57394_79000# a_57300_79000# 0.4218f
+C163 a_57394_79000# VDD_PA 1.97751f
+C164 a_58775_45000# a_61588_79000# 1.03452f
+C165 a_58775_45000# a_60156_79000# 0.25429f
+C166 a_58775_45000# a_61588_83400# 0.44094f
+C167 a_58775_45000# a_57300_79000# 0.02597f
+C168 a_58775_45000# a_57394_72200# 0.76836f
+C169 a_58775_45000# a_61588_72200# 1.03452f
+C170 a_58775_45000# a_60156_72200# 0.25429f
+C171 a_58775_45000# a_61588_76600# 0.44094f
+C172 a_58775_45000# a_57300_72200# 0.02597f
+C173 a_58775_45000# a_57394_45000# 0.81683f
+C174 a_58775_45000# a_49300_58100# 0.01823f
+C175 a_58775_45000# a_49300_50014# 0.01823f
+C176 a_58775_45000# a_50500_58100# 0.02506f
+C177 a_58775_45000# a_50500_50014# 0.01823f
+C178 a_58775_45000# a_58681_45000# 0.28199f
+C179 a_58775_45000# VDD_PA 2.07082f
+C180 a_58775_45000# RF_PA_EN 1.2186f
+C181 a_58775_45000# PA_PWR0 0.79407f
+C182 a_58775_45000# PA_PWR1 0.62261f
+C183 a_61588_79000# a_60156_79000# 0.99022f
+C184 a_61588_79000# a_61588_83400# 0.4137f
+C185 a_61588_79000# a_65852_79000# 0.80643f
+C186 a_61588_79000# VDD_PA 0.96175f
+C187 a_60156_79000# a_61588_83400# 0.03882f
+C188 a_60156_79000# a_65852_79000# 0.56389f
+C189 a_60156_79000# a_57300_79000# 0.02366f
+C190 a_60156_79000# VDD_PA 0.88844f
+C191 a_60156_79000# PA_OUT_N 0.65616f
+C192 a_61588_83400# VDD_PA 1.66648f
+C193 a_65852_79000# VDD_PA 1.77509f
+C194 a_65852_79000# PA_OUT_N 0.35795f
+C195 a_57394_72200# a_60156_72200# 0.78105f
+C196 a_57394_72200# a_57300_72200# 0.4218f
+C197 a_57394_72200# VDD_PA 1.97751f
+C198 a_61588_72200# a_60156_72200# 0.99022f
+C199 a_61588_72200# a_61588_76600# 0.4137f
+C200 a_61588_72200# a_65852_72200# 0.80643f
+C201 a_61588_72200# VDD_PA 0.96175f
+C202 a_60156_72200# a_61588_76600# 0.03882f
+C203 a_60156_72200# a_65852_72200# 0.56389f
+C204 a_60156_72200# a_57300_72200# 0.02366f
+C205 a_60156_72200# VDD_PA 0.88844f
+C206 a_60156_72200# PA_OUT_P 0.65616f
+C207 a_61588_76600# VDD_PA 1.66648f
+C208 a_65852_72200# VDD_PA 1.77509f
+C209 a_65852_72200# PA_OUT_P 0.35795f
+C210 a_2500_71200# a_3700_71200# 15.90489f
+C211 a_2500_71200# a_6594_65800# 5.11508f
+C212 a_2500_71200# VDD_DCO 0.88192f
+C213 a_2500_71200# TANK_P 14.2117f
+C214 a_2500_71200# PVT5 0.42112f
+C215 a_3700_71200# a_6594_65800# 2.36224f
+C216 a_3700_71200# VDD_DCO 0.84386f
+C217 a_3700_71200# TANK_P 14.711f
+C218 a_3700_71200# PVT5 0.22723f
+C219 a_57394_65400# a_57394_45000# 0.76836f
+C220 a_57394_65400# a_60156_65400# 0.78105f
+C221 a_57394_65400# a_57300_65400# 0.4218f
+C222 a_57394_65400# VDD_PA 1.97751f
+C223 a_57394_65400# RF_PA_EN 0.71704f
+C224 a_57394_45000# a_61588_65400# 1.03452f
+C225 a_57394_45000# a_60156_65400# 0.25429f
+C226 a_57394_45000# a_61588_69800# 0.44094f
+C227 a_57394_45000# a_57300_65400# 0.02597f
+C228 a_57394_45000# a_57394_58600# 0.76836f
+C229 a_57394_45000# a_61588_58600# 1.03452f
+C230 a_57394_45000# a_60156_58600# 0.25429f
+C231 a_57394_45000# a_61588_63000# 0.44094f
+C232 a_57394_45000# a_57300_58600# 0.02597f
+C233 a_57394_45000# a_49300_58100# 0.01823f
+C234 a_57394_45000# a_49300_50014# 0.01823f
+C235 a_57394_45000# a_50500_58100# 0.02506f
+C236 a_57394_45000# a_50500_50014# 0.01823f
+C237 a_57394_45000# a_58681_45000# 0.26116f
+C238 a_57394_45000# VDD_PA 1.17039f
+C239 a_57394_45000# RF_PA_EN 7.08731f
+C240 a_57394_45000# PA_PWR0 0.09866f
+C241 a_57394_45000# PA_PWR1 0.78145f
+C242 a_61588_65400# a_60156_65400# 0.99359f
+C243 a_61588_65400# a_61588_69800# 0.4137f
+C244 a_61588_65400# a_65852_65400# 0.80661f
+C245 a_61588_65400# VDD_PA 0.96172f
+C246 a_6594_65800# VDD_DCO 1.38049f
+C247 a_6594_65800# TANK_P 0.07651f
+C248 a_6594_65800# PVT5 0.71006f
+C249 a_60156_65400# a_61588_69800# 0.03882f
+C250 a_60156_65400# a_65852_65400# 0.54562f
+C251 a_60156_65400# a_57300_65400# 0.02366f
+C252 a_60156_65400# VDD_PA 0.88844f
+C253 a_60156_65400# PA_OUT_N 0.72671f
+C254 a_61588_69800# VDD_PA 1.66648f
+C255 a_65852_65400# VDD_PA 1.57393f
+C256 a_65852_65400# PA_OUT_N 0.37381f
+C257 a_57300_65400# RF_PA_EN 0.38779f
+C258 a_2500_63500# a_3700_63500# 9.46616f
+C259 a_2500_63500# a_6594_58100# 2.76155f
+C260 a_2500_63500# VDD_DCO 0.84588f
+C261 a_2500_63500# TANK_P 7.11204f
+C262 a_2500_63500# PVT4 0.42112f
+C263 a_3700_63500# a_6594_58100# 1.48169f
+C264 a_3700_63500# VDD_DCO 0.84064f
+C265 a_3700_63500# TANK_P 7.5037f
+C266 a_3700_63500# PVT4 0.22723f
+C267 a_57394_58600# a_60156_58600# 0.78105f
+C268 a_57394_58600# a_57300_58600# 0.4218f
+C269 a_57394_58600# VDD_PA 1.97751f
+C270 a_57394_58600# RF_PA_EN 0.71704f
+C271 a_61588_58600# a_60156_58600# 0.99359f
+C272 a_61588_58600# a_61588_63000# 0.4137f
+C273 a_61588_58600# a_65852_58600# 0.80661f
+C274 a_61588_58600# VDD_PA 0.96172f
+C275 a_60156_58600# a_61588_63000# 0.03882f
+C276 a_60156_58600# a_65852_58600# 0.54562f
+C277 a_60156_58600# a_57300_58600# 0.02366f
+C278 a_60156_58600# VDD_PA 0.88844f
+C279 a_60156_58600# PA_OUT_P 0.72671f
+C280 a_61588_63000# VDD_PA 1.66648f
+C281 a_65852_58600# VDD_PA 1.57393f
+C282 a_65852_58600# PA_OUT_P 0.37381f
+C283 a_6594_58100# VDD_DCO 1.33905f
+C284 a_6594_58100# PVT4 0.71006f
+C285 a_57300_58600# RF_PA_EN 0.38779f
+C286 a_49300_58100# a_49300_50014# 3.14221f
+C287 a_49300_58100# a_50500_58100# 0.70697f
+C288 a_49300_58100# a_50500_50014# 0.40973f
+C289 a_49300_58100# VDD_PA 1.16937f
+C290 a_49300_58100# TANK_P 0.92872f
+C291 a_49300_58100# RF_PA_EN 0.0268f
+C292 a_2500_55800# a_3700_55800# 6.35061f
+C293 a_2500_55800# a_6594_50400# 1.95317f
+C294 a_2500_55800# VDD_DCO 0.84588f
+C295 a_2500_55800# TANK_P 3.59623f
+C296 a_2500_55800# PVT3 0.42112f
+C297 a_3700_55800# a_6594_50400# 1.14322f
+C298 a_3700_55800# VDD_DCO 0.84064f
+C299 a_3700_55800# TANK_P 4.0062f
+C300 a_3700_55800# PVT3 0.22723f
+C301 a_6594_50400# VDD_DCO 1.33307f
+C302 a_6594_50400# PVT3 0.71006f
+C303 a_49300_50014# a_50500_58100# 0.16578f
+C304 a_49300_50014# a_50500_50014# 0.48173f
+C305 a_49300_50014# VDD_PA 3.70254f
+C306 a_49300_50014# RF_PA_EN 0.0268f
+C307 a_50500_58100# a_50500_50014# 2.15636f
+C308 a_50500_58100# VDD_PA 1.23308f
+C309 a_50500_58100# TANK_P 0.93068f
+C310 a_50500_58100# RF_PA_EN 0.03363f
+C311 a_50500_50014# VDD_PA 3.7292f
+C312 a_50500_50014# RF_PA_EN 0.0268f
+C313 a_2500_48100# a_3700_48100# 4.49876f
+C314 a_2500_48100# a_6594_42700# 1.55156f
+C315 a_2500_48100# VDD_DCO 0.84588f
+C316 a_2500_48100# TANK_P 1.83615f
+C317 a_2500_48100# PVT2 0.42112f
+C318 a_3700_48100# a_6594_42700# 0.97332f
+C319 a_3700_48100# VDD_DCO 0.84064f
+C320 a_3700_48100# TANK_P 2.06665f
+C321 a_3700_48100# PVT2 0.22723f
+C322 a_6594_42700# VDD_DCO 1.33008f
+C323 a_6594_42700# PVT2 0.71006f
+C324 a_58681_45000# RF_PA_EN 0.203f
+C325 a_58681_45000# PA_PWR0 0.37402f
+C326 a_64224_45000# RF_PA_EN 0.20154f
+C327 a_64224_45000# PA_PWR1 0.37411f
+C328 a_56568_38164# a_59474_38200# 0.44563f
+C329 a_56568_38164# a_56594_41600# 0.10329f
+C330 a_56568_38164# a_56594_38200# 0.81714f
+C331 a_56568_38164# a_62354_41600# 1.13049f
+C332 a_56568_38164# a_58034_38200# 0.01916f
+C333 a_56568_38164# a_60914_38200# 0.31914f
+C334 a_56568_38164# VDD_DCO 1.93303f
+C335 a_67541_38662# a_62354_41600# 1.90364f
+C336 a_67541_38662# a_70154_38200# 0.44928f
+C337 a_67541_38662# a_67594_41600# 0.10609f
+C338 a_67541_38662# a_67594_38200# 0.69295f
+C339 a_67541_38662# a_68874_38200# 0.01872f
+C340 a_67541_38662# a_71434_38200# 0.16466f
+C341 a_67541_38662# VDD_DCO 1.50295f
+C342 a_67541_38662# CLK_DIV4 1.0348f
+C343 a_59474_38200# a_56594_38200# 0.03518f
+C344 a_59474_38200# a_58034_38200# 0.30407f
+C345 a_59474_38200# a_60914_38200# 0.36575f
+C346 a_59474_38200# VDD_DCO 1.3689f
+C347 a_56594_41600# a_56594_38200# 0.38566f
+C348 a_56594_41600# VDD_DCO 1.52852f
+C349 a_56594_38200# a_58034_38200# 0.39534f
+C350 a_56594_38200# VDD_DCO 0.54701f
+C351 a_62354_41600# a_70154_38200# 0.94406f
+C352 a_62354_41600# a_67594_41600# 0.41877f
+C353 a_62354_41600# a_67594_38200# 0.31988f
+C354 a_62354_41600# a_68874_38200# 0.12748f
+C355 a_62354_41600# a_71434_38200# 0.09922f
+C356 a_62354_41600# VDD_DCO 1.78174f
+C357 a_62354_41600# CLK_DIV4 0.36693f
+C358 a_70154_38200# a_67594_38200# 0.03851f
+C359 a_70154_38200# a_68874_38200# 0.14989f
+C360 a_70154_38200# a_71434_38200# 0.26169f
+C361 a_70154_38200# VDD_DCO 1.07052f
+C362 a_67594_41600# a_67594_38200# 0.19965f
+C363 a_67594_41600# VDD_DCO 1.25744f
+C364 a_67594_38200# a_68874_38200# 0.29381f
+C365 a_67594_38200# VDD_DCO 0.59317f
+C366 a_2500_40400# a_3700_40400# 3.76291f
+C367 a_2500_40400# a_6594_35000# 1.37632f
+C368 a_2500_40400# VDD_DCO 0.84588f
+C369 a_2500_40400# TANK_P 0.99848f
+C370 a_2500_40400# PVT1 0.42112f
+C371 a_3700_40400# a_6594_35000# 0.90029f
+C372 a_3700_40400# VDD_DCO 0.84064f
+C373 a_3700_40400# TANK_P 1.22898f
+C374 a_3700_40400# PVT1 0.22723f
+C375 a_6594_35000# VDD_DCO 1.32858f
+C376 a_6594_35000# PVT1 0.71006f
+C377 a_2500_32700# a_3700_32700# 3.40407f
+C378 a_2500_32700# a_6594_27300# 1.33653f
+C379 a_2500_32700# VDD_DCO 0.84588f
+C380 a_2500_32700# TANK_P 0.57586f
+C381 a_2500_32700# PVT0 0.42112f
+C382 a_3700_32700# a_6594_27300# 0.87278f
+C383 a_3700_32700# VDD_DCO 0.84064f
+C384 a_3700_32700# TANK_P 0.79762f
+C385 a_3700_32700# PVT0 0.22723f
+C386 a_6594_27300# VDD_DCO 1.32784f
+C387 a_6594_27300# PVT0 0.71006f
+C388 a_27394_18700# a_23300_16100# 6.73096f
+C389 a_27394_18700# a_22100_16100# 6.621f
+C390 a_27394_18700# a_27394_13300# 0.01199f
+C391 a_27394_18700# VDD_DCO 15.9243f
+C392 a_27394_18700# TANK_P 0.03014f
+C393 a_27394_18700# TRK7 0.65935f
+C394 a_23300_16100# a_22100_16100# 16.07556f
+C395 a_23300_16100# a_27394_13300# 3.4054f
+C396 a_23300_16100# a_27394_7900# 0.36547f
+C397 a_23300_16100# a_29534_7900# 0.28604f
+C398 a_23300_16100# a_32714_7900# 0.4392f
+C399 a_23300_16100# a_36122_7900# 0.51045f
+C400 a_23300_16100# a_39986_7900# 0.68238f
+C401 a_23300_16100# a_44762_7900# 0.9946f
+C402 a_23300_16100# a_51362_7900# 1.73492f
+C403 a_23300_16100# VDD_DCO 14.3293f
+C404 a_23300_16100# TANK_P 1.1073f
+C405 a_23300_16100# TRK7 0.92107f
+C406 a_23300_16100# TRK6 0.20867f
+C407 a_23300_16100# DCO_DITH 0.12276f
+C408 a_23300_16100# TRK0 0.10493f
+C409 a_23300_16100# TRK1 0.11942f
+C410 a_23300_16100# TRK2 0.11926f
+C411 a_23300_16100# TRK3 0.11911f
+C412 a_23300_16100# TRK4 0.10655f
+C413 a_23300_16100# TRK5 0.10737f
+C414 a_22100_16100# a_27394_13300# 3.34954f
+C415 a_22100_16100# a_27394_7900# 0.25608f
+C416 a_22100_16100# a_29534_7900# 0.24047f
+C417 a_22100_16100# a_32714_7900# 0.33244f
+C418 a_22100_16100# a_36122_7900# 0.41761f
+C419 a_22100_16100# a_39986_7900# 0.6042f
+C420 a_22100_16100# a_44762_7900# 0.97652f
+C421 a_22100_16100# a_51362_7900# 1.71491f
+C422 a_22100_16100# VDD_DCO 13.9071f
+C423 a_22100_16100# TANK_P 1.46443f
+C424 a_22100_16100# TRK7 0.24971f
+C425 a_22100_16100# TRK6 0.25705f
+C426 a_22100_16100# DCO_DITH 0.13037f
+C427 a_22100_16100# TRK0 0.26453f
+C428 a_22100_16100# TRK1 0.26453f
+C429 a_22100_16100# TRK2 0.25431f
+C430 a_22100_16100# TRK3 0.23991f
+C431 a_22100_16100# TRK4 0.22063f
+C432 a_22100_16100# TRK5 0.19975f
+C433 a_27394_13300# a_27394_7900# 0.01199f
+C434 a_27394_13300# VDD_DCO 8.06815f
+C435 a_27394_13300# TRK7 0.01258f
+C436 a_27394_13300# TRK6 0.77571f
+C437 a_27394_7900# a_29534_7900# 0.05405f
+C438 a_27394_7900# a_27394_2500# 0.01199f
+C439 a_27394_7900# VDD_DCO 1.15498f
+C440 a_27394_7900# TRK7 0.01256f
+C441 a_27394_7900# TRK6 0.15915f
+C442 a_27394_7900# DCO_DITH 0.80437f
+C443 a_29534_7900# a_32714_7900# 0.05663f
+C444 a_29534_7900# a_29546_2500# 0.01154f
+C445 a_29534_7900# VDD_DCO 1.3623f
+C446 a_29534_7900# TRK6 0.01718f
+C447 a_29534_7900# TRK0 0.8038f
+C448 a_32714_7900# a_36122_7900# 0.04721f
+C449 a_32714_7900# VDD_DCO 1.44874f
+C450 a_32714_7900# TRK1 0.80399f
+C451 a_36122_7900# a_39986_7900# 0.043f
+C452 a_36122_7900# VDD_DCO 1.6086f
+C453 a_36122_7900# TRK2 0.80412f
+C454 a_39986_7900# a_44762_7900# 0.03774f
+C455 a_39986_7900# VDD_DCO 1.96408f
+C456 a_39986_7900# TRK3 0.80417f
+C457 a_44762_7900# a_51362_7900# 0.01193f
+C458 a_44762_7900# VDD_DCO 2.64116f
+C459 a_44762_7900# TRK4 0.8038f
+C460 a_51362_7900# VDD_DCO 4.31025f
+C461 a_51362_7900# TRK5 0.8038f
+C462 a_27394_2500# a_29546_2500# 0.05665f
+C463 a_27394_2500# VDD_DCO 1.14655f
+C464 a_27394_2500# TANK_P 0.65124f
+C465 a_27394_2500# TRK7 0.01063f
+C466 a_27394_2500# TRK6 0.13353f
+C467 a_27394_2500# DCO_DITH 0.24119f
+C468 a_27394_2500# ACQ0 0.67003f
+C469 a_27394_2500# ACQ1 0.01934f
+C470 a_29546_2500# a_32978_2500# 0.04964f
+C471 a_29546_2500# VDD_DCO 1.37304f
+C472 a_29546_2500# TANK_P 0.78996f
+C473 a_29546_2500# TRK6 0.01355f
+C474 a_29546_2500# TRK0 0.2106f
+C475 a_29546_2500# ACQ1 0.66951f
+C476 a_32978_2500# a_36890_2500# 0.04513f
+C477 a_32978_2500# VDD_DCO 1.57907f
+C478 a_32978_2500# TANK_P 1.09332f
+C479 a_32978_2500# TRK1 0.32304f
+C480 a_32978_2500# TRK2 0.02425f
+C481 a_32978_2500# ACQ2 0.65721f
+C482 a_36890_2500# a_41762_2500# 0.03996f
+C483 a_36890_2500# VDD_DCO 1.89373f
+C484 a_36890_2500# TANK_P 1.62508f
+C485 a_36890_2500# TRK2 0.08922f
+C486 a_36890_2500# TRK3 0.12886f
+C487 a_36890_2500# ACQ3 0.66398f
+C488 a_41762_2500# a_48554_2500# 0.01453f
+C489 a_41762_2500# VDD_DCO 2.49111f
+C490 a_41762_2500# TANK_P 2.6511f
+C491 a_41762_2500# TRK4 0.12167f
+C492 a_41762_2500# ACQ4 0.66951f
+C493 a_48554_2500# VDD_DCO 4.0274f
+C494 a_48554_2500# TANK_P 4.80296f
+C495 a_48554_2500# TRK5 0.14369f
+C496 a_48554_2500# ACQ5 0.66916f
+C497 VDD_PA PA_OUT_N 10.7173f
+C498 VDD_PA PA_OUT_P 8.65573f
+C499 VDD_PA RF_PA_EN 2.09725f
+C500 VDD_PA PA_PWR0 0.3168f
+C501 VDD_PA PA_PWR1 0.33654f
+C502 VDD_DCO TANK_P 39.213f
+C503 VDD_DCO RF_DCO_EN 0.45358f
+C504 VDD_DCO RF_PA_EN 0.32914f
+C505 VDD_DCO PVT5 0.38649f
+C506 VDD_DCO PVT4 0.38649f
+C507 VDD_DCO PVT3 0.38649f
+C508 VDD_DCO PA_PWR0 0.31747f
+C509 VDD_DCO PA_PWR1 0.32475f
+C510 VDD_DCO PVT2 0.38649f
+C511 VDD_DCO CLK_DIV4 0.90848f
+C512 VDD_DCO PVT1 0.38649f
+C513 VDD_DCO PVT0 0.38649f
+C514 VDD_DCO TRK7 1.7425f
+C515 VDD_DCO TRK6 0.86423f
+C516 VDD_DCO DCO_DITH 0.55916f
+C517 VDD_DCO TRK0 0.60479f
+C518 VDD_DCO TRK1 0.61475f
+C519 VDD_DCO TRK2 0.83648f
+C520 VDD_DCO TRK3 0.55703f
+C521 VDD_DCO TRK4 0.52901f
+C522 VDD_DCO TRK5 0.5222f
+C523 VDD_DCO ACQ0 0.24534f
+C524 VDD_DCO ACQ1 0.2449f
+C525 VDD_DCO ACQ2 0.24377f
+C526 VDD_DCO ACQ3 0.24377f
+C527 VDD_DCO ACQ4 0.2449f
+C528 VDD_DCO ACQ5 0.2449f
+C529 PA_OUT_N PA_OUT_P 3.15495f
+C530 TANK_P RF_DCO_EN 0.04334f
+C531 TANK_P TRK7 0.0878f
+C532 TANK_P TRK6 0.18854f
+C533 TANK_P DCO_DITH 0.11616f
+C534 TANK_P TRK0 0.09071f
+C535 TANK_P TRK1 0.08054f
+C536 TANK_P TRK2 0.11153f
+C537 TANK_P TRK3 0.20566f
+C538 TANK_P TRK4 0.13983f
+C539 TANK_P TRK5 0.14994f
+C540 TANK_P ACQ0 0.25592f
+C541 TANK_P ACQ1 0.38609f
+C542 TANK_P ACQ2 0.38438f
+C543 TANK_P ACQ3 0.36099f
+C544 TANK_P ACQ4 0.3289f
+C545 TANK_P ACQ5 0.30904f
+C546 RF_PA_EN PA_PWR0 3.22071f
+C547 RF_PA_EN PA_PWR1 0.61774f
+C548 PA_PWR0 PA_PWR1 5.35592f
+C549 TRK7 TRK6 0.02034f
+C550 TRK7 DCO_DITH 0.02215f
+C551 TRK7 ACQ0 0.38916f
+C552 TRK6 DCO_DITH 0.96986f
+C553 TRK6 TRK0 0.24096f
+C554 TRK6 ACQ1 0.78188f
+C555 DCO_DITH TRK0 0.01719f
+C556 DCO_DITH ACQ0 0.19184f
+C557 DCO_DITH ACQ1 0.01371f
+C558 TRK0 ACQ1 0.19456f
+C559 TRK1 ACQ2 0.28768f
+C560 TRK2 ACQ3 0.81266f
+C561 TRK3 ACQ4 0.40506f
+C562 ACQ0 ACQ1 0.01169f
+C563 ACQ5 VSS 3.1917f
+C564 ACQ4 VSS 2.84618f
+C565 ACQ3 VSS 2.79449f
+C566 ACQ2 VSS 2.85769f
+C567 ACQ1 VSS 2.49571f
+C568 ACQ0 VSS 2.7221f
+C569 TRK5 VSS 4.77123f
+C570 TRK4 VSS 4.74132f
+C571 TRK3 VSS 4.37645f
+C572 TRK2 VSS 4.33264f
+C573 TRK1 VSS 4.37006f
+C574 TRK0 VSS 4.0814f
+C575 DCO_DITH VSS 3.7408f
+C576 TRK6 VSS 5.01625f
+C577 TRK7 VSS 7.36262f
+C578 PVT0 VSS 3.60977f
+C579 PVT1 VSS 3.60977f
+C580 CLK_DIV4 VSS 3.51817f
+C581 PVT2 VSS 3.60977f
+C582 PA_PWR1 VSS 14.0068f
+C583 PA_PWR0 VSS 9.63384f
+C584 PVT3 VSS 3.60977f
+C585 PVT4 VSS 3.60977f
+C586 PVT5 VSS 3.60977f
+C587 RF_PA_EN VSS 23.4122f
+C588 RF_DCO_EN VSS 10.86f
+C589 PA_OUT_P VSS 27.5155f
+C590 TANK_P VSS 0.57387p
+C591 PA_OUT_N VSS 25.9023f
+C592 VDD_DCO VSS 0.21266p
+C593 VDD_PA VSS 74.3574f
+C594 a_48554_2500# VSS 7.94719f ; **FLOATING
+C595 a_41762_2500# VSS 5.06214f ; **FLOATING
+C596 a_36890_2500# VSS 3.59801f ; **FLOATING
+C597 a_32978_2500# VSS 2.97071f ; **FLOATING
+C598 a_29546_2500# VSS 2.62162f ; **FLOATING
+C599 a_27394_2500# VSS 2.18009f ; **FLOATING
+C600 a_51362_7900# VSS 7.74559f ; **FLOATING
+C601 a_44762_7900# VSS 4.96963f ; **FLOATING
+C602 a_39986_7900# VSS 3.5569f ; **FLOATING
+C603 a_36122_7900# VSS 2.95578f ; **FLOATING
+C604 a_32714_7900# VSS 2.57253f ; **FLOATING
+C605 a_29534_7900# VSS 2.61793f ; **FLOATING
+C606 a_27394_7900# VSS 2.15001f ; **FLOATING
+C607 a_27394_13300# VSS 14.0593f ; **FLOATING
+C608 a_22100_16100# VSS 72.90575f ; **FLOATING
+C609 a_23300_16100# VSS 62.98305f ; **FLOATING
+C610 a_27394_18700# VSS 27.136f ; **FLOATING
+C611 a_6594_27300# VSS 4.06947f ; **FLOATING
+C612 a_3700_32700# VSS 12.80659f ; **FLOATING
+C613 a_2500_32700# VSS 11.00945f ; **FLOATING
+C614 a_71434_38200# VSS 1.67275f ; **FLOATING
+C615 a_68874_38200# VSS 1.71443f ; **FLOATING
+C616 a_60914_38200# VSS 1.92471f ; **FLOATING
+C617 a_58034_38200# VSS 1.97161f ; **FLOATING
+C618 a_6594_35000# VSS 4.42898f ; **FLOATING
+C619 a_3700_40400# VSS 13.48239f ; **FLOATING
+C620 a_2500_40400# VSS 11.61358f ; **FLOATING
+C621 a_67594_38200# VSS 2.25813f ; **FLOATING
+C622 a_67594_41600# VSS 0.65618f ; **FLOATING
+C623 a_70154_38200# VSS 2.55246f ; **FLOATING
+C624 a_62354_41600# VSS 6.92903f ; **FLOATING
+C625 a_56594_38200# VSS 2.56306f ; **FLOATING
+C626 a_56594_41600# VSS 0.71097f ; **FLOATING
+C627 a_59474_38200# VSS 2.80077f ; **FLOATING
+C628 a_67541_38662# VSS 5.1758f ; **FLOATING
+C629 a_56568_38164# VSS 5.70938f ; **FLOATING
+C630 a_64224_45000# VSS 2.40954f ; **FLOATING
+C631 a_58681_45000# VSS 2.30613f ; **FLOATING
+C632 a_6594_42700# VSS 5.1461f ; **FLOATING
+C633 a_3700_48100# VSS 14.81749f ; **FLOATING
+C634 a_2500_48100# VSS 12.85178f ; **FLOATING
+C635 a_50500_50014# VSS 11.58278f ; **FLOATING
+C636 a_50500_58100# VSS 11.379f ; **FLOATING
+C637 a_49300_50014# VSS 12.3893f ; **FLOATING
+C638 a_6594_50400# VSS 6.57604f ; **FLOATING
+C639 a_3700_55800# VSS 16.63419f ; **FLOATING
+C640 a_2500_55800# VSS 14.23608f ; **FLOATING
+C641 a_49300_58100# VSS 11.62482f ; **FLOATING
+C642 a_57300_58600# VSS 2.87058f ; **FLOATING
+C643 a_6594_58100# VSS 9.52086f ; **FLOATING
+C644 a_65852_58600# VSS 2.78132f ; **FLOATING
+C645 a_61588_63000# VSS 1.44381f ; **FLOATING
+C646 a_60156_58600# VSS 4.29089f ; **FLOATING
+C647 a_61588_58600# VSS 4.86131f ; **FLOATING
+C648 a_57394_58600# VSS 3.88732f ; **FLOATING
+C649 a_3700_63500# VSS 20.79718f ; **FLOATING
+C650 a_2500_63500# VSS 17.97988f ; **FLOATING
+C651 a_57300_65400# VSS 2.87058f ; **FLOATING
+C652 a_65852_65400# VSS 2.78132f ; **FLOATING
+C653 a_61588_69800# VSS 1.44381f ; **FLOATING
+C654 a_60156_65400# VSS 4.29089f ; **FLOATING
+C655 a_6594_65800# VSS 16.7455f ; **FLOATING
+C656 a_61588_65400# VSS 4.86131f ; **FLOATING
+C657 a_57394_45000# VSS 11.0451f ; **FLOATING
+C658 a_57394_65400# VSS 3.88732f ; **FLOATING
+C659 a_3700_71200# VSS 30.26628f ; **FLOATING
+C660 a_2500_71200# VSS 25.39638f ; **FLOATING
+C661 a_57300_72200# VSS 2.87058f ; **FLOATING
+C662 a_65852_72200# VSS 3.03056f ; **FLOATING
+C663 a_61588_76600# VSS 1.44381f ; **FLOATING
+C664 a_60156_72200# VSS 4.51525f ; **FLOATING
+C665 a_61588_72200# VSS 4.86563f ; **FLOATING
+C666 a_57394_72200# VSS 3.88732f ; **FLOATING
+C667 a_57300_79000# VSS 2.87058f ; **FLOATING
+C668 a_65852_79000# VSS 3.03056f ; **FLOATING
+C669 a_61588_83400# VSS 1.44381f ; **FLOATING
+C670 a_60156_79000# VSS 4.51525f ; **FLOATING
+C671 a_61588_79000# VSS 4.86563f ; **FLOATING
+C672 a_58775_45000# VSS 14.6688f ; **FLOATING
+C673 a_57394_79000# VSS 3.88732f ; **FLOATING
+C674 a_58722_72902# VSS 10.604f ; **FLOATING
+C675 a_57300_85800# VSS 2.87058f ; **FLOATING
+C676 a_24200_87014# VSS 20.82082f ; **FLOATING
+C677 a_20494_86900# VSS 5.80956f ; **FLOATING
+C678 a_21694_86900# VSS 2.88165f ; **FLOATING
+C679 a_65852_85800# VSS 3.82258f ; **FLOATING
+C680 a_61588_90200# VSS 1.44381f ; **FLOATING
+C681 a_60156_85800# VSS 4.90256f ; **FLOATING
+C682 a_61588_85800# VSS 4.8732f ; **FLOATING
+C683 a_57394_85800# VSS 3.88732f ; **FLOATING
+C684 neelshin_prescaler_div4_0.CLK_IN VSS 41.7401f ; **FLOATING
+C685 a_30500_91300# VSS 24.8468f ; **FLOATING
+C686 a_57300_92600# VSS 2.87058f ; **FLOATING
+C687 a_65852_92600# VSS 3.8217f ; **FLOATING
+C688 a_61588_97000# VSS 1.44293f ; **FLOATING
+C689 a_60156_92600# VSS 4.90168f ; **FLOATING
+C690 a_61588_92600# VSS 4.87232f ; **FLOATING
+C691 a_64318_45000# VSS 18.232f ; **FLOATING
+C692 a_57394_92600# VSS 3.88566f ; **FLOATING
+C693 a_58722_86502# VSS 13.8397f ; **FLOATING
+C694 a_57341_66102# VSS 32.9553f ; **FLOATING
+.ends

@@ -1,0 +1,72 @@
+[*]
+[*] GTKWave Analyzer v4.0.0-prealpha (8ba24ab) (w)1999-2022 BSI
+[*] Thu May  7 21:18:07 2026
+[*]
+[dumpfile] "/foss/designs/ihp-sg13g2-ams-chip-template/macros/neelshin_dig/testbenches/verilog/neelshin_dig_top_tb.vcd"
+[dumpfile_mtime] "Thu May  7 21:16:41 2026"
+[dumpfile_size] 19558
+[savefile] "/foss/designs/ihp-sg13g2-ams-chip-template/macros/neelshin_dig/testbenches/verilog/neelshin_dig_top_tb.gtkw"
+[timestart] 0
+[size] 1427 600
+[pos] -1 -1
+*-20.263020 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[markername] AA
+[markername] BB
+[markername] CC
+[markername] DD
+[markername] EE
+[markername] FF
+[markername] GG
+[markername] HH
+[markername] II
+[markername] JJ
+[markername] KK
+[markername] LL
+[markername] MM
+[markername] NN
+[markername] OO
+[markername] PP
+[markername] QQ
+[markername] RR
+[markername] SS
+[markername] TT
+[markername] UU
+[markername] VV
+[markername] WW
+[markername] XX
+[markername] YY
+[markername] ZZ
+[treeopen] neelshin_dig_top_tb.
+[treeopen] neelshin_dig_top_tb.dut_neelshin_dig.
+[sst_width] 297
+[signals_width] 204
+[sst_expanded] 1
+[sst_vpaned_height] 149
+@200
+-CONSTANTS
+@24
+neelshin_dig_top_tb.dut_neelshin_dig.CTR_MAX
+neelshin_dig_top_tb.dut_neelshin_dig.CTR_BW
+@200
+-INPUTS
+@28
+neelshin_dig_top_tb.dut_neelshin_dig.clock_i
+neelshin_dig_top_tb.dut_neelshin_dig.reset_n_i
+neelshin_dig_top_tb.dut_neelshin_dig.enable_i
+@200
+-OUTPUTS
+@800024
+neelshin_dig_top_tb.neelshin_dig_value[7:0]
+@28
+(0)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+(1)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+(2)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+(3)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+(4)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+(5)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+(6)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+(7)neelshin_dig_top_tb.neelshin_dig_value[7:0]
+@1001204
+-group_end
+[pattern_trace] 1
+[pattern_trace] 0

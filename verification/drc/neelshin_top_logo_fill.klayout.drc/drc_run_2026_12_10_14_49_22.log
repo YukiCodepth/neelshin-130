@@ -1,0 +1,10 @@
+10-Dec-2026 15:49:22 | INFO    | KLayout version detected: 0.30.14 (required >= 0.30.5)
+10-Dec-2026 15:49:22 | WARNING | --precheck_drc is deprecated and will be removed in a future release, use --minimum_drc instead.
+10-Dec-2026 15:49:22 | WARNING | --no_density skips the density rules of the minimum rule set, so this minimum DRC run is incomplete.
+10-Dec-2026 15:49:22 | INFO    | Minimum DRC: running the minimum rule set only (extra, offgrid, angle, antenna and density sanity checks disabled).
+10-Dec-2026 15:49:22 | INFO    | Using DRC JSON file: /foss/pdks/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+10-Dec-2026 15:49:22 | INFO    | Running IHP-SG13G2 main checks on design /foss/designs/neelshin-130/verification/drc/neelshin_top_logo_fill.drctmp.gds, topcell: neelshin_top_logo_fill
+10-Dec-2026 15:52:51 | INFO    | =====================================================================================
+10-Dec-2026 15:52:51 | INFO    | ✅ --- KLayout DRC Check Passed: No DRC violations detected in the layout. --- ✅
+10-Dec-2026 15:52:51 | INFO    | =====================================================================================
+10-Dec-2026 15:52:51 | INFO    | Total DRC Run time: 209.69 seconds (including execution, analysis, and reporting)

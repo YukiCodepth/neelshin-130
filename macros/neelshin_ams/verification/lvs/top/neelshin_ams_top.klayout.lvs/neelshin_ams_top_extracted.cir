@@ -1,0 +1,1391 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 09/12/2026 21:15
+
+.SUBCKT neelshin_ams_top VDD VDDA_1V8 VREG_1V2 VSS ams_ldo_en_i ams_rosc_en_i
++ ams_sens_mux_i ams_tdc_en_i clk_div4_i clk_ref_i dco_cnt_gray_o[0]
++ dco_cnt_gray_o[1] dco_cnt_gray_o[2] dco_cnt_gray_o[3] dco_cnt_gray_o[4]
++ dco_cnt_gray_o[5] dco_cnt_gray_o[6] dco_cnt_gray_o[7] rosc_clk_o rst_n_i
++ sens_ain_i tdc_code_o[0] tdc_code_o[1] tdc_code_o[2] tdc_code_o[3]
++ tdc_code_o[4] vref_test_o
+X$1 VSS VDD clk_ref_i clk_div4_i rst_n_i ams_tdc_en_i \$12 ams_rosc_en_i
++ dco_cnt_gray_o[0] dco_cnt_gray_o[1] dco_cnt_gray_o[2] dco_cnt_gray_o[3]
++ dco_cnt_gray_o[4] dco_cnt_gray_o[5] tdc_code_o[0] tdc_code_o[1] tdc_code_o[4]
++ tdc_code_o[3] tdc_code_o[2] dco_cnt_gray_o[7] dco_cnt_gray_o[6] rosc_clk_o
++ neelshin_ams_dig
+X$2 VSS VDDA_1V8 VREG_1V2 vref_test_o ams_ldo_en_i ams_sens_mux_i sens_ain_i
++ ams_rosc_en_i \$12 VDD neelshin_ams_ana
+.ENDS neelshin_ams_top
+
+.SUBCKT neelshin_ams_ana VSS VDDA_1V8 VREG_1V2 VREF_TEST AMS_LDO_EN
++ AMS_SENS_MUX SENS_AIN AMS_ROSC_EN ROSC_RAW VDD
+M$1 VSS AMS_LDO_EN \$252 VSS sg13_lv_nmos L=0.13u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$2 VSS AMS_ROSC_EN \$252 VSS sg13_lv_nmos L=0.13u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$3 VSS \$252 \$253 VSS sg13_lv_nmos L=0.13u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$4 VSS \$253 \$97 VSS sg13_lv_nmos L=0.13u W=0.4u AS=0.136p AD=0.136p PS=1.48u
++ PD=1.48u rfmode=0
+M$5 VSS AMS_LDO_EN \$98 VSS sg13_lv_nmos L=0.13u W=0.4u AS=0.136p AD=0.136p
++ PS=1.48u PD=1.48u rfmode=0
+M$6 VSS AMS_SENS_MUX \$298 VSS sg13_lv_nmos L=0.13u W=0.4u AS=0.136p AD=0.136p
++ PS=1.48u PD=1.48u rfmode=0
+M$7 \$135 \$298 \$254 VSS sg13_lv_nmos L=0.13u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$8 SENS_AIN AMS_SENS_MUX \$254 VSS sg13_lv_nmos L=0.13u W=0.5u AS=0.17p
++ AD=0.17p PS=1.68u PD=1.68u rfmode=0
+M$9 \$243 \$254 \$255 VSS sg13_lv_nmos L=0.5u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$10 VSS AMS_ROSC_EN \$261 VSS sg13_lv_nmos L=0.13u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$11 VSS \$300 \$300 VSS sg13_lv_nmos L=0.5u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$12 \$249 AMS_ROSC_EN \$262 VSS sg13_lv_nmos L=0.25u W=0.8u AS=0.272p
++ AD=0.272p PS=2.28u PD=2.28u rfmode=0
+M$13 VSS \$301 \$249 VSS sg13_lv_nmos L=0.25u W=0.8u AS=0.272p AD=0.272p
++ PS=2.28u PD=2.28u rfmode=0
+M$14 \$244 \$262 \$256 VSS sg13_lv_nmos L=0.25u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$15 VSS \$300 \$244 VSS sg13_lv_nmos L=0.5u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$16 VSS \$256 VSS VSS sg13_lv_nmos L=0.6u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$17 \$250 \$256 \$257 VSS sg13_lv_nmos L=0.25u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$18 VSS \$300 \$250 VSS sg13_lv_nmos L=0.5u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$19 VSS \$257 VSS VSS sg13_lv_nmos L=0.6u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$20 \$245 \$257 \$263 VSS sg13_lv_nmos L=0.25u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$21 VSS \$300 \$245 VSS sg13_lv_nmos L=0.5u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$22 VSS \$263 VSS VSS sg13_lv_nmos L=0.6u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$23 \$246 \$263 \$258 VSS sg13_lv_nmos L=0.25u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$24 VSS \$300 \$246 VSS sg13_lv_nmos L=0.5u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$25 VSS \$258 VSS VSS sg13_lv_nmos L=0.6u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$26 \$251 \$258 \$259 VSS sg13_lv_nmos L=0.25u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$27 VSS \$300 \$251 VSS sg13_lv_nmos L=0.5u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$28 VSS \$259 VSS VSS sg13_lv_nmos L=0.6u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$29 \$247 \$259 \$301 VSS sg13_lv_nmos L=0.25u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$30 VSS \$300 \$247 VSS sg13_lv_nmos L=0.5u W=0.5u AS=0.17p AD=0.17p PS=1.68u
++ PD=1.68u rfmode=0
+M$31 VSS \$301 VSS VSS sg13_lv_nmos L=0.6u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$32 VSS \$301 \$260 VSS sg13_lv_nmos L=0.13u W=0.6u AS=0.204p AD=0.204p
++ PS=1.88u PD=1.88u rfmode=0
+M$33 VSS \$260 ROSC_RAW VSS sg13_lv_nmos L=0.13u W=1.2u AS=0.408p AD=0.408p
++ PS=3.08u PD=3.08u rfmode=0
+M$34 \$42 \$43 \$43 VSS sg13_hv_nmos L=1.5u W=4u AS=1.36p AD=0.76p PS=9.36u
++ PD=4.76u rfmode=0
+M$36 \$42 \$43 \$35 VSS sg13_hv_nmos L=1.5u W=4u AS=1.36p AD=0.76p PS=9.36u
++ PD=4.76u rfmode=0
+M$38 VSS \$50 \$42 VSS sg13_hv_nmos L=0.45u W=8u AS=2.72p AD=1.52p PS=17.36u
++ PD=8.76u rfmode=0
+M$40 VSS \$253 \$70 VSS sg13_hv_nmos L=0.45u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$41 VSS \$97 \$71 VSS sg13_hv_nmos L=0.45u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$42 VSS \$70 \$88 VSS sg13_hv_nmos L=0.45u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$43 VSS \$88 \$72 VSS sg13_hv_nmos L=0.45u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$44 VSS AMS_LDO_EN \$67 VSS sg13_hv_nmos L=0.45u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$45 VSS \$98 \$73 VSS sg13_hv_nmos L=0.45u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$46 VSS \$67 \$50 VSS sg13_hv_nmos L=0.45u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$47 VSS \$50 \$74 VSS sg13_hv_nmos L=0.45u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$48 VSS \$88 \$75 VSS sg13_hv_nmos L=0.45u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$49 VSS \$69 \$68 VSS sg13_hv_nmos L=0.45u W=3u AS=1.02p AD=1.02p PS=6.68u
++ PD=6.68u rfmode=0
+M$50 VSS \$68 \$17 VSS sg13_hv_nmos L=0.45u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$51 \$58 \$99 \$99 VSS sg13_hv_nmos L=1.5u W=4u AS=1.36p AD=0.76p PS=9.36u
++ PD=4.76u rfmode=0
+M$53 \$58 \$99 \$17 VSS sg13_hv_nmos L=1.5u W=4u AS=1.36p AD=0.76p PS=9.36u
++ PD=4.76u rfmode=0
+M$55 VSS \$88 \$58 VSS sg13_hv_nmos L=0.45u W=8u AS=2.72p AD=1.52p PS=17.36u
++ PD=8.76u rfmode=0
+M$57 VDD AMS_LDO_EN \$305 VDD sg13_lv_pmos L=0.13u W=1u AS=0.34p AD=0.34p
++ PS=2.68u PD=2.68u rfmode=0
+M$58 \$305 AMS_ROSC_EN \$252 VDD sg13_lv_pmos L=0.13u W=1u AS=0.34p AD=0.34p
++ PS=2.68u PD=2.68u rfmode=0
+M$59 VDD \$252 \$253 VDD sg13_lv_pmos L=0.13u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$60 VDD \$253 \$97 VDD sg13_lv_pmos L=0.13u W=0.8u AS=0.272p AD=0.272p
++ PS=2.28u PD=2.28u rfmode=0
+M$61 VDD AMS_LDO_EN \$98 VDD sg13_lv_pmos L=0.13u W=0.8u AS=0.272p AD=0.272p
++ PS=2.28u PD=2.28u rfmode=0
+M$62 VDD AMS_SENS_MUX \$298 VDD sg13_lv_pmos L=0.13u W=0.8u AS=0.272p AD=0.272p
++ PS=2.28u PD=2.28u rfmode=0
+M$63 \$135 AMS_SENS_MUX \$254 VDD sg13_lv_pmos L=0.13u W=1u AS=0.34p AD=0.34p
++ PS=2.68u PD=2.68u rfmode=0
+M$64 SENS_AIN \$298 \$254 VDD sg13_lv_pmos L=0.13u W=1u AS=0.34p AD=0.34p
++ PS=2.68u PD=2.68u rfmode=0
+M$65 VDD \$255 \$255 VDD sg13_lv_pmos L=0.5u W=4u AS=1.36p AD=0.76p PS=9.36u
++ PD=4.76u rfmode=0
+M$67 VDD \$255 \$300 VDD sg13_lv_pmos L=0.5u W=2u AS=0.68p AD=0.68p PS=4.68u
++ PD=4.68u rfmode=0
+M$68 VDD AMS_ROSC_EN \$262 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p
++ PS=2.68u PD=2.68u rfmode=0
+M$69 VDD \$301 \$262 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$70 VDD \$255 \$306 VDD sg13_lv_pmos L=0.5u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$71 \$306 \$262 \$256 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$72 VDD \$255 \$307 VDD sg13_lv_pmos L=0.5u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$73 \$307 \$256 \$257 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$74 VDD \$255 \$309 VDD sg13_lv_pmos L=0.5u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$75 \$309 \$257 \$263 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$76 VDD \$255 \$308 VDD sg13_lv_pmos L=0.5u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$77 \$308 \$263 \$258 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$78 VDD \$255 \$310 VDD sg13_lv_pmos L=0.5u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$79 \$310 \$258 \$259 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$80 VDD \$255 \$303 VDD sg13_lv_pmos L=0.5u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$81 \$303 \$259 \$301 VDD sg13_lv_pmos L=0.25u W=1u AS=0.34p AD=0.34p PS=2.68u
++ PD=2.68u rfmode=0
+M$82 VDD \$301 \$260 VDD sg13_lv_pmos L=0.13u W=1.2u AS=0.408p AD=0.408p
++ PS=3.08u PD=3.08u rfmode=0
+M$83 VDD \$260 ROSC_RAW VDD sg13_lv_pmos L=0.13u W=2.4u AS=0.816p AD=0.816p
++ PS=5.48u PD=5.48u rfmode=0
+M$84 VDDA_1V8 \$35 VREG_1V2 VDDA_1V8 sg13_hv_pmos L=0.45u W=1440u AS=297.6p
++ AD=273.6p PS=1719.04u PD=1549.44u rfmode=0
+M$372 VDDA_1V8 \$17 \$69 VDDA_1V8 sg13_hv_pmos L=1u W=12u AS=2.88p AD=2.88p
++ PS=17.44u PD=17.44u rfmode=0
+M$375 \$105 \$106 \$43 VDDA_1V8 sg13_hv_pmos L=0.8u W=24u AS=5.76p AD=4.56p
++ PS=34.88u PD=26.28u rfmode=0
+M$381 VDDA_1V8 \$71 \$70 VDDA_1V8 sg13_hv_pmos L=1u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$382 VDDA_1V8 \$70 \$71 VDDA_1V8 sg13_hv_pmos L=1u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$383 VDDA_1V8 \$69 \$68 VDDA_1V8 sg13_hv_pmos L=1u W=1u AS=0.34p AD=0.34p
++ PS=2.68u PD=2.68u rfmode=0
+M$384 VDDA_1V8 \$70 \$88 VDDA_1V8 sg13_hv_pmos L=0.45u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$385 \$105 VREF_TEST \$35 VDDA_1V8 sg13_hv_pmos L=0.8u W=24u AS=5.76p AD=4.56p
++ PS=34.88u PD=26.28u rfmode=0
+M$391 VDDA_1V8 \$72 \$167 VDDA_1V8 sg13_hv_pmos L=0.45u W=16u AS=4.24p AD=3.04p
++ PS=26.12u PD=17.52u rfmode=0
+M$395 VDDA_1V8 \$88 \$72 VDDA_1V8 sg13_hv_pmos L=0.45u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$396 VDDA_1V8 \$73 \$67 VDDA_1V8 sg13_hv_pmos L=1u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$397 \$167 \$17 \$163 VDDA_1V8 sg13_hv_pmos L=1u W=8u AS=2.72p AD=1.52p
++ PS=17.36u PD=8.76u rfmode=0
+M$399 VDDA_1V8 \$67 \$73 VDDA_1V8 sg13_hv_pmos L=1u W=0.5u AS=0.17p AD=0.17p
++ PS=1.68u PD=1.68u rfmode=0
+M$400 VDDA_1V8 \$67 \$50 VDDA_1V8 sg13_hv_pmos L=0.45u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$401 \$163 \$129 \$99 VDDA_1V8 sg13_hv_pmos L=0.8u W=24u AS=5.76p AD=4.56p
++ PS=34.88u PD=26.28u rfmode=0
+M$407 VDDA_1V8 \$50 \$74 VDDA_1V8 sg13_hv_pmos L=0.45u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$408 VDDA_1V8 \$17 \$135 VDDA_1V8 sg13_hv_pmos L=1u W=12u AS=2.88p AD=2.88p
++ PS=17.44u PD=17.44u rfmode=0
+M$411 \$163 \$125 \$17 VDDA_1V8 sg13_hv_pmos L=0.8u W=24u AS=5.76p AD=4.56p
++ PS=34.88u PD=26.28u rfmode=0
+M$417 VDDA_1V8 \$17 \$136 VDDA_1V8 sg13_hv_pmos L=1u W=12u AS=2.88p AD=2.88p
++ PS=17.44u PD=17.44u rfmode=0
+M$420 VDDA_1V8 \$17 VREF_TEST VDDA_1V8 sg13_hv_pmos L=1u W=12u AS=2.88p
++ AD=2.88p PS=17.44u PD=17.44u rfmode=0
+M$423 VDDA_1V8 \$50 \$35 VDDA_1V8 sg13_hv_pmos L=0.45u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$424 VDDA_1V8 \$74 \$168 VDDA_1V8 sg13_hv_pmos L=0.45u W=16u AS=4.24p AD=3.04p
++ PS=26.12u PD=17.52u rfmode=0
+M$428 VDDA_1V8 \$88 \$17 VDDA_1V8 sg13_hv_pmos L=0.45u W=2u AS=0.68p AD=0.68p
++ PS=4.68u PD=4.68u rfmode=0
+M$429 \$168 \$17 \$105 VDDA_1V8 sg13_hv_pmos L=1u W=8u AS=2.72p AD=1.52p
++ PS=17.36u PD=8.76u rfmode=0
+M$431 VDDA_1V8 \$88 \$69 VDDA_1V8 sg13_hv_pmos L=0.45u W=1u AS=0.34p AD=0.34p
++ PS=2.68u PD=2.68u rfmode=0
+Q$432 VSS VSS \$104 pnpMPA A=2p P=6u m=8
+Q$434 VSS VSS \$135 pnpMPA A=2p P=6u m=1
+R$441 \$243 \$261 VSS rppd w=0.5u l=30u ps=0u b=0 m=1
+R$442 \$35 \$16 VSS rppd w=0.5u l=5u ps=0u b=0 m=1
+R$443 \$69 \$75 VSS rhigh w=0.5u l=40u ps=0u b=0 m=1
+R$444 \$136 \$104 VSS rhigh w=1u l=7.35u ps=0u b=0 m=1
+R$447 \$135 \$125 VSS rhigh w=1u l=21u ps=0u b=0 m=1
+R$451 \$125 VSS VSS rhigh w=1u l=28u ps=0u b=0 m=1
+R$455 \$136 \$129 VSS rhigh w=1u l=21u ps=0u b=0 m=1
+R$459 \$129 VSS VSS rhigh w=1u l=28u ps=0u b=0 m=1
+R$461 VREF_TEST VSS VSS rhigh w=1u l=24.95u ps=0u b=0 m=1
+R$466 VREG_1V2 \$106 VSS rhigh w=1u l=28u ps=0u b=0 m=1
+R$468 \$106 VSS VSS rhigh w=1u l=28u ps=0u b=0 m=1
+C$471 \$16 VREG_1V2 cap_cmim w=22u l=22u A=484p P=88u m=1
+C$472 \$17 VDDA_1V8 cap_cmim w=16u l=16u A=256p P=64u m=1
+.ENDS neelshin_ams_ana
+
+.SUBCKT neelshin_ams_dig VSS VDD clk_ref_i clk_div4_i rst_n_i ams_tdc_en_i
++ rosc_raw_i ams_rosc_en_i dco_cnt_gray_o[0] dco_cnt_gray_o[1]
++ dco_cnt_gray_o[2] dco_cnt_gray_o[3] dco_cnt_gray_o[4] dco_cnt_gray_o[5]
++ tdc_code_o[0] tdc_code_o[1] tdc_code_o[4] tdc_code_o[3] tdc_code_o[2]
++ dco_cnt_gray_o[7] dco_cnt_gray_o[6] rosc_clk_o
+X$1 VSS VDD \$1210 \$814 \$1035 sg13g2_nor2b_1
+X$2 VSS VDD \$1211 \$1144 \$1138 sg13g2_nor2b_1
+X$3 VSS VDD \$972 \$991 \$914 sg13g2_nor2b_1
+X$4 VDD VSS \$1044 \$970 \$1005 sg13g2_xnor2_1
+X$5 VSS \$1017 VDD \$1051 \$638 \$972 \$994 \$1033 sg13g2_a221oi_1
+X$6 VSS \$425 VDD \$547 \$533 \$326 \$571 \$321 sg13g2_a221oi_1
+X$7 VSS \$543 VDD \$513 \$531 \$547 \$447 \$512 sg13g2_a221oi_1
+X$8 VSS \$878 \$1083 VDD sg13g2_buf_8
+X$9 VSS \$427 \$641 VDD sg13g2_buf_8
+X$10 VDD VSS \$811 \$1017 \$876 \$915 sg13g2_nor3_1
+X$11 VDD VSS \$1031 \$915 \$1033 \$1064 sg13g2_nor3_1
+X$12 VDD VSS \$725 \$682 \$696 \$810 sg13g2_nor3_1
+X$13 VDD VSS \$769 \$957 \$675 \$613 sg13g2_nor3_1
+X$14 VDD VSS \$446 \$560 \$379 \$264 sg13g2_nor3_1
+X$15 VDD VSS \$547 \$528 \$746 \$771 sg13g2_nor3_1
+X$16 VDD VSS \$606 \$746 \$773 \$700 sg13g2_nor3_1
+X$17 VDD VSS \$806 \$811 \$808 \$809 sg13g2_nor3_1
+X$18 VDD VSS \$912 \$807 \$913 \$914 \$876 sg13g2_nor4_1
+X$19 VDD VSS \$360 \$443 \$217 \$377 sg13g2_nor3_1
+X$20 VDD VSS \$957 \$956 \$816 \$995 sg13g2_nor3_1
+X$21 VSS VDD \$1178 \$1144 \$1037 \$1086 sg13g2_nand3_1
+X$22 VSS VDD \$554 \$530 \$529 \$531 sg13g2_nand3_1
+X$23 VSS VDD \$531 \$606 \$321 \$571 sg13g2_nand3_1
+X$24 VSS VDD \$695 \$694 \$635 \$743 sg13g2_nand3_1
+X$25 VSS \$1066 VDD \$357 \$519 sg13g2_xor2_1
+X$26 VSS \$1238 VDD \$951 \$788 sg13g2_xor2_1
+X$27 VSS \$1133 VDD \$519 \$622 sg13g2_xor2_1
+X$28 VSS \$932 VDD \$870 \$951 sg13g2_xor2_1
+X$29 VSS \$1093 VDD \$622 \$788 sg13g2_xor2_1
+X$30 VSS \$642 VDD \$686 \$622 sg13g2_xor2_1
+X$31 VSS \$1071 VDD \$1070 \$357 sg13g2_xor2_1
+X$32 VSS \$1135 VDD \$951 \$1005 sg13g2_xor2_1
+X$33 VSS VDD \$446 \$423 \$380 \$424 \$425 sg13g2_and4_1
+X$34 VSS VDD \$379 \$310 \$311 \$312 \$413 sg13g2_and4_1
+X$35 VDD VSS \$788 \$599 \$622 \$870 sg13g2_and3_1
+X$36 VDD VSS \$790 \$830 \$531 \$771 sg13g2_nand3b_1
+X$37 VDD VSS \$530 \$425 \$533 \$424 sg13g2_nand3b_1
+X$38 VDD \$510 VSS \$602 \$522 \$633 \$601 sg13g2_nand4_1
+X$39 VDD VSS \$768 \$790 \$769 sg13g2_nand2b_1
+X$40 VDD VSS \$530 \$547 \$663 sg13g2_nand2b_1
+X$41 VDD VSS \$1035 \$955 \$1025 sg13g2_nand2b_1
+X$42 VDD VSS \$287 \$279 \$374 sg13g2_nand2b_1
+X$43 VDD VSS \$742 \$628 \$743 sg13g2_nand2b_1
+X$44 VDD VSS \$158 \$155 \$215 sg13g2_nand2b_1
+X$45 VDD VSS \$216 \$201 \$160 \$158 sg13g2_nand3b_1
+X$46 VDD VSS \$510 \$349 \$511 sg13g2_nand2b_1
+X$47 VDD VSS \$267 \$533 sg13g2_inv_1
+X$48 VDD VSS \$519 \$623 sg13g2_inv_1
+X$49 VDD VSS \$424 \$512 sg13g2_inv_1
+X$50 VDD VSS \$215 \$377 sg13g2_inv_1
+X$51 VDD VSS \$1077 \$I6891 sg13g2_inv_1
+X$52 VDD VSS \$1233 \$I6890 sg13g2_inv_1
+X$53 VDD VSS \$633 \$509 \$628 \$569 sg13g2_a21o_1
+X$54 VDD VSS \$310 \$73 \$28 \$89 sg13g2_a21o_1
+X$55 VDD VSS \$380 \$318 \$73 \$29 sg13g2_a21o_1
+X$56 VDD VSS \$321 \$290 \$268 \$267 sg13g2_a21o_1
+X$57 VDD VSS \$296 \$121 \$214 \$236 sg13g2_a21o_1
+X$58 VDD VSS \$428 \$357 \$151 \$259 sg13g2_a21o_1
+X$59 VDD \$799 VSS \$686 \$622 \$788 sg13g2_a21oi_1
+X$60 VDD \$1192 VSS \$1144 \$1086 \$1037 sg13g2_a21oi_1
+X$61 VDD \$350 VSS \$349 \$236 \$214 sg13g2_a21oi_1
+X$62 VDD VSS \$350 \$373 \$420 \$296 sg13g2_nor3_1
+X$63 VDD \$563 VSS \$593 \$526 \$375 sg13g2_a21oi_1
+X$64 VDD \$914 VSS \$939 \$938 \$936 sg13g2_a21oi_1
+X$65 VDD \$1153 VSS \$1064 \$994 \$1051 sg13g2_a21oi_1
+X$66 VDD \$499 VSS \$350 \$476 \$441 sg13g2_a21oi_1
+X$67 VSS \$478 VDD \$637 \$468 \$505 \$476 \$350 sg13g2_a221oi_1
+X$68 VDD \$447 VSS \$290 \$318 \$267 sg13g2_a21oi_1
+X$69 VDD \$466 VSS \$256 \$296 \$373 sg13g2_a21oi_1
+X$70 VDD \$1024 VSS \$789 \$716 \$812 sg13g2_a21oi_1
+X$71 VDD \$814 VSS \$745 \$813 \$955 sg13g2_a21oi_1
+X$72 VDD \$635 VSS \$569 \$628 \$634 sg13g2_a21oi_1
+X$73 VDD \$606 VSS \$267 \$268 \$818 sg13g2_a21oi_1
+X$74 VDD \$304 VSS \$349 \$236 \$395 sg13g2_a21oi_1
+X$75 VDD \$471 VSS \$443 \$460 \$421 sg13g2_a21oi_1
+X$76 VDD \$1127 VSS \$1144 \$1086 \$1141 sg13g2_a21oi_1
+X$77 VDD \$996 VSS \$920 \$769 \$816 sg13g2_a21oi_1
+X$78 VDD \$849 VSS \$768 \$790 \$675 sg13g2_a21oi_1
+X$79 VDD \$763 VSS \$570 \$499 \$639 sg13g2_a21oi_1
+X$80 VDD \$160 VSS \$133 \$105 \$187 sg13g2_a21oi_1
+X$81 VDD \$1033 VSS \$1082 \$1062 \$938 sg13g2_a21oi_1
+X$82 VDD VSS \$312 \$380 \$445 sg13g2_nor2_1
+X$83 VDD VSS \$290 \$318 \$326 sg13g2_nor2_1
+X$84 VDD VSS \$304 \$420 \$476 sg13g2_nor2_1
+X$85 VDD VSS \$874 \$936 \$808 sg13g2_nor2_1
+X$86 VSS VDD \$912 \$808 \$939 sg13g2_nor2b_1
+X$87 VDD VSS \$799 \$869 \$880 sg13g2_nor2_1
+X$88 VDD VSS \$373 \$441 \$478 sg13g2_nor2_1
+X$89 VDD VSS \$1082 \$1062 \$1064 sg13g2_nor2_1
+X$90 VDD VSS \$1025 \$1024 \$1008 sg13g2_nor2_1
+X$91 VDD VSS \$996 \$995 \$1084 sg13g2_nor2_1
+X$92 VDD VSS \$629 \$739 \$634 sg13g2_nor2_1
+X$93 VDD VSS \$675 \$613 \$920 sg13g2_nor2_1
+X$94 VDD VSS \$1213 \$1192 \$1196 sg13g2_nor2_1
+X$95 VDD VSS \$744 \$743 \$696 sg13g2_nor2_1
+X$96 VDD VSS \$310 \$213 \$360 sg13g2_nor2_1
+X$97 VDD VSS \$876 \$810 \$813 sg13g2_nor2_1
+X$98 VDD VSS \$807 \$739 \$809 sg13g2_nor2_1
+X$99 VDD VSS \$507 \$476 \$441 sg13g2_nor2_1
+X$100 VDD VSS \$939 \$938 \$913 sg13g2_nor2_1
+X$101 VDD VSS \$217 \$264 \$526 sg13g2_nor2_1
+X$102 VDD VSS \$360 \$379 \$500 sg13g2_nor2_1
+X$103 VDD VSS \$201 \$164 \$217 sg13g2_nor2_1
+X$104 VDD VSS \$267 \$268 \$773 sg13g2_nor2_1
+X$105 VDD VSS \$349 \$236 \$420 sg13g2_nor2_1
+X$106 VDD VSS \$639 \$697 \$716 sg13g2_nor2_1
+X$107 VDD VSS \$694 \$633 \$725 sg13g2_nor2_1
+X$108 VDD VSS \$811 \$696 \$764 sg13g2_nor2_1
+X$109 VDD VSS \$522 \$511 \$505 sg13g2_nor2_1
+X$110 VDD VSS \$238 \$237 \$279 sg13g2_nor2_1
+X$111 VDD VSS \$663 \$527 \$768 sg13g2_nor2_1
+X$112 VSS \$312 VDD \$89 \$29 \$73 sg13g2_o21ai_1
+X$113 VSS \$1141 VDD \$1138 \$1144 \$1086 sg13g2_o21ai_1
+X$114 VSS \$789 VDD \$640 \$849 \$613 sg13g2_o21ai_1
+X$115 VSS \$1035 VDD \$994 \$1033 \$1064 sg13g2_o21ai_1
+X$116 VSS \$745 VDD \$764 \$763 \$697 sg13g2_o21ai_1
+X$117 VSS \$638 VDD \$682 \$636 \$637 sg13g2_o21ai_1
+X$118 VSS \$507 VDD \$511 \$395 \$509 sg13g2_o21ai_1
+X$119 VSS \$570 VDD \$466 \$563 \$374 sg13g2_o21ai_1
+X$120 VSS \$424 VDD \$29 \$290 \$318 sg13g2_o21ai_1
+X$121 VSS clk_div4_i \$427 VDD sg13g2_buf_8
+X$122 VSS \$468 VDD \$288 \$471 \$279 sg13g2_o21ai_1
+X$123 VSS \$460 VDD \$560 \$554 \$528 sg13g2_o21ai_1
+X$124 VSS \$213 VDD \$133 \$89 \$28 sg13g2_o21ai_1
+X$125 VSS \$593 VDD \$500 \$513 \$527 sg13g2_o21ai_1
+X$126 VSS \$744 VDD \$874 \$629 \$739 sg13g2_o21ai_1
+X$127 VSS \$697 VDD \$695 \$694 \$633 sg13g2_o21ai_1
+X$128 VSS \$991 VDD \$1062 \$939 \$938 sg13g2_o21ai_1
+X$129 VSS \$639 VDD \$602 \$522 \$511 sg13g2_o21ai_1
+X$130 VSS \$522 VDD \$569 \$395 \$509 sg13g2_o21ai_1
+X$131 VDD VSS \$413 \$73 \$29 sg13g2_nand2_1
+X$132 VDD VSS \$421 \$287 \$216 sg13g2_nand2_1
+X$133 VDD VSS \$806 \$742 \$744 sg13g2_nand2_1
+X$134 VDD VSS \$1213 \$1138 \$1178 sg13g2_nand2_1
+X$135 VDD VSS \$375 \$215 \$216 sg13g2_nand2_1
+X$136 VDD VSS \$1031 \$991 \$992 sg13g2_nand2_1
+X$137 VDD VSS \$742 \$739 \$629 sg13g2_nand2_1
+X$138 VDD VSS \$992 \$938 \$939 sg13g2_nand2_1
+X$139 VDD VSS \$237 \$214 \$153 sg13g2_nand2_1
+X$140 VDD VSS \$176 \$130 \$238 sg13g2_nand2b_1
+X$141 VDD \$153 VSS \$287 \$238 \$155 \$156 sg13g2_nand4_1
+X$142 VDD VSS \$675 \$526 \$500 sg13g2_nand2_1
+X$143 VDD VSS \$201 \$7 \$202 sg13g2_nand2_1
+X$144 VDD VSS \$246 \$28 \$89 sg13g2_nand2_1
+X$145 VDD VSS \$636 \$602 \$695 sg13g2_nand2_1
+X$146 VDD VSS \$425 \$318 \$290 sg13g2_nand2_1
+X$147 VDD VSS \$156 \$130 \$7 sg13g2_nand2_1
+X$148 VDD VSS \$288 \$296 \$256 sg13g2_nand2_1
+X$149 VDD VSS \$510 \$509 \$395 sg13g2_nand2_1
+X$150 VDD VSS \$816 \$716 \$640 sg13g2_nand2_1
+X$151 VDD VSS \$812 \$813 \$764 sg13g2_nand2_1
+X$152 VDD VSS \$694 \$629 \$601 sg13g2_nand2_1
+X$153 \$773 \$830 \$606 VDD VSS sg13g2_or2_1
+X$154 \$374 \$613 \$375 VDD VSS sg13g2_or2_1
+X$155 \$73 \$423 \$29 VDD VSS sg13g2_or2_1
+X$156 \$628 \$601 \$569 VDD VSS sg13g2_or2_1
+X$157 \$445 \$527 \$446 VDD VSS sg13g2_or2_1
+X$158 \$268 \$571 \$267 VDD VSS sg13g2_or2_1
+X$159 \$771 \$543 \$700 VDD VSS sg13g2_or2_1
+X$160 \$380 \$529 \$312 VDD VSS sg13g2_or2_1
+X$161 \$812 \$995 \$1025 VDD VSS sg13g2_or2_1
+X$162 \$915 \$955 \$972 VDD VSS sg13g2_or2_1
+X$163 \$105 \$202 \$133 VDD VSS sg13g2_or2_1
+X$164 \$28 \$311 \$89 VDD VSS sg13g2_or2_1
+X$165 VSS \$348 \$357 \$482 \$284 VDD sg13g2_dfrbpq_2
+X$166 VSS \$348 \$260 \$292 \$284 VDD sg13g2_dfrbpq_2
+X$167 VSS VDD \$366 \$357 \$151 \$260 sg13g2_nand3_1
+X$168 VSS \$1216 \$1137 VDD sg13g2_buf_16
+X$169 VSS \$78 clk_ref_i VDD sg13g2_buf_16
+X$170 VSS \$302 \$690 VDD sg13g2_buf_16
+X$171 VSS \$1233 \$976 VDD sg13g2_buf_16
+X$172 VSS \$976 rosc_raw_i VDD sg13g2_buf_16
+X$173 VSS \$690 clk_div4_i VDD sg13g2_buf_16
+X$174 VSS \$687 \$302 VDD sg13g2_buf_16
+X$175 VSS \$419 \$78 VDD sg13g2_buf_16
+X$176 VSS \$627 \$78 VDD sg13g2_buf_16
+X$177 VSS \$1137 \$1083 VDD sg13g2_buf_16
+X$178 VSS \$110 \$78 VDD sg13g2_buf_16
+X$179 VSS \$1077 \$302 VDD sg13g2_buf_16
+X$180 VSS \$1061 \$78 VDD sg13g2_buf_16
+X$181 VSS \$284 \$302 VDD sg13g2_buf_16
+X$182 VSS \$68 \$78 VDD sg13g2_buf_16
+X$183 \$121 \$153 \$104 VDD VSS sg13g2_or2_1
+X$184 VDD VSS \$176 \$121 \$104 sg13g2_nand2_1
+X$185 VSS \$155 VDD \$104 \$7 \$130 sg13g2_o21ai_1
+X$186 VSS \$975 \$976 VDD sg13g2_buf_16
+X$187 VSS \$1075 \$302 VDD sg13g2_buf_16
+X$188 VSS \$23 \$78 VDD sg13g2_buf_16
+X$189 VSS \$894 \$78 VDD sg13g2_buf_16
+X$2093 VSS \$348 VDD \$128 sg13g2_buf_1
+X$2094 VSS \$313 VDD \$205 sg13g2_buf_1
+X$2095 VSS \$1078 VDD \$1161 sg13g2_buf_1
+X$2096 VSS \$166 VDD \$122 sg13g2_buf_1
+X$2097 VSS \$31 VDD \$240 sg13g2_buf_1
+X$2098 VSS \$346 VDD \$418 sg13g2_buf_1
+X$2099 VSS \$386 VDD \$366 sg13g2_buf_1
+X$2100 VSS \$520 VDD \$624 sg13g2_buf_1
+X$2101 VSS \$934 VDD \$987 sg13g2_buf_1
+X$2102 VSS \$872 VDD \$934 sg13g2_buf_1
+X$2103 VSS \$1162 VDD \$1165 sg13g2_buf_1
+X$2104 VSS \$933 VDD \$626 sg13g2_buf_1
+X$2105 VSS \$987 VDD \$1078 sg13g2_buf_1
+X$2106 VSS \$40 VDD \$240 sg13g2_buf_1
+X$2107 VSS \$14 VDD \$13 sg13g2_buf_1
+X$2108 VSS \$1070 VDD \$260 sg13g2_buf_1
+X$2109 VSS \$1138 VDD ams_rosc_en_i sg13g2_buf_1
+X$2110 VSS \$686 VDD \$599 sg13g2_buf_1
+X$2111 VSS rosc_clk_o VDD \$1037 sg13g2_buf_1
+X$2112 VSS \$15 VDD \$14 sg13g2_buf_1
+X$2113 VSS \$624 VDD \$689 sg13g2_buf_1
+X$2114 VSS \$626 VDD \$748 sg13g2_buf_1
+X$2115 VSS \$119 VDD \$194 sg13g2_buf_1
+X$2116 VSS dco_cnt_gray_o[6] VDD \$1247 sg13g2_buf_1
+X$2117 VSS \$952 VDD \$568 sg13g2_buf_1
+X$2118 VSS \$205 VDD \$166 sg13g2_buf_1
+X$2119 VSS \$365 VDD rst_n_i sg13g2_buf_1
+X$2120 VSS \$261 VDD \$346 sg13g2_buf_1
+X$2121 VSS tdc_code_o[2] VDD \$1008 sg13g2_buf_1
+X$2122 VSS tdc_code_o[0] VDD \$1153 sg13g2_buf_1
+X$2123 VSS dco_cnt_gray_o[2] VDD \$1160 sg13g2_buf_1
+X$2124 VSS \$102 VDD \$119 sg13g2_buf_1
+X$2125 VSS dco_cnt_gray_o[7] VDD \$1252 sg13g2_buf_1
+X$2126 VSS \$760 VDD \$313 sg13g2_buf_1
+X$2127 VSS \$128 VDD \$365 sg13g2_buf_1
+X$2128 VSS \$38 VDD \$128 sg13g2_buf_1
+X$2129 VSS \$25 VDD \$128 sg13g2_buf_1
+X$2130 VSS tdc_code_o[1] VDD \$1210 sg13g2_buf_1
+X$2131 VSS dco_cnt_gray_o[5] VDD \$1229 sg13g2_buf_1
+X$2132 VSS \$259 VDD \$260 sg13g2_buf_1
+X$2133 VSS \$748 VDD \$365 sg13g2_buf_1
+X$2134 VSS \$194 VDD \$261 sg13g2_buf_1
+X$2135 VSS \$240 VDD \$568 sg13g2_buf_1
+X$2136 VSS \$1161 VDD \$1162 sg13g2_buf_1
+X$2137 VSS \$869 VDD \$870 sg13g2_buf_1
+X$2138 VSS dco_cnt_gray_o[3] VDD \$1207 sg13g2_buf_1
+X$2139 VSS tdc_code_o[3] VDD \$1084 sg13g2_buf_1
+X$2140 VSS tdc_code_o[4] VDD \$956 sg13g2_buf_1
+X$2141 VSS dco_cnt_gray_o[4] VDD \$1076 sg13g2_buf_1
+X$2142 VSS \$752 VDD \$872 sg13g2_buf_1
+X$2143 VSS dco_cnt_gray_o[1] VDD \$1236 sg13g2_buf_1
+X$2144 VSS \$1226 VDD \$260 sg13g2_buf_1
+X$2145 VSS dco_cnt_gray_o[0] VDD \$1226 sg13g2_buf_1
+X$2146 VSS \$689 VDD \$752 sg13g2_buf_1
+X$2147 VSS \$11 VDD \$36 sg13g2_buf_1
+X$2148 VSS \$36 VDD \$55 sg13g2_buf_1
+X$2149 VSS \$13 VDD \$56 sg13g2_buf_1
+X$2150 VSS \$26 VDD \$15 sg13g2_buf_1
+X$2151 VSS \$17 VDD \$26 sg13g2_buf_1
+X$2152 VSS \$55 VDD \$102 sg13g2_buf_1
+X$2153 VSS \$625 VDD \$568 sg13g2_buf_1
+X$2154 VSS \$568 VDD ams_tdc_en_i sg13g2_buf_1
+X$2155 VSS \$953 VDD \$626 sg13g2_buf_1
+X$2156 VSS \$122 VDD \$107 sg13g2_buf_1
+X$2157 VSS \$418 VDD \$520 sg13g2_buf_1
+X$2158 VSS \$107 VDD \$17 sg13g2_buf_1
+X$2549 VDD VSS \$482 \$386 \$428 sg13g2_and2_1
+X$2550 VDD VSS \$700 \$268 \$818 sg13g2_and2_1
+X$2551 VDD VSS \$97 \$40 \$15 sg13g2_and2_1
+X$2552 VDD VSS \$222 \$31 \$119 sg13g2_and2_1
+X$2553 VDD VSS \$714 \$625 \$760 sg13g2_and2_1
+X$2554 VDD VSS \$1047 \$952 \$987 sg13g2_and2_1
+X$2555 VDD VSS \$30 \$40 \$17 sg13g2_and2_1
+X$2556 VDD VSS \$370 \$240 \$346 sg13g2_and2_1
+X$2557 VDD VSS \$347 \$240 \$261 sg13g2_and2_1
+X$2558 VDD VSS \$12 \$31 \$11 sg13g2_and2_1
+X$2559 VDD VSS \$1200 \$625 \$1165 sg13g2_and2_1
+X$2560 VDD VSS \$1165 \$1216 \$952 sg13g2_and2_1
+X$2561 VDD VSS \$123 \$40 \$122 sg13g2_and2_1
+X$2562 VDD VSS \$273 \$40 \$166 sg13g2_and2_1
+X$2563 VDD VSS \$120 \$31 \$102 sg13g2_and2_1
+X$2564 VDD VSS \$1208 \$625 \$1162 sg13g2_and2_1
+X$2565 VDD VSS \$33 \$40 \$14 sg13g2_and2_1
+X$2566 VDD VSS \$945 \$952 \$934 sg13g2_and2_1
+X$2567 VDD VSS \$810 \$809 \$912 sg13g2_and2_1
+X$2568 VDD VSS \$649 \$625 \$624 sg13g2_and2_1
+X$2569 VDD VSS \$573 \$240 \$520 sg13g2_and2_1
+X$2570 VDD VSS \$873 \$625 \$872 sg13g2_and2_1
+X$2571 VDD VSS \$794 \$625 \$752 sg13g2_and2_1
+X$2572 VDD VSS \$66 \$31 \$36 sg13g2_and2_1
+X$2573 VDD VSS \$1156 \$952 \$1161 sg13g2_and2_1
+X$2574 VDD VSS \$245 \$31 \$194 sg13g2_and2_1
+X$2575 VDD VSS \$167 \$40 \$205 sg13g2_and2_1
+X$2576 VDD VSS \$64 \$31 \$13 sg13g2_and2_1
+X$2577 VDD VSS \$439 \$240 \$418 sg13g2_and2_1
+X$2578 VDD VSS \$108 \$40 \$107 sg13g2_and2_1
+X$2579 VDD VSS \$600 \$625 \$689 sg13g2_and2_1
+X$2580 VDD VSS \$807 \$936 \$874 sg13g2_and2_1
+X$2581 VDD VSS \$916 \$625 \$313 sg13g2_and2_1
+X$2582 VDD VSS \$69 \$31 \$56 sg13g2_and2_1
+X$2583 VDD VSS \$112 \$31 \$55 sg13g2_and2_1
+X$2584 VDD VSS \$640 \$499 \$466 sg13g2_and2_1
+X$2585 VDD VSS \$1069 \$952 \$1078 sg13g2_and2_1
+X$2593 VDD VSS \$518 \$386 \$519 sg13g2_xnor2_1
+X$2594 VSS \$599 \$366 \$623 VDD sg13g2_nor2_2
+X$2675 VDD VSS sg13g2_decap_4
+X$2676 VDD VSS sg13g2_decap_4
+X$2677 VDD VSS sg13g2_decap_4
+X$2678 VDD VSS sg13g2_decap_4
+X$2679 VDD VSS sg13g2_decap_4
+X$2680 VDD VSS sg13g2_decap_4
+X$2681 VDD VSS sg13g2_decap_4
+X$2682 VDD VSS sg13g2_decap_4
+X$2683 VDD VSS sg13g2_decap_4
+X$2684 VDD VSS sg13g2_decap_4
+X$2685 VDD VSS sg13g2_decap_4
+X$2686 VDD VSS sg13g2_decap_4
+X$2687 VDD VSS sg13g2_decap_4
+X$2688 VDD VSS sg13g2_decap_4
+X$2689 VDD VSS sg13g2_decap_4
+X$2690 VDD VSS sg13g2_decap_4
+X$2691 VDD VSS sg13g2_decap_4
+X$2692 VDD VSS sg13g2_decap_4
+X$2693 VDD VSS sg13g2_decap_4
+X$2694 VDD VSS sg13g2_decap_4
+X$2695 VDD VSS sg13g2_decap_4
+X$2696 VDD VSS sg13g2_decap_4
+X$2697 VDD VSS sg13g2_decap_4
+X$2698 VDD VSS sg13g2_decap_4
+X$2699 VDD VSS sg13g2_decap_4
+X$2700 VDD VSS sg13g2_decap_4
+X$2701 VDD VSS sg13g2_decap_4
+X$2702 VDD VSS sg13g2_decap_4
+X$2703 VDD VSS sg13g2_decap_4
+X$2704 VDD VSS sg13g2_decap_4
+X$2705 VDD VSS sg13g2_decap_4
+X$2706 VDD VSS sg13g2_decap_4
+X$2707 VDD VSS sg13g2_decap_4
+X$2708 VDD VSS sg13g2_decap_4
+X$2709 VDD VSS sg13g2_decap_4
+X$2710 VDD VSS sg13g2_decap_4
+X$2711 VDD VSS sg13g2_decap_4
+X$2712 VDD VSS sg13g2_decap_4
+X$2713 VDD VSS sg13g2_decap_4
+X$2714 VDD VSS sg13g2_decap_4
+X$2715 VDD VSS sg13g2_decap_4
+X$2716 VDD VSS sg13g2_decap_4
+X$2717 VDD VSS sg13g2_decap_4
+X$2718 VDD VSS sg13g2_decap_4
+X$2719 VDD VSS sg13g2_decap_4
+X$2720 VDD VSS sg13g2_decap_4
+X$2721 VDD VSS sg13g2_decap_4
+X$2722 VDD VSS sg13g2_decap_4
+X$2723 VDD VSS sg13g2_decap_4
+X$2724 VDD VSS sg13g2_decap_4
+X$2725 VDD VSS sg13g2_decap_4
+X$2726 VDD VSS sg13g2_decap_4
+X$2727 VDD VSS sg13g2_decap_4
+X$2728 VDD VSS sg13g2_decap_4
+X$2729 VDD VSS sg13g2_decap_4
+X$2730 VDD VSS sg13g2_decap_4
+X$2731 VDD VSS sg13g2_decap_4
+X$2732 VDD VSS sg13g2_decap_4
+X$2733 VDD VSS sg13g2_decap_4
+X$2734 VDD VSS sg13g2_decap_4
+X$2735 VDD VSS sg13g2_decap_4
+X$2736 VDD VSS sg13g2_decap_4
+X$2737 VDD VSS sg13g2_decap_4
+X$2738 VDD VSS sg13g2_decap_4
+X$2739 VDD VSS sg13g2_decap_4
+X$2740 VDD VSS sg13g2_decap_4
+X$2741 VDD VSS sg13g2_decap_4
+X$2742 VDD VSS sg13g2_decap_4
+X$2743 VDD VSS sg13g2_decap_4
+X$2744 VDD VSS sg13g2_decap_4
+X$2745 VDD VSS sg13g2_decap_4
+X$2746 VDD VSS \$7 \$130 \$187 sg13g2_nor2_1
+X$2747 VDD VSS sg13g2_decap_4
+X$2748 VDD VSS sg13g2_decap_4
+X$2749 VDD VSS sg13g2_decap_4
+X$2750 VDD VSS sg13g2_decap_4
+X$2751 VDD VSS sg13g2_decap_4
+X$2752 VDD VSS sg13g2_decap_4
+X$2753 VDD VSS sg13g2_decap_4
+X$2754 VDD VSS sg13g2_decap_4
+X$2755 VDD VSS sg13g2_decap_4
+X$2756 VDD VSS sg13g2_decap_4
+X$2757 VSS \$933 \$951 \$932 \$687 VDD sg13g2_dfrbpq_1
+X$2758 \$951 \$970 \$870 VDD VSS sg13g2_nand2_2
+X$2759 VSS \$933 \$1207 \$1133 \$1075 VDD sg13g2_dfrbpq_1
+X$2760 VSS \$953 \$936 \$945 \$894 VDD sg13g2_dfrbpq_1
+X$2761 VSS \$933 \$1076 \$1093 \$1075 VDD sg13g2_dfrbpq_1
+X$2762 VSS \$25 \$89 \$97 \$16 VDD sg13g2_dfrbpq_1
+X$2763 VSS \$16 \$78 VDD sg13g2_buf_16
+X$2764 VSS \$38 \$121 \$120 \$23 VDD sg13g2_dfrbpq_1
+X$2765 VSS \$25 \$28 \$33 \$16 VDD sg13g2_dfrbpq_1
+X$2766 VSS \$38 \$130 \$66 \$68 VDD sg13g2_dfrbpq_1
+X$2767 VSS \$748 \$994 \$1200 \$894 VDD sg13g2_dfrbpq_1
+X$2768 VSS \$38 \$214 \$222 \$68 VDD sg13g2_dfrbpq_1
+X$2769 VSS \$25 \$290 \$123 \$110 VDD sg13g2_dfrbpq_1
+X$2770 VSS \$38 \$105 \$69 \$23 VDD sg13g2_dfrbpq_1
+X$2771 VSS \$348 \$569 \$573 \$419 VDD sg13g2_dfrbpq_1
+X$2772 VSS \$953 \$1247 \$1135 \$1077 VDD sg13g2_dfrbpq_1
+X$2773 VSS \$626 \$628 \$649 \$627 VDD sg13g2_dfrbpq_1
+X$2774 VSS \$348 \$349 \$347 \$419 VDD sg13g2_dfrbpq_1
+X$2775 VSS \$933 \$1005 \$1044 \$1075 VDD sg13g2_dfrbpq_1
+X$2776 VSS \$748 \$818 \$916 \$894 VDD sg13g2_dfrbpq_1
+X$2777 VSS \$25 \$267 \$273 \$110 VDD sg13g2_dfrbpq_1
+X$2778 VSS \$748 \$1086 \$1127 \$975 VDD sg13g2_dfrbpq_1
+X$2779 VSS \$953 \$939 \$1047 \$1061 VDD sg13g2_dfrbpq_1
+X$2780 VSS \$25 \$29 \$30 \$16 VDD sg13g2_dfrbpq_1
+X$2781 VSS \$348 \$519 \$518 \$284 VDD sg13g2_dfrbpq_1
+X$2782 VSS \$128 \$268 \$167 \$110 VDD sg13g2_dfrbpq_1
+X$2783 VSS \$748 \$1037 \$1196 \$975 VDD sg13g2_dfrbpq_1
+X$2784 VSS \$25 \$318 \$108 \$110 VDD sg13g2_dfrbpq_1
+X$2785 VSS \$25 \$133 \$64 \$23 VDD sg13g2_dfrbpq_1
+X$2787 VSS \$953 \$1252 \$1005 \$1077 VDD sg13g2_dfrbpq_1
+X$2788 VSS \$933 \$938 \$1069 \$1061 VDD sg13g2_dfrbpq_1
+X$2789 VSS \$348 \$509 \$439 \$419 VDD sg13g2_dfrbpq_1
+X$2790 VSS \$748 \$1062 \$1156 \$1061 VDD sg13g2_dfrbpq_1
+X$2791 VSS \$626 \$629 \$600 \$627 VDD sg13g2_dfrbpq_1
+X$2792 VSS \$365 \$771 \$714 \$894 VDD sg13g2_dfrbpq_1
+X$2793 VSS \$25 \$73 \$27 \$16 VDD sg13g2_dfrbpq_1
+X$2794 VSS \$748 \$1144 \$1211 \$1233 VDD sg13g2_dfrbpq_1
+X$2795 VSS \$348 \$395 \$370 \$419 VDD sg13g2_dfrbpq_1
+X$2796 VSS \$748 \$1082 \$1208 \$1061 VDD sg13g2_dfrbpq_1
+X$2797 VSS \$933 \$1229 \$1238 \$1077 VDD sg13g2_dfrbpq_1
+X$2798 VSS \$626 \$739 \$794 \$627 VDD sg13g2_dfrbpq_1
+X$2799 VSS \$933 \$1160 \$1066 \$687 VDD sg13g2_dfrbpq_1
+X$2800 VSS \$38 \$236 \$245 \$68 VDD sg13g2_dfrbpq_1
+X$2801 VSS \$626 \$788 \$880 \$687 VDD sg13g2_dfrbpq_1
+X$2802 VSS \$626 \$874 \$873 \$627 VDD sg13g2_dfrbpq_1
+X$2803 VSS \$626 \$622 \$642 \$687 VDD sg13g2_dfrbpq_1
+X$2804 VSS \$933 \$1236 \$1071 \$1075 VDD sg13g2_dfrbpq_1
+X$2805 VSS \$38 \$104 \$112 \$68 VDD sg13g2_dfrbpq_1
+X$2902 VDD VSS \$27 \$40 \$26 sg13g2_and2_1
+X$2910 VSS VDD \$264 \$202 \$246 \$164 \$213 sg13g2_and4_1
+X$2937 VDD VSS sg13g2_decap_8
+X$2938 VDD VSS sg13g2_decap_8
+X$2939 VDD VSS sg13g2_decap_8
+X$2940 VDD VSS sg13g2_decap_8
+X$2941 VDD VSS sg13g2_decap_8
+X$2942 VDD VSS sg13g2_decap_8
+X$2943 VDD VSS sg13g2_decap_8
+X$2944 VDD VSS sg13g2_decap_8
+X$2945 VDD VSS sg13g2_decap_8
+X$2946 VDD VSS sg13g2_decap_8
+X$2947 VDD VSS sg13g2_decap_8
+X$2948 VDD VSS sg13g2_decap_8
+X$2949 VDD \$158 VSS \$7 \$130 \$105 sg13g2_a21oi_1
+X$2950 VDD VSS sg13g2_decap_8
+X$2951 VDD VSS sg13g2_decap_8
+X$2952 VDD VSS sg13g2_decap_8
+X$2953 VDD VSS sg13g2_decap_8
+X$2954 VDD VSS sg13g2_decap_8
+X$2955 VDD VSS sg13g2_decap_8
+X$2956 VDD VSS sg13g2_decap_8
+X$2957 VDD VSS sg13g2_decap_8
+X$2958 VDD VSS sg13g2_decap_8
+X$2959 VDD VSS sg13g2_decap_8
+X$2960 VDD VSS sg13g2_decap_8
+X$2961 VDD VSS sg13g2_decap_8
+X$2962 VDD VSS sg13g2_decap_8
+X$2963 VDD VSS sg13g2_decap_8
+X$2964 VDD VSS sg13g2_decap_8
+X$2965 VDD VSS sg13g2_decap_8
+X$2966 VDD VSS sg13g2_decap_8
+X$2967 VDD VSS sg13g2_decap_8
+X$2968 VDD VSS sg13g2_decap_8
+X$2969 VDD VSS sg13g2_decap_8
+X$2970 VDD VSS sg13g2_decap_8
+X$2971 VDD VSS sg13g2_decap_8
+X$2972 VDD VSS sg13g2_decap_8
+X$2973 VDD VSS sg13g2_decap_8
+X$2974 VDD VSS sg13g2_decap_8
+X$2975 VDD VSS sg13g2_decap_8
+X$2976 VDD VSS sg13g2_decap_8
+X$2977 VDD VSS sg13g2_decap_8
+X$2978 VDD VSS sg13g2_decap_8
+X$2979 VDD VSS sg13g2_decap_8
+X$2980 VDD VSS sg13g2_decap_8
+X$2981 VDD VSS sg13g2_decap_8
+X$2982 VDD VSS \$164 \$28 \$105 \$133 sg13g2_a21o_1
+X$2983 VDD VSS sg13g2_decap_8
+X$2984 VDD VSS sg13g2_decap_8
+X$2985 VDD VSS sg13g2_decap_8
+X$2986 VDD VSS sg13g2_decap_8
+X$2987 VDD VSS sg13g2_decap_8
+X$2988 VDD VSS sg13g2_decap_8
+X$2989 VDD VSS sg13g2_decap_8
+X$2990 VDD VSS sg13g2_decap_8
+X$2991 VDD VSS sg13g2_decap_8
+X$2992 VDD VSS sg13g2_decap_8
+X$2993 VDD VSS sg13g2_decap_8
+X$2994 VDD VSS sg13g2_decap_8
+X$2995 VDD VSS sg13g2_decap_8
+X$2996 VDD VSS sg13g2_decap_8
+X$2997 VDD VSS sg13g2_decap_8
+X$2998 VDD VSS sg13g2_decap_8
+X$2999 VDD VSS sg13g2_decap_8
+X$3000 VDD VSS sg13g2_decap_8
+X$3002 VDD VSS sg13g2_decap_8
+X$3003 VDD VSS sg13g2_decap_8
+X$3004 VDD VSS sg13g2_decap_8
+X$3005 VDD VSS sg13g2_decap_8
+X$3006 VDD VSS sg13g2_decap_8
+X$3007 VDD VSS sg13g2_decap_8
+X$3008 VDD VSS sg13g2_decap_8
+X$3009 VDD VSS sg13g2_decap_8
+X$3010 VDD VSS sg13g2_decap_8
+X$3011 VDD VSS sg13g2_decap_8
+X$3012 VDD VSS sg13g2_decap_8
+X$3013 VDD VSS sg13g2_decap_8
+X$3014 VDD VSS sg13g2_decap_8
+X$3015 VSS \$38 \$151 \$149 \$284 VDD sg13g2_dfrbpq_2
+X$3016 VDD VSS \$151 \$149 sg13g2_inv_1
+X$3017 VDD VSS sg13g2_decap_8
+X$3018 VDD VSS sg13g2_decap_8
+X$3019 VDD VSS sg13g2_decap_8
+X$3020 VDD VSS sg13g2_decap_8
+X$3021 VDD VSS sg13g2_decap_8
+X$3022 VDD VSS sg13g2_decap_8
+X$3023 VDD VSS sg13g2_decap_8
+X$3024 VDD VSS sg13g2_decap_8
+X$3025 VDD VSS sg13g2_decap_8
+X$3026 VDD VSS sg13g2_decap_8
+X$3027 VDD VSS sg13g2_decap_8
+X$3028 VDD VSS sg13g2_decap_8
+X$3029 VDD VSS sg13g2_decap_8
+X$3030 VDD VSS sg13g2_decap_8
+X$3031 VDD VSS sg13g2_decap_8
+X$3032 VDD VSS sg13g2_decap_8
+X$3033 VDD VSS sg13g2_decap_8
+X$3034 VDD VSS sg13g2_decap_8
+X$3035 VDD VSS sg13g2_decap_8
+X$3036 VDD VSS sg13g2_decap_8
+X$3037 VDD VSS sg13g2_decap_8
+X$3038 VDD VSS sg13g2_decap_8
+X$3039 VDD VSS sg13g2_decap_8
+X$3040 VSS \$292 VDD \$259 \$151 sg13g2_xor2_1
+X$3041 VDD VSS sg13g2_decap_8
+X$3042 VDD VSS sg13g2_decap_8
+X$3043 VDD VSS sg13g2_decap_8
+X$3044 VDD VSS sg13g2_decap_8
+X$3045 VDD VSS sg13g2_decap_8
+X$3046 VDD VSS sg13g2_decap_8
+X$3047 VDD VSS sg13g2_decap_8
+X$3048 VDD VSS sg13g2_decap_8
+X$3049 VDD VSS sg13g2_decap_8
+X$3050 VDD VSS sg13g2_decap_8
+X$3051 VDD VSS sg13g2_decap_8
+X$3052 VDD VSS sg13g2_decap_8
+X$3053 VDD VSS sg13g2_decap_8
+X$3054 VDD VSS sg13g2_decap_8
+X$3055 VDD VSS sg13g2_decap_8
+X$3056 VDD VSS sg13g2_decap_8
+X$3057 VDD VSS sg13g2_decap_8
+X$3058 VDD VSS sg13g2_decap_8
+X$3059 VDD VSS \$641 \$878 sg13g2_buf_2
+X$3060 VDD VSS sg13g2_decap_8
+X$3061 VDD VSS sg13g2_decap_8
+X$3062 VDD VSS \$236 \$176 \$237 \$256 sg13g2_and3_1
+X$3063 VDD VSS sg13g2_decap_8
+X$3064 VDD VSS sg13g2_decap_8
+X$3065 VDD VSS sg13g2_decap_8
+X$3066 VDD VSS sg13g2_decap_8
+X$3067 VDD VSS sg13g2_decap_8
+X$3068 VDD VSS sg13g2_decap_8
+X$3069 VDD VSS sg13g2_decap_8
+X$3070 VDD VSS sg13g2_decap_8
+X$3072 VSS \$38 \$7 \$12 \$23 VDD sg13g2_dfrbpq_1
+X$3075 VSS \$56 VDD \$11 sg13g2_buf_1
+X$3078 VDD VSS sg13g2_decap_8
+X$3079 VDD VSS sg13g2_decap_8
+X$3080 VDD VSS sg13g2_decap_8
+X$3081 VDD VSS sg13g2_decap_8
+X$3082 VDD VSS sg13g2_decap_8
+X$3083 VDD VSS sg13g2_decap_8
+X$3084 VDD VSS sg13g2_decap_8
+X$3085 VDD VSS sg13g2_decap_8
+X$3086 VDD VSS sg13g2_decap_8
+X$3087 VDD VSS sg13g2_decap_8
+X$3088 VDD VSS sg13g2_decap_8
+X$3089 VDD VSS sg13g2_decap_4
+X$3091 VDD VSS sg13g2_decap_8
+X$3092 VDD VSS sg13g2_decap_8
+X$3093 VDD VSS sg13g2_decap_8
+X$3094 VDD VSS sg13g2_decap_8
+X$3095 VDD VSS sg13g2_decap_8
+X$3096 VDD VSS sg13g2_decap_8
+X$3097 VDD VSS sg13g2_decap_8
+X$3098 VDD VSS sg13g2_decap_8
+X$3100 VDD VSS sg13g2_decap_8
+X$3101 VDD VSS sg13g2_decap_8
+X$3102 VDD VSS sg13g2_decap_8
+X$3103 VDD VSS sg13g2_decap_8
+X$3104 VDD VSS sg13g2_decap_8
+X$3105 VDD VSS sg13g2_decap_8
+X$3106 VDD VSS sg13g2_decap_8
+X$3107 VDD VSS sg13g2_decap_8
+X$3108 VDD VSS sg13g2_decap_8
+X$3109 VDD VSS sg13g2_decap_8
+X$3110 VDD VSS sg13g2_decap_8
+X$3111 VDD VSS sg13g2_decap_8
+X$3112 VDD VSS sg13g2_decap_8
+X$3113 VDD VSS sg13g2_decap_8
+X$3114 VDD VSS sg13g2_decap_8
+X$3115 VDD VSS sg13g2_decap_8
+.ENDS neelshin_ams_dig
+
+.SUBCKT sg13g2_and4_1 VSS VDD X D C B A
+M$1 \$4 A \$11 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.2176p AD=0.1216p PS=1.96u
++ PD=1.02u rfmode=0
+M$2 \$11 B \$10 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1216p AD=0.1216p PS=1.02u
++ PD=1.02u rfmode=0
+M$3 \$10 C \$9 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1216p AD=0.1408p PS=1.02u
++ PD=1.08u rfmode=0
+M$4 \$9 D VSS VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1408p AD=0.1447p PS=1.08u
++ PD=1.15u rfmode=0
+M$5 VSS \$4 X VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1447p AD=0.3552p PS=1.15u
++ PD=2.44u rfmode=0
+M$6 VDD A \$4 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2856p AD=0.1596p PS=2.36u
++ PD=1.22u rfmode=0
+M$7 \$4 B VDD VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.1596p AD=0.1596p PS=1.22u
++ PD=1.22u rfmode=0
+M$8 VDD C \$4 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.1596p AD=0.1848p PS=1.22u
++ PD=1.28u rfmode=0
+M$9 VDD D \$4 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2044p AD=0.1848p PS=1.53u
++ PD=1.28u rfmode=0
+M$10 VDD \$4 X VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2044p AD=0.5376p PS=1.53u
++ PD=3.2u rfmode=0
+.ENDS sg13g2_and4_1
+
+.SUBCKT sg13g2_dfrbpq_2 VSS RESET_B Q D CLK VDD
+M$1 \$5 \$4 \$11 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1296p AD=0.081p PS=1.52u
++ PD=0.81u rfmode=0
+M$2 \$11 \$18 \$6 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.081p AD=0.2163p
++ PS=0.81u PD=1.87u rfmode=0
+M$3 VSS \$4 \$18 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.43315p AD=0.2516p
++ PS=2.205u PD=2.16u rfmode=0
+M$4 VSS CLK \$4 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.43315p AD=0.2516p
++ PS=2.205u PD=2.16u rfmode=0
+M$5 \$13 \$4 \$7 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.12665p AD=0.1428p
++ PS=1.145u PD=1.52u rfmode=0
+M$6 \$3 \$18 \$13 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.3473p AD=0.12665p
++ PS=2.71u PD=1.145u rfmode=0
+M$7 VSS \$8 Q VSS sg13_lv_nmos L=0.13u W=1.48u AS=0.5032p AD=0.2849p PS=4.32u
++ PD=2.25u rfmode=0
+M$9 \$5 D \$15 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1428p AD=0.0609p PS=1.52u
++ PD=0.71u rfmode=0
+M$10 \$15 RESET_B VSS VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0609p AD=0.1626p
++ PS=0.71u PD=1.415u rfmode=0
+M$11 VSS \$11 \$3 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1626p AD=0.2516p
++ PS=1.415u PD=2.16u rfmode=0
+M$12 \$7 \$14 VSS VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1428p AD=0.0798p
++ PS=1.52u PD=0.8u rfmode=0
+M$13 VSS RESET_B \$17 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0798p AD=0.0378p
++ PS=0.8u PD=0.6u rfmode=0
+M$14 \$17 \$13 \$14 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0378p AD=0.1428p
++ PS=0.6u PD=1.52u rfmode=0
+M$15 VSS RESET_B \$16 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1701p AD=0.03885p
++ PS=1.65u PD=0.605u rfmode=0
+M$16 \$16 \$3 \$6 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.03885p AD=0.1596p
++ PS=0.605u PD=1.6u rfmode=0
+M$17 VSS \$13 \$8 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.2176p AD=0.2176p
++ PS=1.96u PD=1.96u rfmode=0
+M$18 \$13 \$18 \$21 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.19115p AD=0.0525p
++ PS=1.565u PD=0.67u rfmode=0
+M$19 \$21 \$14 VDD VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.0525p AD=0.25605p
++ PS=0.67u PD=1.935u rfmode=0
+M$20 VDD RESET_B \$14 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.25605p AD=0.0798p
++ PS=1.935u PD=0.8u rfmode=0
+M$21 \$14 \$13 VDD VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.0798p AD=0.26795p
++ PS=0.8u PD=1.895u rfmode=0
+M$22 \$3 \$4 \$13 VDD sg13_lv_pmos L=0.13u W=1u AS=0.34p AD=0.19115p PS=2.68u
++ PD=1.565u rfmode=0
+M$23 VDD \$13 \$8 VDD sg13_lv_pmos L=0.13u W=1u AS=0.26795p AD=0.34p PS=1.895u
++ PD=2.68u rfmode=0
+M$24 \$18 \$4 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3864p AD=0.431025p
++ PS=2.93u PD=2.145u rfmode=0
+M$25 VDD CLK \$4 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.431025p AD=0.3808p
++ PS=2.145u PD=2.92u rfmode=0
+M$26 VDD \$8 Q VDD sg13_lv_pmos L=0.13u W=2.24u AS=0.7616p AD=0.4312p PS=5.84u
++ PD=3.01u rfmode=0
+M$28 VDD D \$5 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.1428p AD=0.0798p PS=1.52u
++ PD=0.8u rfmode=0
+M$29 VDD RESET_B \$5 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.3623875p AD=0.0798p
++ PS=2.605u PD=0.8u rfmode=0
+M$30 VDD \$11 \$3 VDD sg13_lv_pmos L=0.13u W=1u AS=0.3623875p AD=0.34p
++ PS=2.605u PD=2.68u rfmode=0
+M$31 \$11 RESET_B VDD VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.147p AD=0.1563p
++ PS=1.54u PD=1.22u rfmode=0
+M$32 VDD \$3 \$20 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.1563p AD=0.0546p
++ PS=1.22u PD=0.68u rfmode=0
+M$33 \$20 \$4 \$11 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.0546p AD=0.0798p
++ PS=0.68u PD=0.8u rfmode=0
+M$34 \$11 \$18 \$5 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.0798p AD=0.1428p
++ PS=0.8u PD=1.52u rfmode=0
+.ENDS sg13g2_dfrbpq_2
+
+.SUBCKT sg13g2_and3_1 VDD VSS A C B X
+M$1 \$7 A \$9 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.2176p AD=0.1216p PS=1.96u
++ PD=1.02u rfmode=0
+M$2 \$9 B \$8 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1216p AD=0.1216p PS=1.02u
++ PD=1.02u rfmode=0
+M$3 VSS C \$8 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1371p AD=0.1216p PS=1.12u
++ PD=1.02u rfmode=0
+M$4 VSS \$7 X VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1371p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$5 \$7 A VDD VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2856p AD=0.1596p PS=2.36u
++ PD=1.22u rfmode=0
+M$6 VDD B \$7 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.1596p AD=0.1596p PS=1.22u
++ PD=1.22u rfmode=0
+M$7 VDD C \$7 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.36195p AD=0.1596p PS=1.84u
++ PD=1.22u rfmode=0
+M$8 VDD \$7 X VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.36195p AD=0.3808p PS=1.84u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_and3_1
+
+.SUBCKT sg13g2_xor2_1 VSS X VDD B A
+M$1 VSS A \$1 VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.374p AD=0.174625p PS=2.46u
++ PD=1.185u rfmode=0
+M$2 VSS B \$1 VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.15245p AD=0.174625p
++ PS=1.17u PD=1.185u rfmode=0
+M$3 VSS A \$8 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.15245p AD=0.0888p PS=1.17u
++ PD=0.98u rfmode=0
+M$4 \$8 B X VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.0888p AD=0.1628p PS=0.98u
++ PD=1.18u rfmode=0
+M$5 X \$1 VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1628p AD=0.3108p PS=1.18u
++ PD=2.32u rfmode=0
+M$6 \$3 A VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$7 VDD B \$3 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$8 \$3 \$1 X VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+M$9 VDD A \$9 VDD sg13_lv_pmos L=0.13u W=1u AS=0.36p AD=0.1225p PS=2.72u
++ PD=1.245u rfmode=0
+M$10 \$9 B \$1 VDD sg13_lv_pmos L=0.13u W=1u AS=0.1225p AD=0.34p PS=1.245u
++ PD=2.68u rfmode=0
+.ENDS sg13g2_xor2_1
+
+.SUBCKT sg13g2_nand2_2 A Y B VDD VSS
+M$1 \$4 B VSS VSS sg13_lv_nmos L=0.13u W=1.44u AS=0.4104p AD=0.2736p PS=3.3u
++ PD=2.2u rfmode=0
+M$3 \$4 A Y VSS sg13_lv_nmos L=0.13u W=1.44u AS=0.3852p AD=0.2736p PS=3.23u
++ PD=2.2u rfmode=0
+M$5 VDD B Y VDD sg13_lv_pmos L=0.13u W=2.24u AS=0.6216p AD=0.4256p PS=4.47u
++ PD=3u rfmode=0
+M$7 VDD A Y VDD sg13_lv_pmos L=0.13u W=2.24u AS=0.6104p AD=0.4256p PS=4.45u
++ PD=3u rfmode=0
+.ENDS sg13g2_nand2_2
+
+.SUBCKT sg13g2_buf_2 VDD VSS A X
+M$1 VSS \$3 X VSS sg13_lv_nmos L=0.13u W=1.48u AS=0.3887p AD=0.2812p PS=3.28u
++ PD=2.24u rfmode=0
+M$3 VSS A \$3 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1371p AD=0.2176p PS=1.12u
++ PD=1.96u rfmode=0
+M$4 VDD A \$3 VDD sg13_lv_pmos L=0.13u W=1u AS=0.2086p AD=0.34p PS=1.5u
++ PD=2.68u rfmode=0
+M$5 VDD \$3 X VDD sg13_lv_pmos L=0.13u W=2.24u AS=0.9422p AD=0.4256p PS=5.05u
++ PD=3u rfmode=0
+.ENDS sg13g2_buf_2
+
+.SUBCKT sg13g2_nor4_1 VDD VSS B A C D Y
+M$1 VSS A Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$2 Y B VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$3 VSS C Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$4 Y D VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.237575p PS=1.12u
++ PD=2.16u rfmode=0
+M$5 VDD A \$9 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$6 \$9 B \$8 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$7 \$8 C \$10 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$8 \$10 D Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.4368p PS=1.5u
++ PD=3.02u rfmode=0
+.ENDS sg13g2_nor4_1
+
+.SUBCKT sg13g2_nor3_1 VDD VSS C Y B A
+M$1 VSS A Y VSS sg13_lv_nmos L=0.13u W=0.77u AS=0.2618p AD=0.1694p PS=2.22u
++ PD=1.21u rfmode=0
+M$2 Y B VSS VSS sg13_lv_nmos L=0.13u W=0.77u AS=0.1694p AD=0.1463p PS=1.21u
++ PD=1.15u rfmode=0
+M$3 VSS C Y VSS sg13_lv_nmos L=0.13u W=0.77u AS=0.1463p AD=0.2618p PS=1.15u
++ PD=2.22u rfmode=0
+M$4 VDD A \$8 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2464p PS=2.92u
++ PD=1.56u rfmode=0
+M$5 \$8 B \$7 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2464p AD=0.2128p PS=1.56u
++ PD=1.5u rfmode=0
+M$6 \$7 C Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nor3_1
+
+.SUBCKT sg13g2_decap_8 VDD VSS
+M$1 VSS VDD VSS VSS sg13_lv_nmos L=1u W=0.84u AS=0.2226p AD=0.2226p PS=2.32u
++ PD=2.32u rfmode=0
+M$3 VDD VSS VDD VDD sg13_lv_pmos L=1u W=2u AS=0.53p AD=0.53p PS=4.06u PD=4.06u
++ rfmode=0
+.ENDS sg13g2_decap_8
+
+.SUBCKT sg13g2_decap_4 VDD VSS
+M$1 VSS VDD VSS VSS sg13_lv_nmos L=1u W=0.42u AS=0.1428p AD=0.1428p PS=1.52u
++ PD=1.52u rfmode=0
+M$2 VDD VSS VDD VDD sg13_lv_pmos L=1u W=1u AS=0.34p AD=0.34p PS=2.68u PD=2.68u
++ rfmode=0
+.ENDS sg13g2_decap_4
+
+.SUBCKT sg13g2_inv_1 VDD VSS A Y
+M$1 VSS A Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.2516p PS=2.16u
++ PD=2.16u rfmode=0
+M$2 VDD A Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.3808p PS=2.92u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_inv_1
+
+.SUBCKT sg13g2_a21o_1 VDD VSS X B1 A1 A2
+M$1 X \$4 VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2351p AD=0.15745p PS=2.16u
++ PD=1.175u rfmode=0
+M$2 VSS B1 \$4 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.15745p AD=0.1216p
++ PS=1.175u PD=1.02u rfmode=0
+M$3 \$4 A1 \$9 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1216p AD=0.0816p PS=1.02u
++ PD=0.895u rfmode=0
+M$4 \$9 A2 VSS VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.0816p AD=0.2176p PS=0.895u
++ PD=1.96u rfmode=0
+M$5 \$4 B1 \$6 VDD sg13_lv_pmos L=0.13u W=1u AS=0.35p AD=0.2125p PS=2.7u
++ PD=1.425u rfmode=0
+M$6 \$6 A1 VDD VDD sg13_lv_pmos L=0.13u W=1u AS=0.2125p AD=0.19p PS=1.425u
++ PD=1.38u rfmode=0
+M$7 VDD A2 \$6 VDD sg13_lv_pmos L=0.13u W=1u AS=0.19p AD=0.34p PS=1.38u
++ PD=2.68u rfmode=0
+M$8 X \$4 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.3808p PS=2.92u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_a21o_1
+
+.SUBCKT sg13g2_a221oi_1 VSS B1 VDD Y B2 C1 A1 A2
+M$1 Y A1 \$11 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$2 \$11 A2 VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$3 Y C1 VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$4 VSS B2 \$12 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$5 \$12 B1 Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$6 VDD A1 \$9 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$7 \$9 A2 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+M$8 Y C1 \$6 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$9 \$6 B2 \$9 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$10 \$9 B1 \$6 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_a221oi_1
+
+.SUBCKT sg13g2_or2_1 A X B VDD VSS
+M$1 VSS B \$6 VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.187p AD=0.1045p PS=1.78u
++ PD=0.93u rfmode=0
+M$2 \$6 A VSS VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.1045p AD=0.1469p PS=0.93u
++ PD=1.155u rfmode=0
+M$3 VSS \$6 X VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1469p AD=0.2516p PS=1.155u
++ PD=2.16u rfmode=0
+M$4 \$6 B \$7 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2856p AD=0.1596p PS=2.36u
++ PD=1.22u rfmode=0
+M$5 VDD A \$7 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2226p AD=0.1596p PS=1.535u
++ PD=1.22u rfmode=0
+M$6 VDD \$6 X VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2226p AD=0.3976p PS=1.535u
++ PD=2.95u rfmode=0
+.ENDS sg13g2_or2_1
+
+.SUBCKT sg13g2_nand4_1 VDD A VSS Y B C D
+M$1 VSS D \$10 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$2 \$10 C \$9 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$3 \$9 B \$8 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$4 \$8 A Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$5 VDD D Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$6 Y C VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$7 VDD B Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$8 Y A VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nand4_1
+
+.SUBCKT sg13g2_nand2_1 VDD VSS Y A B
+M$1 VSS B \$6 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$2 \$6 A Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$3 VDD B Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$4 Y A VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nand2_1
+
+.SUBCKT sg13g2_nand2b_1 VDD VSS B A_N Y
+M$1 VSS A_N \$6 VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.14505p AD=0.187p PS=1.15u
++ PD=1.78u rfmode=0
+M$2 VSS B \$7 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.14505p AD=0.1406p PS=1.15u
++ PD=1.12u rfmode=0
+M$3 \$7 \$6 Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.333p PS=1.12u
++ PD=2.38u rfmode=0
+M$4 \$6 A_N VDD VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2856p AD=0.2198p PS=2.36u
++ PD=1.53u rfmode=0
+M$5 VDD B Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2198p AD=0.2128p PS=1.53u
++ PD=1.5u rfmode=0
+M$6 Y \$6 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nand2b_1
+
+.SUBCKT sg13g2_nor2_1 VDD VSS B A Y
+M$1 VSS A Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$2 Y B VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$3 VDD A \$6 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.4032p AD=0.1176p PS=2.96u
++ PD=1.33u rfmode=0
+M$4 \$6 B Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.1176p AD=0.3808p PS=1.33u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nor2_1
+
+.SUBCKT sg13g2_a21oi_1 VDD Y VSS A2 A1 B1
+M$1 VSS B1 Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$2 Y A1 \$8 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$3 \$8 A2 VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$4 Y B1 \$4 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$5 \$4 A1 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$6 VDD A2 \$4 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_a21oi_1
+
+.SUBCKT sg13g2_nand3_1 VSS VDD Y B C A
+M$1 VSS C \$8 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2886p AD=0.1406p PS=2.26u
++ PD=1.12u rfmode=0
+M$2 \$8 B \$7 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$3 \$7 A Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$4 VDD C Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$5 Y B VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$6 VDD A Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nand3_1
+
+.SUBCKT sg13g2_and2_1 VDD VSS X A B
+M$1 \$4 A \$7 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.2176p AD=0.1216p PS=1.96u
++ PD=1.02u rfmode=0
+M$2 VSS B \$7 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.1331p AD=0.1216p PS=1.12u
++ PD=1.02u rfmode=0
+M$3 VSS \$4 X VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1331p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$4 VDD A \$4 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2856p AD=0.1596p PS=2.36u
++ PD=1.22u rfmode=0
+M$5 VDD B \$4 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.1918p AD=0.1596p PS=1.5u
++ PD=1.22u rfmode=0
+M$6 VDD \$4 X VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.1918p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_and2_1
+
+.SUBCKT sg13g2_nor2b_1 VSS VDD Y A B_N
+M$1 VSS B_N \$5 VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.17255p AD=0.187p PS=1.25u
++ PD=1.78u rfmode=0
+M$2 VSS \$5 Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.17255p AD=0.1406p PS=1.25u
++ PD=1.12u rfmode=0
+M$3 Y A VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$4 \$5 B_N VDD VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2856p AD=0.2618p PS=2.36u
++ PD=1.63u rfmode=0
+M$5 VDD \$5 \$7 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2618p AD=0.1176p PS=1.63u
++ PD=1.33u rfmode=0
+M$6 \$7 A Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.1176p AD=0.3808p PS=1.33u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nor2b_1
+
+.SUBCKT sg13g2_o21ai_1 VSS Y VDD B1 A2 A1
+M$1 \$2 A1 VSS VSS sg13_lv_nmos L=0.15u W=0.74u AS=0.2516p AD=0.1406p PS=2.16u
++ PD=1.12u rfmode=0
+M$2 VSS A2 \$2 VSS sg13_lv_nmos L=0.15u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$3 \$2 B1 Y VSS sg13_lv_nmos L=0.15u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$4 VDD A1 \$8 VDD sg13_lv_pmos L=0.15u W=1.12u AS=0.3808p AD=0.2128p PS=2.92u
++ PD=1.5u rfmode=0
+M$5 \$8 A2 Y VDD sg13_lv_pmos L=0.15u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$6 Y B1 VDD VDD sg13_lv_pmos L=0.15u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_o21ai_1
+
+.SUBCKT sg13g2_nand3b_1 VDD VSS Y B C A_N
+M$1 VSS A_N \$6 VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.18575p AD=0.187p PS=1.26u
++ PD=1.78u rfmode=0
+M$2 VSS C \$9 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.18575p AD=0.1406p PS=1.26u
++ PD=1.12u rfmode=0
+M$3 \$9 B \$8 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.1406p PS=1.12u
++ PD=1.12u rfmode=0
+M$4 \$8 \$6 Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.3404p PS=1.12u
++ PD=2.4u rfmode=0
+M$5 \$6 A_N VDD VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2856p AD=0.2198p PS=2.36u
++ PD=1.53u rfmode=0
+M$6 VDD C Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2198p AD=0.2128p PS=1.53u
++ PD=1.5u rfmode=0
+M$7 Y B VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.2128p PS=1.5u
++ PD=1.5u rfmode=0
+M$8 VDD \$6 Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_nand3b_1
+
+.SUBCKT sg13g2_xnor2_1 VDD VSS Y B A
+M$1 VSS A \$8 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.2272p AD=0.0784p PS=1.99u
++ PD=0.885u rfmode=0
+M$2 \$8 B \$7 VSS sg13_lv_nmos L=0.13u W=0.64u AS=0.0784p AD=0.2176p PS=0.885u
++ PD=1.96u rfmode=0
+M$3 VSS A \$3 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1898p AD=0.2516p PS=1.36u
++ PD=2.16u rfmode=0
+M$4 VSS B \$3 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1898p AD=0.1406p PS=1.36u
++ PD=1.12u rfmode=0
+M$5 \$3 \$7 Y VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$6 VDD A \$7 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.4536p AD=0.1596p PS=2.76u
++ PD=1.22u rfmode=0
+M$7 VDD B \$7 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2891p AD=0.1596p PS=1.695u
++ PD=1.22u rfmode=0
+M$8 VDD A \$9 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2891p AD=0.1428p PS=1.695u
++ PD=1.375u rfmode=0
+M$9 \$9 B Y VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.1428p AD=0.2408p PS=1.375u
++ PD=1.55u rfmode=0
+M$10 Y \$7 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2408p AD=0.3808p PS=1.55u
++ PD=2.92u rfmode=0
+.ENDS sg13g2_xnor2_1
+
+.SUBCKT sg13g2_nor2_2 VSS Y A B VDD
+M$1 VSS A Y VSS sg13_lv_nmos L=0.13u W=1.48u AS=0.3922p AD=0.2812p PS=3.28u
++ PD=2.24u rfmode=0
+M$3 VSS B Y VSS sg13_lv_nmos L=0.13u W=1.48u AS=0.3922p AD=0.2812p PS=3.28u
++ PD=2.24u rfmode=0
+M$5 \$5 A VDD VDD sg13_lv_pmos L=0.13u W=2.24u AS=0.616p AD=0.4256p PS=4.46u
++ PD=3u rfmode=0
+M$7 \$5 B Y VDD sg13_lv_pmos L=0.13u W=2.24u AS=0.5936p AD=0.4256p PS=4.42u
++ PD=3u rfmode=0
+.ENDS sg13g2_nor2_2
+
+.SUBCKT sg13g2_dfrbpq_1 VSS RESET_B Q D CLK VDD
+M$1 VSS \$4 \$19 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.317325p AD=0.2516p
++ PS=1.805u PD=2.16u rfmode=0
+M$2 VSS CLK \$4 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.317325p AD=0.2516p
++ PS=1.805u PD=2.16u rfmode=0
+M$3 \$14 \$4 \$7 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.12665p AD=0.1428p
++ PS=1.145u PD=1.52u rfmode=0
+M$4 \$3 \$19 \$14 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.3473p AD=0.12665p
++ PS=2.71u PD=1.145u rfmode=0
+M$5 \$5 D \$15 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1428p AD=0.0609p PS=1.52u
++ PD=0.71u rfmode=0
+M$6 \$15 RESET_B VSS VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0609p AD=0.1626p
++ PS=0.71u PD=1.415u rfmode=0
+M$7 VSS \$12 \$3 VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1626p AD=0.2516p
++ PS=1.415u PD=2.16u rfmode=0
+M$8 \$9 \$14 VSS VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.2516p AD=0.1406p
++ PS=2.16u PD=1.12u rfmode=0
+M$9 VSS \$9 Q VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.1406p AD=0.2516p PS=1.12u
++ PD=2.16u rfmode=0
+M$10 \$5 \$4 \$12 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1296p AD=0.0798p
++ PS=1.52u PD=0.8u rfmode=0
+M$11 \$12 \$19 \$6 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0798p AD=0.2373p
++ PS=0.8u PD=1.97u rfmode=0
+M$12 \$7 \$8 VSS VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1428p AD=0.0798p
++ PS=1.52u PD=0.8u rfmode=0
+M$13 VSS RESET_B \$17 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0798p AD=0.0378p
++ PS=0.8u PD=0.6u rfmode=0
+M$14 \$17 \$14 \$8 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0378p AD=0.1428p
++ PS=0.6u PD=1.52u rfmode=0
+M$15 VSS RESET_B \$16 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.1701p AD=0.0378p
++ PS=1.65u PD=0.6u rfmode=0
+M$16 \$16 \$3 \$6 VSS sg13_lv_nmos L=0.13u W=0.42u AS=0.0378p AD=0.1428p
++ PS=0.6u PD=1.52u rfmode=0
+M$17 \$14 \$19 \$21 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.2048p AD=0.09345p
++ PS=1.63u PD=0.865u rfmode=0
+M$18 \$21 \$8 VDD VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.09345p AD=0.204p
++ PS=0.865u PD=1.835u rfmode=0
+M$19 VDD RESET_B \$8 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.204p AD=0.0798p
++ PS=1.835u PD=0.8u rfmode=0
+M$20 \$8 \$14 VDD VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.0798p AD=0.4659p
++ PS=0.8u PD=3.65u rfmode=0
+M$21 \$3 \$4 \$14 VDD sg13_lv_pmos L=0.13u W=1u AS=0.34p AD=0.2048p PS=2.68u
++ PD=1.63u rfmode=0
+M$22 \$9 \$14 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3864p AD=0.2128p
++ PS=2.93u PD=1.5u rfmode=0
+M$23 VDD \$9 Q VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2128p AD=0.3808p PS=1.5u
++ PD=2.92u rfmode=0
+M$24 VDD D \$5 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.1428p AD=0.0798p PS=1.52u
++ PD=0.8u rfmode=0
+M$25 VDD RESET_B \$5 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.3623875p AD=0.0798p
++ PS=2.605u PD=0.8u rfmode=0
+M$26 VDD \$12 \$3 VDD sg13_lv_pmos L=0.13u W=1u AS=0.3623875p AD=0.34p
++ PS=2.605u PD=2.68u rfmode=0
+M$27 \$19 \$4 VDD VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.3864p AD=0.41165p
++ PS=2.93u PD=2.12u rfmode=0
+M$28 VDD CLK \$4 VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.41165p AD=0.4088p
++ PS=2.12u PD=2.97u rfmode=0
+M$29 \$12 RESET_B VDD VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.147p AD=0.1563p
++ PS=1.54u PD=1.22u rfmode=0
+M$30 VDD \$3 \$20 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.1563p AD=0.063p
++ PS=1.22u PD=0.72u rfmode=0
+M$31 \$20 \$4 \$12 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.063p AD=0.0798p
++ PS=0.72u PD=0.8u rfmode=0
+M$32 \$12 \$19 \$5 VDD sg13_lv_pmos L=0.13u W=0.42u AS=0.0798p AD=0.1428p
++ PS=0.8u PD=1.52u rfmode=0
+.ENDS sg13g2_dfrbpq_1
+
+.SUBCKT sg13g2_buf_1 VSS X VDD A
+M$1 VSS A \$1 VSS sg13_lv_nmos L=0.13u W=0.55u AS=0.14875p AD=0.187p PS=1.16u
++ PD=1.78u rfmode=0
+M$2 VSS \$1 X VSS sg13_lv_nmos L=0.13u W=0.74u AS=0.14875p AD=0.2886p PS=1.16u
++ PD=2.26u rfmode=0
+M$3 VDD A \$1 VDD sg13_lv_pmos L=0.13u W=0.84u AS=0.2114p AD=0.2856p PS=1.54u
++ PD=2.36u rfmode=0
+M$4 VDD \$1 X VDD sg13_lv_pmos L=0.13u W=1.12u AS=0.2114p AD=0.42p PS=1.54u
++ PD=2.99u rfmode=0
+.ENDS sg13g2_buf_1
+
+.SUBCKT sg13g2_buf_16 VSS X A VDD
+M$1 VSS \$3 X VSS sg13_lv_nmos L=0.13u W=11.84u AS=2.3606p AD=2.2496p PS=18.96u
++ PD=17.92u rfmode=0
+M$17 VSS A \$3 VSS sg13_lv_nmos L=0.13u W=4.44u AS=0.9546p AD=0.8436p PS=7.76u
++ PD=6.72u rfmode=0
+M$23 VDD \$3 X VDD sg13_lv_pmos L=0.13u W=17.92u AS=3.5896p AD=3.4048p
++ PS=25.45u PD=24u rfmode=0
+M$39 VDD A \$3 VDD sg13_lv_pmos L=0.13u W=6.72u AS=1.4448p AD=1.2768p PS=10.42u
++ PD=9u rfmode=0
+.ENDS sg13g2_buf_16
+
+.SUBCKT sg13g2_buf_8 VSS A X VDD
+M$1 \$2 A VSS VSS sg13_lv_nmos L=0.13u W=2.22u AS=0.5365p AD=0.4218p PS=4.41u
++ PD=3.36u rfmode=0
+M$4 VSS \$2 X VSS sg13_lv_nmos L=0.13u W=5.92u AS=1.2358p AD=1.1248p PS=10u
++ PD=8.96u rfmode=0
+M$12 \$2 A VDD VDD sg13_lv_pmos L=0.13u W=3.36u AS=0.8064p AD=0.6384p PS=5.92u
++ PD=4.5u rfmode=0
+M$15 VDD \$2 X VDD sg13_lv_pmos L=0.13u W=8.96u AS=1.876p AD=1.7024p PS=13.43u
++ PD=12u rfmode=0
+.ENDS sg13g2_buf_8

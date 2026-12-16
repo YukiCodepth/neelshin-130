@@ -1,0 +1,2745 @@
+* NEELSHIN V1 Full AMS Top-Level CDL (neelshin_ams_top)
+
+************************************************************************
+* 
+* Copyright 2023 IHP PDK Authors
+* 
+* Licensed under the Apache License, Version 2.0 (the "License");
+* you may not use this file except in compliance with the License.
+* You may obtain a copy of the License at
+* 
+*    https://www.apache.org/licenses/LICENSE-2.0
+* 
+* Unless required by applicable law or agreed to in writing, software
+* distributed under the License is distributed on an "AS IS" BASIS,
+* WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+* See the License for the specific language governing permissions and
+* limitations under the License.
+* 
+************************************************************************
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_a21o_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_a21o_1 X A1 A2 B1 VDD VSS
+*.PININFO A1:I A2:I B1:I X:O VDD:B VSS:B
+MN0 net1 A1 net2 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 net2 A2 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 net1 B1 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN3 X net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP2 net1 B1 net3 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 net3 A1 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 net3 A2 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 X net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_a21o_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_a21o_2 X A1 A2 B1 VDD VSS
+*.PININFO A1:I A2:I B1:I X:O VDD:B VSS:B
+MN0 net1 A1 net2 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net2 A2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net1 B1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 X net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP2 net1 B1 net3 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 net3 A1 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 net3 A2 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 X net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_a21oi_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_a21oi_1 Y A1 A2 B1 VDD VSS
+*.PININFO A1:I A2:I B1:I Y:O VDD:B VSS:B
+MN0 Y B1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net1 A2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Y A1 net1 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP2 Y B1 net2 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net2 A2 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 net2 A1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_a21oi_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_a21oi_2 Y A1 A2 B1 VDD VSS
+*.PININFO A1:I A2:I B1:I Y:O VDD:B VSS:B
+MN0 Y B1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN2 net2 A2 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 Y A1 net2 VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP2 Y B1 net1 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 net1 A2 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP0 net1 A1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_a221oi_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_a221oi_1 Y A1 A2 B1 B2 C1 VDD VSS
+*.PININFO A1:I A2:I B1:I B2:I C1:I Y:O VDD:B VSS:B
+MP2 Y C1 net3 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP4 net3 B2 net1 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net3 B1 net1 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 net1 A2 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 net1 A1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN4 Y C1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 net4 B2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Y B1 net4 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net2 A2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 Y A1 net2 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_and2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_and2_1 X A B VDD VSS
+*.PININFO A:I B:I X:O VDD:B VSS:B
+MN0 net4 A net2 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 X net4 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net2 B VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP0 net4 B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 X net4 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net4 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_and2_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_and2_2 X A B VDD VSS
+*.PININFO A:I B:I X:O VDD:B VSS:B
+MN0 net1 A net2 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 X net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 net2 B VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP0 net1 B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 X net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 net1 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_and3_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_and3_1 X A B C VDD VSS
+*.PININFO A:I B:I C:I X:O VDD:B VSS:B
+MN2 net3 C VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN3 X net2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 net2 A net1 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 net1 B net3 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP3 X net2 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net2 B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 net2 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 net2 C VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_and3_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_and3_2 X A B C VDD VSS
+*.PININFO A:I B:I C:I X:O VDD:B VSS:B
+MN2 net3 C VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN3 X net2 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN0 net2 A net1 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 net1 B net3 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP3 X net2 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 net2 B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 net2 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 net2 C VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_and4_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_and4_1 X A B C D VDD VSS
+*.PININFO A:I B:I C:I D:I X:O VDD:B VSS:B
+MN3 net17 D VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 net16 C net17 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 net15 B net16 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN0 net1 A net15 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN4 X net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP3 net1 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 X net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 net1 D VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 net1 C VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 net1 B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_and4_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_and4_2 X A B C D VDD VSS
+*.PININFO A:I B:I C:I D:I X:O VDD:B VSS:B
+MN3 net17 D VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 net16 C net17 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 net15 B net16 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN0 net1 A net15 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN4 X net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP3 net1 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 X net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP0 net1 D VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 net1 C VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 net1 B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_antennanp
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_antennanp A VDD VSS
+*.PININFO A:I VDD:B VSS:B
+DD1 VSS A dantenna m=1 w=780n l=780n a=608.4f p=3.12u
+DD0 A VDD dpantenna m=1 w=1.05u l=1.34u a=1.407p p=4.78u
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_buf_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_buf_1 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN1 X net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP1 X net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_buf_16
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_buf_16 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=4.44u l=130.00n ng=6
+MN1 X net1 VSS VSS sg13_lv_nmos m=1 w=11.84u l=130.00n ng=16
+MP1 X net1 VDD VDD sg13_lv_pmos m=1 w=17.92u l=130.00n ng=16
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=6.72u l=130.00n ng=6
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_buf_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_buf_2 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 X net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP1 X net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_buf_4
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_buf_4 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 X net1 VSS VSS sg13_lv_nmos m=1 w=2.96u l=130.00n ng=4
+MP1 X net1 VDD VDD sg13_lv_pmos m=1 w=4.48u l=130.00n ng=4
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=1.68u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_buf_8
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_buf_8 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=2.22u l=130.00n ng=3
+MN1 X net1 VSS VSS sg13_lv_nmos m=1 w=5.92u l=130.00n ng=8
+MP1 X net1 VDD VDD sg13_lv_pmos m=1 w=8.96u l=130.00n ng=8
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=3.36u l=130.00n ng=3
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_decap_4
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_decap_4 VDD VSS
+*.PININFO VDD:B VSS:B
+MN0 VSS VDD VSS VSS sg13_lv_nmos m=1 w=420.00n l=1.000u ng=1
+MP0 VDD VSS VDD VDD sg13_lv_pmos m=1 w=1.000u l=1.000u ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_decap_8
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_decap_8 VDD VSS
+*.PININFO VDD:B VSS:B
+MN0 VSS VDD VSS VSS sg13_lv_nmos m=1 w=840.00n l=1.000u ng=2
+MP0 VDD VSS VDD VDD sg13_lv_pmos m=1 w=2.000u l=1.000u ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dfrbp_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dfrbp_1 Q Q_N CLK D RESET_B VDD VSS
+*.PININFO CLK:I D:I RESET_B:I Q:O Q_N:O VDD:B VSS:B
+MN11 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN14 Q_N net5 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 Db D net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN1 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN4 Db clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN5 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN6 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN8 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN16 Q net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 net1 net5 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP11 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP14 Q_N net5 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP4 Db clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP0 Db RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP1 Db D VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP5 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP2 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP8 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP9 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP16 Q net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP10 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP15 net1 net5 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dfrbp_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dfrbp_2 Q Q_N CLK D RESET_B VDD VSS
+*.PININFO CLK:I D:I RESET_B:I Q:O Q_N:O VDD:B VSS:B
+MN11 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN14 Q_N net5 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN0 Db D net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN1 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN4 Db clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN5 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN6 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN8 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN16 Q net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN15 net1 net5 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP11 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP14 Q_N net5 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP4 Db clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP0 Db RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP1 Db D VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP5 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP2 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP8 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP9 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP16 Q net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP10 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP15 net1 net5 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dlhq_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dlhq_1 Q D GATE VDD VSS
+*.PININFO D:I GATE:I Q:O VDD:B VSS:B
+MP8 Q qint_b VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP6 qint GATE_BB net8 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 qint_b qint VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 Db D VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 GATE_B GATE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 GATE_BB GATE_B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP5 net8 qint_b VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP4 net4 GATE_B qint VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net4 Db VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MN0 GATE_B GATE VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 GATE_BB GATE_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 qint GATE_B net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN8 Q qint_b VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN4 net7 Db VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN6 net9 qint_b VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 qint_b qint VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 qint GATE_BB net7 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Db D VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dlhr_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dlhr_1 Q Q_N D GATE RESET_B VDD VSS
+*.PININFO D:I GATE:I RESET_B:I Q:O Q_N:O VDD:B VSS:B
+MP8 qint_b RESET_B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP9 Q qint_b VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP6 qint GATE_BB net11 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP5 net11 qint_b VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP4 qint GATE_B net2 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net2 Db VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 Db D VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 GATE_B GATE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP11 Q_N qintn_b VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP7 qint_b qint VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 GATE_BB GATE_B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP10 qintn_b qint_b VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MN7 qint_b qint net9 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 net9 RESET_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 qint GATE_B net7 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN6 net7 qint_b VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN9 Q qint_b VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 qint GATE_BB net1 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN4 net1 Db VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 Db D VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 GATE_B GATE VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN11 Q_N qintn_b VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 GATE_BB GATE_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN10 qintn_b qint_b VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dlhrq_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dlhrq_1 Q D GATE RESET_B VDD VSS
+*.PININFO D:I GATE:I RESET_B:I Q:O VDD:B VSS:B
+MN8 net116 RESET_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 Q qint_b VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 GATE_BB GATE_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 qint GATE_B net89 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 qint_b qint net116 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Db D VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN4 net61 Db VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN3 qint GATE_BB net61 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN6 net89 qint_b VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN0 GATE_B GATE VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP3 net60 Db VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP8 qint_b RESET_B VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP6 qint GATE_BB net92 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP9 Q qint_b VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP5 net92 qint_b VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP0 GATE_B GATE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 Db D VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 qint GATE_B net60 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 GATE_BB GATE_B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP7 qint_b qint VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dllr_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dllr_1 Q Q_N D GATE_N RESET_B VDD VSS
+*.PININFO D:I GATE_N:I RESET_B:I Q:O Q_N:O VDD:B VSS:B
+MN2 Db D VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 gnb GATE_N VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 gnbb gnb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN6 net89 qint_b VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 qint_b qint net116 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 net116 RESET_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 qint gnbb net89 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN11 Q_N qintn_b VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 qint gnb net61 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN10 qintn_b qint_b VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN4 net61 Db VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN9 Q qint_b VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP1 gnbb gnb VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 qint gnbb net60 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP10 qintn_b qint_b VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP11 Q_N qintn_b VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 net60 Db VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 net92 qint_b VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP8 qint_b RESET_B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 Db D VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 gnb GATE_N VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP9 Q qint_b VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP6 qint gnb net92 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 qint_b qint VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dllrq_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dllrq_1 Q D GATE_N RESET_B VDD VSS
+*.PININFO D:I GATE_N:I RESET_B:I Q:O VDD:B VSS:B
+MN5 qint gnbb net89 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN3 qint gnb net61 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN8 net116 RESET_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 Q qint_b VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN4 net61 Db VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN6 net89 qint_b VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 qint_b qint net116 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Db D VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 gnb GATE_N VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 gnbb gnb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP3 net59 Db VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP8 qint_b RESET_B VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 gnb GATE_N VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP5 net92 qint_b VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 qint_b qint VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP9 Q qint_b VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP4 qint gnbb net59 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 Db D VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 gnbb gnb VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP6 qint gnb net92 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dlygate4sd1_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dlygate4sd1_1 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MP3 X net3 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 net3 net2 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 net2 net1 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MN3 X net3 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net3 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN1 net2 net1 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dlygate4sd2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dlygate4sd2_1 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MP3 X net3 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 net3 net2 VDD VDD sg13_lv_pmos m=1 w=1.000u l=250.00n ng=1
+MP1 net2 net1 VDD VDD sg13_lv_pmos m=1 w=1.000u l=250.00n ng=1
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MN3 X net3 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net3 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=180.00n ng=1
+MN1 net2 net1 VSS VSS sg13_lv_nmos m=1 w=420.00n l=180.00n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dlygate4sd3_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dlygate4sd3_1 X A VDD VSS
+*.PININFO A:I X:O VDD:B VSS:B
+MP3 X net3 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 net3 net2 VDD VDD sg13_lv_pmos m=1 w=1.000u l=500.0n ng=1
+MP1 net2 net1 VDD VDD sg13_lv_pmos m=1 w=1.000u l=500.0n ng=1
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MN3 X net3 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net3 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=500.0n ng=1
+MN1 net2 net1 VSS VSS sg13_lv_nmos m=1 w=420.00n l=500.0n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_ebufn_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_ebufn_2 Z A TE_B VDD VSS
+*.PININFO A:I TE_B:I Z:O VDD:B VSS:B
+MN3 net4 net3 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN2 Z net1 net4 VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 net3 TE_B VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP2 net2 TE_B VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP3 Z net1 net2 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 net3 TE_B VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_ebufn_4
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_ebufn_4 Z A TE_B VDD VSS
+*.PININFO A:I TE_B:I Z:O VDD:B VSS:B
+MN0 net23 A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net21 TE_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Z net23 net22 VSS sg13_lv_nmos m=1 w=2.96u l=130.00n ng=4
+MN3 net22 net21 VSS VSS sg13_lv_nmos m=1 w=2.96u l=130.00n ng=4
+MP0 net23 A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net21 TE_B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 Z net23 net24 VDD sg13_lv_pmos m=1 w=4.48u l=130.00n ng=4
+MP2 net24 TE_B VDD VDD sg13_lv_pmos m=1 w=4.48u l=130.00n ng=4
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_ebufn_8
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_ebufn_8 Z A TE_B VDD VSS
+*.PININFO A:I TE_B:I Z:O VDD:B VSS:B
+MN3 net23 net22 VSS VSS sg13_lv_nmos m=1 w=5.92u l=130.00n ng=8
+MN2 Z net21 net23 VSS sg13_lv_nmos m=1 w=5.92u l=130.00n ng=8
+MN1 net22 TE_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 net21 A VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP2 net24 TE_B VDD VDD sg13_lv_pmos m=1 w=8.96u l=130.00n ng=8
+MP3 Z net21 net24 VDD sg13_lv_pmos m=1 w=8.96u l=130.00n ng=8
+MP1 net22 TE_B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 net21 A VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_einvn_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_einvn_2 Z A TE_B VDD VSS
+*.PININFO A:I TE_B:I Z:O VDD:B VSS:B
+MN0 TE TE_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN2 net1 TE VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 Z A net1 VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP0 TE TE_B VDD VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP1 net2 TE_B VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP2 Z A net2 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_einvn_4
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_einvn_4 Z A TE_B VDD VSS
+*.PININFO A:I TE_B:I Z:O VDD:B VSS:B
+MN2 net16 TE VSS VSS sg13_lv_nmos m=1 w=2.96u l=130.00n ng=4
+MN0 TE TE_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Z A net16 VSS sg13_lv_nmos m=1 w=2.96u l=130.00n ng=4
+MP0 TE TE_B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net17 TE_B VDD VDD sg13_lv_pmos m=1 w=4.48u l=130.00n ng=4
+MP2 Z A net17 VDD sg13_lv_pmos m=1 w=4.48u l=130.00n ng=4
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_einvn_8
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_einvn_8 Z A TE_B VDD VSS
+*.PININFO A:I TE_B:I Z:O VDD:B VSS:B
+MN1 Z A net29 VSS sg13_lv_nmos m=1 w=5.92u l=130.00n ng=8
+MN0 TE TE_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net29 TE VSS VSS sg13_lv_nmos m=1 w=5.92u l=130.00n ng=8
+MP1 net28 TE_B VDD VDD sg13_lv_pmos m=1 w=8.96u l=130.00n ng=8
+MP2 Z A net28 VDD sg13_lv_pmos m=1 w=8.96u l=130.00n ng=8
+MP0 TE TE_B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_inv_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_inv_1 Y A VDD VSS
+*.PININFO A:I Y:O VDD:B VSS:B
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_inv_16
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_inv_16 Y A VDD VSS
+*.PININFO A:I Y:O VDD:B VSS:B
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=11.84u l=130.00n ng=16
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=17.92u l=130.00n ng=16
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_inv_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_inv_2 Y A VDD VSS
+*.PININFO A:I Y:O VDD:B VSS:B
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_inv_4
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_inv_4 Y A VDD VSS
+*.PININFO A:I Y:O VDD:B VSS:B
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=4.48u l=130.00n ng=4
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=2.96u l=130.00n ng=4
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_inv_8
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_inv_8 Y A VDD VSS
+*.PININFO A:I Y:O VDD:B VSS:B
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=5.92u l=130.00n ng=8
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=8.96u l=130.00n ng=8
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_lgcp_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_lgcp_1 GCLK CLK GATE VDD VSS
+*.PININFO CLK:I GATE:I GCLK:O VDD:B VSS:B
+MP1 CLKBB CLKB VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP3 net1 CLKBB net4 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP4 int_GATE net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 net4 GATE VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP8 net3 int_GATE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP9 GCLK net3 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP6 net1 CLKB net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP0 CLKB CLK VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP7 net3 CLK VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP5 net6 int_GATE VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MN9 GCLK net3 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN7 net3 int_GATE net5 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN4 int_GATE net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 CLKBB CLKB VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN6 net7 int_GATE VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN3 net2 GATE VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN5 net1 CLKBB net7 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN0 CLKB CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 net5 CLK VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 net1 CLKB net2 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_mux2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_mux2_1 X A0 A1 S VDD VSS
+*.PININFO A0:I A1:I S:I X:O VDD:B VSS:B
+MP1 net4 S VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 X net6 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP4 net6 A1 net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 Sb S VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP3 net5 Sb VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net6 A0 net4 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MN4 net3 S VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net1 Sb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 X net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 Sb S VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN3 net6 A1 net3 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net6 A0 net1 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_mux2_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_mux2_2 X A0 A1 S VDD VSS
+*.PININFO A0:I A1:I S:I X:O VDD:B VSS:B
+MP1 net4 S VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 X net6 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP4 net6 A1 net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 Sb S VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP3 net5 Sb VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net6 A0 net4 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MN4 net3 S VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net1 Sb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 X net6 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN0 Sb S VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN3 net6 A1 net3 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net6 A0 net1 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_mux4_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_mux4_1 X A0 A1 A2 A3 S0 S1 VDD VSS
+*.PININFO A0:I A1:I A2:I A3:I S0:I S1:I X:O VDD:B VSS:B
+MN12 X Xb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 low S0b net7 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN3 net7 A0 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN6 low S1b Xb VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN11 high S1 Xb VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN10 net4 A3 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN9 high S0 net4 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN8 net6 A2 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN7 high S0b net6 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN5 net2 A1 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN4 low S0 net2 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 S1b S1 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN0 S0b S0 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP6 low S1 Xb VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP11 high S1b Xb VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP12 X Xb VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP10 high S0b net3 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP9 net3 A3 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP8 high S0 net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP7 net5 A2 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net8 A0 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 low S0 net8 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 S1b S1 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 S0b S0 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 low S0b net1 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP4 net1 A1 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nand2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nand2_1 Y A B VDD VSS
+*.PININFO A:I B:I Y:O VDD:B VSS:B
+MP1 Y B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN1 net1 B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 Y A net1 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nand2_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nand2_2 Y A B VDD VSS
+*.PININFO A:I B:I Y:O VDD:B VSS:B
+MP1 Y B VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MN1 net1 B VSS VSS sg13_lv_nmos m=1 w=1.44u l=130.00n ng=2
+MN0 Y A net1 VSS sg13_lv_nmos m=1 w=1.44u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nand2b_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nand2b_1 Y A_N B VDD VSS
+*.PININFO A_N:I B:I Y:O VDD:B VSS:B
+MP2 Y net2 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net2 A_N VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 Y B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN1 Y net2 net1 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 net2 A_N VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN2 net1 B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nand2b_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nand2b_2 Y A_N B VDD VSS
+*.PININFO A_N:I B:I Y:O VDD:B VSS:B
+MP2 Y A VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP0 A A_N VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 Y B VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MN1 Y B net1 VSS sg13_lv_nmos m=1 w=1.44u l=130.00n ng=2
+MN0 A A_N VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN2 net1 A VSS VSS sg13_lv_nmos m=1 w=1.44u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nand3_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nand3_1 Y A B C VDD VSS
+*.PININFO A:I B:I C:I Y:O VDD:B VSS:B
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 Y B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 Y C VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN1 net2 B net3 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net3 C VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 Y A net2 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nand3b_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nand3b_1 Y A_N B C VDD VSS
+*.PININFO A_N:I B:I C:I Y:O VDD:B VSS:B
+MP0 net1 A_N VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 Y net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 Y B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 Y C VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN2 net2 B net3 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 net3 C VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 net1 A_N VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN1 Y net1 net2 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nand4_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nand4_1 Y A B C D VDD VSS
+*.PININFO A:I B:I C:I D:I Y:O VDD:B VSS:B
+MP3 Y D VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 Y A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 Y B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 Y C VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN1 net2 B net3 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net3 C net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 Y A net2 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 net5 D VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor2_1 Y A B VDD VSS
+*.PININFO A:I B:I Y:O VDD:B VSS:B
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Y B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 Y B net1 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor2_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor2_2 Y A B VDD VSS
+*.PININFO A:I B:I Y:O VDD:B VSS:B
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 Y B VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 Y B net1 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor2b_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor2b_1 Y A B_N VDD VSS
+*.PININFO A:I B_N:I Y:O VDD:B VSS:B
+MN0 B B_N VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN1 Y A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Y B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP0 B B_N VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 net1 B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 Y A net1 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor2b_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor2b_2 Y A B_N VDD VSS
+*.PININFO A:I B_N:I Y:O VDD:B VSS:B
+MN0 B B_N VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN1 Y A VSS VSS sg13_lv_nmos m=1 w=1.44u l=130.00n ng=2
+MN2 Y B VSS VSS sg13_lv_nmos m=1 w=1.44u l=130.00n ng=2
+MP0 B B_N VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 net1 B VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP2 Y A net1 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor3_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor3_1 Y A B C VDD VSS
+*.PININFO A:I B:I C:I Y:O VDD:B VSS:B
+MP2 Y C net2 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net2 B net3 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 net3 A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=770.00n l=130.00n ng=1
+MN1 Y B VSS VSS sg13_lv_nmos m=1 w=770.00n l=130.00n ng=1
+MN2 Y C VSS VSS sg13_lv_nmos m=1 w=770.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor3_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor3_2 Y A B C VDD VSS
+*.PININFO A:I B:I C:I Y:O VDD:B VSS:B
+MP2 Y C net2 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 net2 B net3 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP0 net3 A VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 Y B VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN2 Y C VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor4_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor4_1 Y A B C D VDD VSS
+*.PININFO A:I B:I C:I D:I Y:O VDD:B VSS:B
+MP0 net3 A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net2 B net3 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 net1 C net2 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 Y D net1 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 Y D VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Y B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Y C VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_nor4_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_nor4_2 Y A B C D VDD VSS
+*.PININFO A:I B:I C:I D:I Y:O VDD:B VSS:B
+MP0 net3 A VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 net2 B net3 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP2 net1 C net2 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP3 Y D net1 VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MN0 Y A VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN3 Y D VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 Y B VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN2 Y C VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_o21ai_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_o21ai_1 Y A1 A2 B1 VDD VSS
+*.PININFO A1:I A2:I B1:I Y:O VDD:B VSS:B
+MP0 net14 A1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=150.00n ng=1
+MP1 Y A2 net14 VDD sg13_lv_pmos m=1 w=1.12u l=150.00n ng=1
+MP2 Y B1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=150.00n ng=1
+MN0 net1 A2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=150.00n ng=1
+MN2 net1 A1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=150.00n ng=1
+MN1 Y B1 net1 VSS sg13_lv_nmos m=1 w=740.00n l=150.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_or2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_or2_1 X A B VDD VSS
+*.PININFO A:I B:I X:O VDD:B VSS:B
+MP1 net2 B net3 VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 net3 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 X net2 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN1 net2 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 net2 B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN2 X net2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_or2_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_or2_2 X A B VDD VSS
+*.PININFO A:I B:I X:O VDD:B VSS:B
+MP1 net2 B net3 VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 net3 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 X net2 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MN1 net2 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 net2 B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN2 X net2 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_or3_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_or3_1 X A B C VDD VSS
+*.PININFO A:I B:I C:I X:O VDD:B VSS:B
+MN2 net1 C VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN3 X net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net1 B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MP3 X net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net9 B net12 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 net12 A VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net1 C net9 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_or3_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_or3_2 X A B C VDD VSS
+*.PININFO A:I B:I C:I X:O VDD:B VSS:B
+MN2 net1 C VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN3 X net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN1 net1 B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MP3 X net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP1 net9 B net12 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 net12 A VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net1 C net9 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_or4_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_or4_1 X A B C D VDD VSS
+*.PININFO A:I B:I C:I D:I X:O VDD:B VSS:B
+MN4 X net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 net1 D VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN2 net1 C VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN1 net1 B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MP0 net4 A VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 net3 B net4 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net2 C net3 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net1 D net2 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP4 X net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_or4_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_or4_2 X A B C D VDD VSS
+*.PININFO A:I B:I C:I D:I X:O VDD:B VSS:B
+MN4 X net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN3 net1 D VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN2 net1 C VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN1 net1 B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MP0 net4 A VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 net3 B net4 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net2 C net3 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net1 D net2 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP4 X net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_sdfbbp_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_sdfbbp_1 Q Q_N CLK D RESET_B SCD SCE SET_B VDD VSS
+*.PININFO CLK:I D:I RESET_B:I SCD:I SCE:I SET_B:I Q:O Q_N:O VDD:B VSS:B
+MP1 resetbb RESET_B VDD VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP19 pre_q DbbLatch2 net8 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP20 pre_q SET_B VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 CLKbb CLKb VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 SCEb SCE VDD VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP7 Db D net3 VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP13 DbbTG CLKb net10 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net10 DbLatchM VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 net3 SCE VDD VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP21 Q_N pre_q VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP14 net1 DbLatchM VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP18 net8 resetbb VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP11 DbLatchM SET_B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 net2 SCD VDD VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP2 CLKb CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP10 DbLatchM DbbTG net7 VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP8 Db CLKbb DbbTG VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP5 Db SCEb net2 VDD sg13_lv_pmos m=1 w=640.00n l=130.00n ng=1
+MP22 pre_qb pre_q VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP9 net7 resetbb VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP16 net6 pre_q VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP17 DbbLatch2 CLKbb net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP15 DbbLatch2 CLKb net1 VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP23 Q pre_qb VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MN4 Db SCE net5 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN5 net5 SCD VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN18 pre_q DbbLatch2 net11 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 Db CLKb DbbTG VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net4 SCEb VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN3 CLKbb CLKb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 resetbb RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN17 net14 pre_q VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN9 DbLatchM DbbTG net12 VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 SCEb SCE VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 net12 SET_B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN13 net15 DbLatchM VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN19 net11 SET_B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN12 DbbTG CLKbb net15 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN6 Db D net4 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN22 pre_qb pre_q VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN16 DbbLatch2 CLKb net14 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN23 Q pre_qb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 net13 DbLatchM VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN2 CLKb CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN14 DbbLatch2 CLKbb net13 VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN11 DbLatchM resetbb net12 VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN21 Q_N pre_q VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN20 pre_q resetbb net11 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_sighold
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_sighold SH VDD VSS
+*.PININFO SH:B VDD:B VSS:B
+MN1 net1 SH VSS VSS sg13_lv_nmos m=1 w=300.0n l=130.00n ng=1
+MN0 SH net1 VSS VSS sg13_lv_nmos m=1 w=300.0n l=700.0n ng=1
+MP1 net1 SH VDD VDD sg13_lv_pmos m=1 w=450.00n l=130.00n ng=1
+MP0 SH net1 VDD VDD sg13_lv_pmos m=1 w=300.0n l=700.0n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_slgcp_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_slgcp_1 GCLK CLK GATE SCE VDD VSS
+*.PININFO CLK:I GATE:I SCE:I GCLK:O VDD:B VSS:B
+MP10 GCLK net5 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP4 net1 CLKbb net6 VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP1 CLKbb CLKb VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP8 net5 int_GATE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP2 net3 SCE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP7 net6 CLKb net4 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP5 int_GATE net6 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 CLKb CLK VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP9 net5 CLK VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP6 net4 int_GATE VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP3 net1 GATE net3 VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MN5 int_GATE net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 net2 CLK VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN2 net1 SCE VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN4 net6 CLKb net1 VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN7 net7 int_GATE VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN8 net5 int_GATE net2 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN10 GCLK net5 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 CLKbb CLKb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 net1 GATE VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN0 CLKb CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN6 net6 CLKbb net7 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_tiehi
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_tiehi L_HI VDD VSS
+*.PININFO L_HI:O VDD:B VSS:B
+MN1 net3 net2 VSS VSS sg13_lv_nmos m=1 w=795.00n l=130.00n ng=1
+MN0 net1 net1 VSS VSS sg13_lv_nmos m=1 w=300n l=130.00n ng=1
+MP1 L_HI net3 VDD VDD sg13_lv_pmos m=1 w=1.155u l=130.00n ng=1
+MP0 net2 net1 VDD VDD sg13_lv_pmos m=1 w=660.0n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_tielo
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_tielo L_LO VDD VSS
+*.PININFO L_LO:O VDD:B VSS:B
+MN0 net3 net2 VSS VSS sg13_lv_nmos m=1 w=385.00n l=130.00n ng=1
+MN1 L_LO net1 VSS VSS sg13_lv_nmos m=1 w=880.0n l=130.00n ng=1
+MP0 net2 net2 VDD VDD sg13_lv_pmos m=1 w=300n l=130.00n ng=1
+MP1 net1 net3 VDD VDD sg13_lv_pmos m=1 w=1.045u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_xnor2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_xnor2_1 Y A B VDD VSS
+*.PININFO A:I B:I Y:O VDD:B VSS:B
+MP4 Y net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 Y B net4 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 net4 A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP1 net1 B VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP0 net1 A VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MN3 Y net1 net3 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net2 A VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN0 net1 B net2 VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MN4 net3 B VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net3 A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_xor2_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_xor2_1 X A B VDD VSS
+*.PININFO A:I B:I X:O VDD:B VSS:B
+MN0 net1 A VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN3 X B net3 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 X net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN4 net3 A VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 net1 B VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MP0 net6 A VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP1 net1 B net6 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 net5 A VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP4 net5 B VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 X net1 net5 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_a22oi_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_a22oi_1 Y A1 A2 B1 B2 VDD VSS
+*.PININFO A1:I A2:I B1:I B2:I Y:O VDD:B VSS:B
+MN1 net1 B1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 Y B2 net1 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 net2 A2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 Y A1 net2 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP1 Y B1 net3 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 Y B2 net3 VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP2 net3 A2 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP0 net3 A1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_sdfrbpq_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_sdfrbpq_1 Q CLK D RESET_B SCD SCE VDD VSS
+*.PININFO CLK:I D:I RESET_B:I SCD:I SCE:I Q:O VDD:B VSS:B
+MN3 Db SCD net63 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Db D net65 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 SCEb SCE VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN4 net63 SCE VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net65 SCEb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN17 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN16 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN18 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN19 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN20 Q net2 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN6 Dbbb Dbb net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 Dbbb clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN11 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN14 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 Dbb Db VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP1 net64 SCE VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net62 SCEb VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 SCEb SCE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 Db SCD net62 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 Db D net64 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP17 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP18 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP19 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP20 Q net2 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP10 Dbbb clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 Dbbb RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 Dbbb Dbb VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP11 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP8 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP9 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP14 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP15 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 Dbb Db VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP16 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_sdfrbpq_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_sdfrbpq_2 Q CLK D RESET_B SCD SCE VDD VSS
+*.PININFO CLK:I D:I RESET_B:I SCD:I SCE:I Q:O VDD:B VSS:B
+MN3 Db SCD net63 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Db D net65 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 SCEb SCE VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN4 net63 SCE VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net65 SCEb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 Dbb Db VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN17 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN16 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN18 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN19 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN20 Q net2 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN6 Dbbb Dbb net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 Dbbb clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN11 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN14 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP1 net64 SCE VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net62 SCEb VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 SCEb SCE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 Db SCD net62 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 Db D net64 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 Dbb Db VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP17 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP18 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP19 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP20 Q net2 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP10 Dbbb clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 Dbbb RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 Dbbb Dbb VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP11 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP8 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP9 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP14 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP15 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP16 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_sdfrbp_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_sdfrbp_2 Q Q_N CLK D RESET_B SCD SCE VDD VSS
+*.PININFO CLK:I D:I RESET_B:I SCD:I SCE:I Q:O Q_N:O VDD:B VSS:B
+MN3 Db SCD net63 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Db D net65 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 SCEb SCE VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN4 net63 SCE VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net65 SCEb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 Dbb Db VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN17 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN16 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN18 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN19 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN20 Q_N net5 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN6 Dbbb Dbb net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 Dbbb clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN11 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN14 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN22 Q net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN21 net1 net5 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP1 net64 SCE VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net62 SCEb VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 SCEb SCE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 Db SCD net62 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 Db D net64 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 Dbb Db VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP17 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP18 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP19 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP20 Q_N net5 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP10 Dbbb clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 Dbbb RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 Dbbb Dbb VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP11 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP8 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP9 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP14 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP15 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP22 Q net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP16 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP21 net1 net5 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_sdfrbp_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_sdfrbp_1 Q Q_N CLK D RESET_B SCD SCE VDD VSS
+*.PININFO CLK:I D:I RESET_B:I SCD:I SCE:I Q:O Q_N:O VDD:B VSS:B
+MN3 Db SCD net63 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN1 Db D net65 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN0 SCEb SCE VSS VSS sg13_lv_nmos m=1 w=550.00n l=130.00n ng=1
+MN4 net63 SCE VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 net65 SCEb VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN5 net13 Db VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN17 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN16 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN18 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN19 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN20 Q_N net5 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN6 Dbb net13 net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 Dbb clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN11 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN14 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN8 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN22 Q net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN21 net1 net5 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP1 net64 SCE VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP3 net62 SCEb VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP0 SCEb SCE VDD VDD sg13_lv_pmos m=1 w=840.00n l=130.00n ng=1
+MP4 Db SCD net62 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP2 Db D net64 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP5 net13 Db VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP17 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP18 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP19 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP20 Q_N net5 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP10 Dbb clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 Dbb RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 Dbb net13 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP11 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP8 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP9 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP14 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP15 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP22 Q net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP16 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP21 net1 net5 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dfrbpq_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dfrbpq_2 Q CLK D RESET_B VDD VSS
+*.PININFO CLK:I D:I RESET_B:I Q:O VDD:B VSS:B
+MN11 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN0 Db D net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN1 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN4 Db clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN5 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN6 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN8 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 Q net1 VSS VSS sg13_lv_nmos m=1 w=1.48u l=130.00n ng=2
+MN14 net1 net5 VSS VSS sg13_lv_nmos m=1 w=640.00n l=130.00n ng=1
+MP11 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP4 Db clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP0 Db RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP1 Db D VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP5 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP2 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP8 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP9 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP15 Q net1 VDD VDD sg13_lv_pmos m=1 w=2.24u l=130.00n ng=2
+MP10 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP14 net1 net5 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_dfrbpq_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_dfrbpq_1 Q CLK D RESET_B VDD VSS
+*.PININFO CLK:I D:I RESET_B:I Q:O VDD:B VSS:B
+MN11 net12 net2 VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN10 net5 clkneg net12 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN12 net2 net5 net11 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN13 net11 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN0 Db D net10 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN1 net10 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN4 Db clkneg net6 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN5 net6 clkpos net9 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN6 net9 net4 net8 VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN7 net8 RESET_B VSS VSS sg13_lv_nmos m=1 w=420.00n l=130.00n ng=1
+MN8 net4 net6 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN2 clkneg CLK VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN9 net4 clkpos net5 VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN3 clkpos clkneg VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN15 Q net1 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MN14 net1 net5 VSS VSS sg13_lv_nmos m=1 w=740.00n l=130.00n ng=1
+MP11 net5 clkpos net3 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP12 net2 net5 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP13 net2 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP4 Db clkpos net6 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP0 Db RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP1 Db D VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP5 net7 net4 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP6 net6 clkneg net7 VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP7 net6 RESET_B VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP2 clkneg CLK VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP3 clkpos clkneg VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP8 net4 net6 VDD VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP9 net4 clkneg net5 VDD sg13_lv_pmos m=1 w=1.000u l=130.00n ng=1
+MP15 Q net1 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+MP10 net3 net2 VDD VDD sg13_lv_pmos m=1 w=420.00n l=130.00n ng=1
+MP14 net1 net5 VDD VDD sg13_lv_pmos m=1 w=1.12u l=130.00n ng=1
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_fill_1
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_fill_1 VDD VSS
+*.PININFO VDD:B VSS:B
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_fill_2
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_fill_2 VDD VSS
+*.PININFO VDD:B VSS:B
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_fill_4
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_fill_4 VDD VSS
+*.PININFO VDD:B VSS:B
+.ENDS
+
+************************************************************************
+* Library Name: sg13g2_stdcell
+* Cell Name:    sg13g2_fill_8
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT sg13g2_fill_8 VDD VSS
+*.PININFO VDD:B VSS:B
+.ENDS
+
+.subckt neelshin_ams_dig VDD VSS ams_rosc_en_i ams_tdc_en_i clk_div4_i clk_ref_i dco_cnt_gray_o[0] dco_cnt_gray_o[1] dco_cnt_gray_o[2] dco_cnt_gray_o[3] dco_cnt_gray_o[4] dco_cnt_gray_o[5] dco_cnt_gray_o[6] dco_cnt_gray_o[7] rosc_clk_o rosc_raw_i rst_n_i tdc_code_o[0] tdc_code_o[1] tdc_code_o[2] tdc_code_o[3] tdc_code_o[4]
+XFILLER_22_100 VDD VSS sg13g2_decap_8
+XFILLER_22_155 VDD VSS sg13g2_fill_1
+XFILLER_13_111 VDD VSS sg13g2_fill_1
+XFILLER_13_133 VDD VSS sg13g2_decap_8
+XFILLER_13_144 VDD VSS sg13g2_fill_1
+XFILLER_3_56 VDD VSS sg13g2_fill_2
+Xclkbuf_0_clk_div4_i clkbuf_0_clk_div4_i/X delaybuf_3_clk_div4/X VDD VSS sg13g2_buf_16
+X_432_ _432_/Q _436_/CLK _432_/D fanout18/X VDD VSS sg13g2_dfrbpq_1
+X_363_ _363_/Y _381_/B VDD VSS sg13g2_inv_1
+X_294_ _419_/D _334_/A _294_/B VDD VSS sg13g2_and2_1
+XFILLER_10_147 VDD VSS sg13g2_decap_8
+XFILLER_6_107 VDD VSS sg13g2_decap_8
+XFILLER_6_118 VDD VSS sg13g2_fill_2
+X_415_ _415_/Q _415_/CLK _415_/D fanout25/X VDD VSS sg13g2_dfrbpq_1
+X_346_ _346_/Y _346_/A _396_/B VDD VSS sg13g2_nor2_1
+X_277_ _277_/Y _449_/Q _352_/X _372_/A VDD VSS sg13g2_nand3b_1
+XFILLER_23_97 VDD VSS sg13g2_decap_8
+XFILLER_0_35 VDD VSS sg13g2_decap_8
+XFILLER_2_143 VDD VSS sg13g2_decap_8
+XFILLER_2_154 VDD VSS sg13g2_fill_2
+X_329_ _455_/D _464_/Q _463_/Q VDD VSS sg13g2_xor2_1
+XFILLER_9_88 VDD VSS sg13g2_decap_8
+XFILLER_9_33 VDD VSS sg13g2_decap_8
+XFILLER_9_11 VDD VSS sg13g2_decap_4
+XFILLER_18_97 VDD VSS sg13g2_fill_2
+XFILLER_20_4 VDD VSS sg13g2_decap_8
+XFILLER_15_65 VDD VSS sg13g2_fill_1
+XFILLER_31_134 VDD VSS sg13g2_fill_2
+Xoutput7 dco_cnt_gray_o[3] _452_/Q VDD VSS sg13g2_buf_1
+X_431_ _431_/Q _431_/CLK _431_/D fanout19/X VDD VSS sg13g2_dfrbpq_1
+X_362_ _381_/B _444_/Q _445_/Q _443_/Q VDD VSS sg13g2_o21ai_1
+X_293_ _418_/D _334_/A _293_/B VDD VSS sg13g2_and2_1
+XFILLER_9_127 VDD VSS sg13g2_fill_2
+XFILLER_9_116 VDD VSS sg13g2_decap_8
+XFILLER_10_126 VDD VSS sg13g2_decap_8
+XFILLER_12_22 VDD VSS sg13g2_fill_1
+X_414_ _414_/Y _414_/A _414_/B VDD VSS sg13g2_nor2_1
+X_345_ _396_/B _436_/Q _345_/B VDD VSS sg13g2_nand2b_1
+X_276_ _291_/B _276_/A _276_/B VDD VSS sg13g2_nand2_1
+XFILLER_0_14 VDD VSS sg13g2_decap_8
+XFILLER_0_69 VDD VSS sg13g2_decap_8
+X_328_ _417_/D _328_/A _328_/B VDD VSS sg13g2_nor2_1
+X_259_ _259_/Y _356_/Y _363_/Y _258_/X _372_/A _359_/C VDD VSS sg13g2_a221oi_1
+XFILLER_9_67 VDD VSS sg13g2_decap_8
+XFILLER_9_23 VDD VSS sg13g2_fill_1
+XFILLER_18_32 VDD VSS sg13g2_decap_8
+XFILLER_20_11 VDD VSS sg13g2_decap_4
+XFILLER_20_77 VDD VSS sg13g2_decap_8
+XFILLER_28_140 VDD VSS sg13g2_fill_2
+XFILLER_15_11 VDD VSS sg13g2_decap_8
+Xoutput10 dco_cnt_gray_o[6] _455_/Q VDD VSS sg13g2_buf_1
+Xoutput8 dco_cnt_gray_o[4] _453_/Q VDD VSS sg13g2_buf_1
+XFILLER_7_9 VDD VSS sg13g2_decap_8
+Xclkbuf_3_4__f_clk_ref_i _431_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+X_430_ _430_/Q _431_/CLK _430_/D fanout19/X VDD VSS sg13g2_dfrbpq_1
+X_361_ _372_/A _361_/A _361_/B _361_/C VDD VSS sg13g2_nand3_1
+X_292_ _292_/Y _292_/A _292_/B _292_/C VDD VSS sg13g2_nor3_1
+XFILLER_3_14 VDD VSS sg13g2_decap_8
+XFILLER_10_116 VDD VSS sg13g2_fill_1
+XFILLER_5_120 VDD VSS sg13g2_fill_1
+X_413_ _414_/B _429_/Q _430_/Q _428_/Q VDD VSS sg13g2_o21ai_1
+X_344_ _344_/Y _411_/A _344_/B VDD VSS sg13g2_nand2_1
+X_275_ _291_/A _275_/A _275_/B VDD VSS sg13g2_or2_1
+X_327_ _328_/B _327_/A _327_/B VDD VSS sg13g2_nand2_1
+X_258_ _258_/X _449_/Q _353_/A VDD VSS sg13g2_or2_1
+XFILLER_18_77 VDD VSS sg13g2_fill_2
+XFILLER_1_0 VDD VSS sg13g2_decap_8
+Xclkbuf_2_1__f_clk_div4_i_regs _463_/CLK clkbuf_0_clk_div4_i_regs/X VDD VSS sg13g2_buf_16
+XFILLER_28_130 VDD VSS sg13g2_decap_4
+XFILLER_28_152 VDD VSS sg13g2_decap_4
+XFILLER_29_76 VDD VSS sg13g2_fill_1
+XFILLER_29_87 VDD VSS sg13g2_fill_1
+XFILLER_15_78 VDD VSS sg13g2_decap_8
+XFILLER_31_22 VDD VSS sg13g2_fill_1
+XFILLER_31_88 VDD VSS sg13g2_fill_2
+XFILLER_31_99 VDD VSS sg13g2_decap_8
+Xoutput11 dco_cnt_gray_o[7] _456_/Q VDD VSS sg13g2_buf_1
+Xoutput9 dco_cnt_gray_o[5] _454_/Q VDD VSS sg13g2_buf_1
+XFILLER_22_114 VDD VSS sg13g2_decap_8
+XFILLER_31_136 VDD VSS sg13g2_fill_1
+XFILLER_13_103 VDD VSS sg13g2_decap_4
+XFILLER_26_88 VDD VSS sg13g2_fill_1
+X_360_ _371_/B _462_/Q _461_/Q _360_/C VDD VSS sg13g2_and3_1
+X_291_ _292_/C _291_/A _291_/B _291_/C VDD VSS sg13g2_nor3_1
+XFILLER_12_79 VDD VSS sg13g2_decap_8
+XFILLER_5_7 VDD VSS sg13g2_decap_8
+Xclkbuf_regs_0_clk_div4 clkbuf_regs_0_clk_div4/X clk_div4_i VDD VSS sg13g2_buf_16
+X_412_ _412_/Y _412_/A _412_/B VDD VSS sg13g2_nor2_1
+X_343_ _344_/B _432_/Q _346_/A _345_/B VDD VSS sg13g2_and3_1
+X_274_ _286_/B _274_/A _274_/B VDD VSS sg13g2_and2_1
+XFILLER_4_91 VDD VSS sg13g2_decap_8
+XFILLER_23_45 VDD VSS sg13g2_fill_1
+X_326_ _327_/B _416_/Q _415_/Q _417_/Q VDD VSS sg13g2_nand3_1
+X_257_ _278_/B _359_/C _372_/B VDD VSS sg13g2_nand2b_1
+XFILLER_9_58 VDD VSS sg13g2_fill_2
+XFILLER_9_47 VDD VSS sg13g2_decap_8
+X_309_ _432_/D _316_/A _309_/B VDD VSS sg13g2_and2_1
+XFILLER_27_0 VDD VSS sg13g2_fill_2
+XFILLER_29_66 VDD VSS sg13g2_decap_4
+XFILLER_31_34 VDD VSS sg13g2_fill_1
+Xoutput12 rosc_clk_o _417_/Q VDD VSS sg13g2_buf_1
+XFILLER_16_112 VDD VSS sg13g2_decap_8
+XFILLER_13_126 VDD VSS sg13g2_decap_8
+X_290_ _290_/Y _292_/A _290_/B VDD VSS sg13g2_nor2_1
+XFILLER_5_155 VDD VSS sg13g2_fill_1
+X_411_ _412_/B _411_/A _411_/B _411_/C VDD VSS sg13g2_nor3_1
+X_342_ _345_/B _434_/Q _435_/Q VDD VSS sg13g2_nand2_1
+X_273_ _461_/D _461_/Q _273_/B VDD VSS sg13g2_xor2_1
+XFILLER_23_35 VDD VSS sg13g2_fill_1
+XFILLER_2_136 VDD VSS sg13g2_decap_8
+XFILLER_0_28 VDD VSS sg13g2_decap_8
+XFILLER_29_4 VDD VSS sg13g2_fill_1
+X_325_ _328_/A _416_/Q _415_/Q _417_/Q VDD VSS sg13g2_a21oi_1
+X_256_ _278_/A _369_/Y _383_/C VDD VSS sg13g2_or2_1
+Xclkload0 clkload0/Y _456_/CLK VDD VSS sg13g2_inv_1
+X_308_ _431_/D _308_/A _308_/B VDD VSS sg13g2_and2_1
+X_239_ _241_/C _239_/A _239_/B VDD VSS sg13g2_nand2_1
+XFILLER_10_91 VDD VSS sg13g2_decap_8
+XFILLER_15_58 VDD VSS sg13g2_decap_8
+XFILLER_25_124 VDD VSS sg13g2_decap_8
+XFILLER_31_46 VDD VSS sg13g2_fill_1
+Xoutput13 tdc_code_o[0] _245_/Y VDD VSS sg13g2_buf_1
+XFILLER_31_127 VDD VSS sg13g2_decap_8
+XFILLER_11_4 VDD VSS sg13g2_fill_2
+XFILLER_7_81 VDD VSS sg13g2_fill_2
+XFILLER_3_28 VDD VSS sg13g2_fill_1
+XFILLER_9_109 VDD VSS sg13g2_decap_8
+XFILLER_8_120 VDD VSS sg13g2_fill_1
+XFILLER_12_59 VDD VSS sg13g2_decap_4
+X_410_ _411_/C _432_/Q _431_/Q _433_/Q VDD VSS sg13g2_a21oi_1
+X_341_ _411_/A _433_/Q _432_/Q _434_/Q VDD VSS sg13g2_a21o_1
+X_272_ _286_/A _272_/A _272_/B VDD VSS sg13g2_nor2_1
+XFILLER_4_60 VDD VSS sg13g2_decap_4
+X_324_ _416_/D _416_/Q _415_/Q _323_/Y VDD VSS sg13g2_a21oi_1
+X_255_ _276_/B _383_/B _395_/C VDD VSS sg13g2_nor2_1
+Xclkload1 clkload1/Y _415_/CLK VDD VSS sg13g2_inv_1
+XFILLER_1_61 VDD VSS sg13g2_decap_8
+XFILLER_27_2 VDD VSS sg13g2_fill_1
+X_307_ _430_/D _308_/A _307_/B VDD VSS sg13g2_and2_1
+X_238_ _247_/B _238_/A _238_/B _238_/C _238_/D VDD VSS sg13g2_nor4_1
+XFILLER_10_70 VDD VSS sg13g2_decap_8
+XFILLER_19_111 VDD VSS sg13g2_fill_2
+XFILLER_19_122 VDD VSS sg13g2_decap_8
+XFILLER_6_28 VDD VSS sg13g2_decap_4
+XFILLER_31_106 VDD VSS sg13g2_fill_1
+Xoutput14 tdc_code_o[1] _270_/Y VDD VSS sg13g2_buf_1
+Xgen_tdc_dly\[30\].u_tdc_dly _332_/B _334_/B VDD VSS sg13g2_buf_1
+XFILLER_5_113 VDD VSS sg13g2_decap_8
+X_340_ _346_/A _433_/Q _396_/A VDD VSS sg13g2_nand2_1
+X_271_ _285_/A _271_/A _271_/B VDD VSS sg13g2_nand2_1
+XFILLER_13_70 VDD VSS sg13g2_decap_4
+XFILLER_3_7 VDD VSS sg13g2_decap_8
+X_323_ _323_/Y _416_/Q _415_/Q _327_/A VDD VSS sg13g2_o21ai_1
+X_254_ _276_/A _383_/A _395_/B VDD VSS sg13g2_nor2_1
+X_306_ _463_/D _463_/Q _371_/B VDD VSS sg13g2_xor2_1
+X_237_ _238_/D _421_/Q _422_/Q _423_/Q VDD VSS sg13g2_a21oi_1
+XFILLER_1_73 VDD VSS sg13g2_fill_2
+XFILLER_28_134 VDD VSS sg13g2_fill_2
+XFILLER_29_36 VDD VSS sg13g2_fill_2
+XFILLER_19_80 VDD VSS sg13g2_decap_8
+XFILLER_25_0 VDD VSS sg13g2_decap_8
+XFILLER_25_104 VDD VSS sg13g2_decap_4
+XFILLER_31_118 VDD VSS sg13g2_decap_4
+XFILLER_31_15 VDD VSS sg13g2_decap_8
+Xoutput15 tdc_code_o[2] _283_/Y VDD VSS sg13g2_buf_1
+XFILLER_11_6 VDD VSS sg13g2_fill_1
+XFILLER_21_70 VDD VSS sg13g2_decap_4
+XFILLER_22_107 VDD VSS sg13g2_decap_8
+XFILLER_7_61 VDD VSS sg13g2_decap_4
+XFILLER_21_151 VDD VSS sg13g2_decap_4
+XFILLER_16_92 VDD VSS sg13g2_fill_2
+XFILLER_8_100 VDD VSS sg13g2_fill_2
+XFILLER_8_111 VDD VSS sg13g2_decap_8
+X_270_ _270_/Y _270_/A _282_/B VDD VSS sg13g2_nor2b_1
+X_399_ _399_/Y _399_/A _399_/B VDD VSS sg13g2_nand2_1
+X_322_ _415_/D _415_/Q _327_/A VDD VSS sg13g2_nor2b_1
+X_253_ _275_/B _390_/A _399_/B VDD VSS sg13g2_nand2_1
+X_305_ _429_/D _308_/A _305_/B VDD VSS sg13g2_and2_1
+X_236_ _246_/A _337_/Y _236_/B _236_/C VDD VSS sg13g2_nor3_1
+XFILLER_1_41 VDD VSS sg13g2_fill_2
+Xclkbuf_2_0__f_clk_div4_i_regs _460_/CLK clkbuf_0_clk_div4_i_regs/X VDD VSS sg13g2_buf_16
+X_219_ _219_/Y _219_/A _219_/B VDD VSS sg13g2_nand2_1
+XFILLER_15_28 VDD VSS sg13g2_fill_2
+XFILLER_16_105 VDD VSS sg13g2_decap_8
+XFILLER_16_127 VDD VSS sg13g2_fill_2
+XFILLER_31_27 VDD VSS sg13g2_decap_8
+Xoutput16 tdc_code_o[3] _290_/Y VDD VSS sg13g2_buf_1
+XFILLER_21_93 VDD VSS sg13g2_fill_1
+Xclkbuf_0_rosc_raw_i clkbuf_0_rosc_raw_i/X rosc_raw_i VDD VSS sg13g2_buf_16
+XFILLER_30_152 VDD VSS sg13g2_decap_4
+XFILLER_5_126 VDD VSS sg13g2_fill_2
+XFILLER_4_30 VDD VSS sg13g2_fill_2
+X_398_ _399_/B _389_/B _398_/B _398_/C VDD VSS sg13g2_nand3b_1
+X_321_ _442_/D _333_/A _321_/B VDD VSS sg13g2_and2_1
+X_252_ _275_/A _346_/Y _399_/A VDD VSS sg13g2_nand2b_1
+XFILLER_9_19 VDD VSS sg13g2_decap_4
+XFILLER_18_39 VDD VSS sg13g2_decap_4
+X_304_ _428_/D _308_/A _304_/B VDD VSS sg13g2_and2_1
+X_235_ _236_/C _243_/A _235_/B VDD VSS sg13g2_nand2_1
+XFILLER_1_75 VDD VSS sg13g2_fill_1
+XFILLER_29_38 VDD VSS sg13g2_fill_1
+Xclkbuf_3_0__f_clk_ref_i _439_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+XFILLER_10_84 VDD VSS sg13g2_decap_8
+X_218_ _459_/D _295_/B _218_/B VDD VSS sg13g2_and2_1
+XFILLER_15_18 VDD VSS sg13g2_fill_1
+XFILLER_25_117 VDD VSS sg13g2_decap_8
+XFILLER_31_39 VDD VSS sg13g2_decap_8
+Xoutput17 tdc_code_o[4] _292_/Y VDD VSS sg13g2_buf_1
+XFILLER_7_30 VDD VSS sg13g2_decap_4
+XFILLER_16_94 VDD VSS sg13g2_fill_1
+XFILLER_21_142 VDD VSS sg13g2_decap_4
+XFILLER_8_102 VDD VSS sg13g2_fill_1
+X_397_ _398_/C _438_/Q _439_/Q _385_/Y VDD VSS sg13g2_a21oi_1
+XFILLER_4_64 VDD VSS sg13g2_fill_2
+Xclkbuf_3_5__f_clk_ref_i _427_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+XFILLER_8_0 VDD VSS sg13g2_decap_8
+Xfanout30 _299_/A input2/X VDD VSS sg13g2_buf_1
+X_320_ _441_/D _333_/A _320_/B VDD VSS sg13g2_and2_1
+X_251_ _262_/B _461_/Q _273_/B _462_/Q VDD VSS sg13g2_a21oi_1
+X_449_ _449_/Q _449_/CLK _449_/D input3/X VDD VSS sg13g2_dfrbpq_1
+XFILLER_1_7 VDD VSS sg13g2_decap_8
+XFILLER_1_21 VDD VSS sg13g2_decap_8
+XFILLER_1_54 VDD VSS sg13g2_decap_8
+XFILLER_24_83 VDD VSS sg13g2_decap_4
+XFILLER_24_94 VDD VSS sg13g2_decap_4
+Xdelaybuf_2_clk_div4 delaybuf_3_clk_div4/A delaybuf_2_clk_div4/A VDD VSS sg13g2_buf_2
+X_303_ _427_/D _334_/A _303_/B VDD VSS sg13g2_and2_1
+X_234_ _235_/B _421_/Q _422_/Q VDD VSS sg13g2_nand2_1
+XFILLER_19_104 VDD VSS sg13g2_decap_8
+XFILLER_19_94 VDD VSS sg13g2_decap_4
+X_217_ _219_/B _226_/A _227_/B _217_/C VDD VSS sg13g2_nand3_1
+XFILLER_16_129 VDD VSS sg13g2_fill_1
+XFILLER_23_0 VDD VSS sg13g2_decap_4
+XFILLER_7_20 VDD VSS sg13g2_fill_1
+XFILLER_21_121 VDD VSS sg13g2_decap_8
+XFILLER_16_73 VDD VSS sg13g2_decap_8
+XFILLER_8_125 VDD VSS sg13g2_decap_4
+XFILLER_5_106 VDD VSS sg13g2_decap_8
+X_465_ _465_/X _465_/A VDD VSS sg13g2_buf_1
+X_396_ _399_/A _396_/A _396_/B _396_/C _396_/D VDD VSS sg13g2_nand4_1
+XFILLER_4_32 VDD VSS sg13g2_fill_1
+XFILLER_4_98 VDD VSS sg13g2_decap_8
+XFILLER_13_74 VDD VSS sg13g2_fill_1
+XFILLER_13_96 VDD VSS sg13g2_decap_8
+Xfanout20 fanout20/X fanout21/X VDD VSS sg13g2_buf_1
+X_250_ _274_/B _411_/A _344_/B _412_/B VDD VSS sg13g2_a21oi_1
+XFILLER_1_153 VDD VSS sg13g2_fill_2
+X_448_ _448_/Q _449_/CLK _448_/D fanout25/X VDD VSS sg13g2_dfrbpq_1
+X_379_ _394_/B _440_/Q _441_/Q _442_/Q VDD VSS sg13g2_a21o_1
+XFILLER_24_62 VDD VSS sg13g2_decap_8
+X_302_ _426_/D _334_/A _302_/B VDD VSS sg13g2_and2_1
+X_233_ _243_/A _421_/Q _422_/Q _420_/Q VDD VSS sg13g2_o21ai_1
+XFILLER_10_64 VDD VSS sg13g2_fill_1
+XFILLER_19_138 VDD VSS sg13g2_decap_4
+XFILLER_19_73 VDD VSS sg13g2_fill_2
+X_216_ _217_/C _427_/Q _428_/Q _215_/Y VDD VSS sg13g2_a21oi_1
+XFILLER_16_119 VDD VSS sg13g2_decap_4
+XFILLER_24_130 VDD VSS sg13g2_fill_1
+XFILLER_7_65 VDD VSS sg13g2_fill_1
+XFILLER_16_0 VDD VSS sg13g2_decap_4
+XFILLER_21_155 VDD VSS sg13g2_fill_1
+XFILLER_26_19 VDD VSS sg13g2_decap_4
+XFILLER_16_85 VDD VSS sg13g2_decap_8
+X_464_ _464_/Q _464_/CLK _464_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+XFILLER_4_151 VDD VSS sg13g2_decap_4
+X_395_ _395_/Y _395_/A _395_/B _395_/C VDD VSS sg13g2_nor3_1
+XFILLER_13_42 VDD VSS sg13g2_fill_2
+Xfanout21 fanout21/X input3/X VDD VSS sg13g2_buf_1
+X_447_ _447_/Q _447_/CLK _447_/D fanout21/X VDD VSS sg13g2_dfrbpq_1
+X_378_ _383_/A _394_/A _392_/A _378_/C _391_/B VDD VSS sg13g2_and4_1
+X_301_ _425_/D _334_/A _301_/B VDD VSS sg13g2_and2_1
+X_232_ _238_/C _421_/Q _422_/Q VDD VSS sg13g2_nor2_1
+XFILLER_10_98 VDD VSS sg13g2_decap_4
+XFILLER_18_150 VDD VSS sg13g2_decap_4
+X_215_ _215_/Y _425_/Q _426_/Q VDD VSS sg13g2_nor2_1
+Xclkbuf_1_1__f_rosc_raw_i _415_/CLK clkbuf_0_rosc_raw_i/X VDD VSS sg13g2_buf_16
+XFILLER_30_145 VDD VSS sg13g2_decap_8
+XFILLER_7_99 VDD VSS sg13g2_fill_1
+XFILLER_12_101 VDD VSS sg13g2_fill_1
+XFILLER_16_20 VDD VSS sg13g2_fill_2
+X_463_ _463_/Q _463_/CLK _463_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+X_394_ _395_/C _394_/A _394_/B VDD VSS sg13g2_nor2_1
+Xfanout22 fanout22/X fanout24/X VDD VSS sg13g2_buf_1
+XFILLER_1_155 VDD VSS sg13g2_fill_1
+X_446_ _446_/Q _447_/CLK _446_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_377_ _391_/B _438_/Q _439_/Q VDD VSS sg13g2_or2_1
+XFILLER_24_42 VDD VSS sg13g2_fill_1
+X_300_ _424_/D _334_/A _300_/B VDD VSS sg13g2_and2_1
+X_231_ _236_/B _420_/Q _419_/Q _421_/Q VDD VSS sg13g2_a21oi_1
+XFILLER_1_35 VDD VSS sg13g2_fill_1
+XFILLER_1_68 VDD VSS sg13g2_fill_1
+X_429_ _429_/Q _431_/CLK _429_/D fanout19/X VDD VSS sg13g2_dfrbpq_1
+XFILLER_10_77 VDD VSS sg13g2_fill_2
+XFILLER_19_129 VDD VSS sg13g2_decap_4
+XFILLER_19_31 VDD VSS sg13g2_decap_4
+Xinput1 _327_/A ams_rosc_en_i VDD VSS sg13g2_buf_1
+XFILLER_19_75 VDD VSS sg13g2_fill_1
+X_214_ _227_/B _426_/Q _214_/B VDD VSS sg13g2_nand2_1
+XFILLER_15_121 VDD VSS sg13g2_fill_1
+XFILLER_21_98 VDD VSS sg13g2_decap_4
+XFILLER_21_102 VDD VSS sg13g2_fill_1
+XFILLER_21_135 VDD VSS sg13g2_decap_8
+XFILLER_16_65 VDD VSS sg13g2_fill_2
+XFILLER_21_0 VDD VSS sg13g2_decap_4
+X_462_ _462_/Q _463_/CLK _462_/D fanout24/X VDD VSS sg13g2_dfrbpq_1
+X_393_ _454_/D _462_/Q _463_/Q VDD VSS sg13g2_xor2_1
+XFILLER_13_44 VDD VSS sg13g2_fill_1
+Xfanout23 fanout23/X fanout24/X VDD VSS sg13g2_buf_1
+X_445_ _445_/Q _447_/CLK _445_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_376_ _378_/C _440_/Q _441_/Q VDD VSS sg13g2_nand2_1
+XFILLER_24_76 VDD VSS sg13g2_decap_8
+XFILLER_24_87 VDD VSS sg13g2_fill_2
+XFILLER_24_98 VDD VSS sg13g2_fill_1
+X_230_ _230_/Y _208_/Y _219_/Y _228_/Y VDD VSS sg13g2_o21ai_1
+XFILLER_1_14 VDD VSS sg13g2_decap_8
+XFILLER_1_47 VDD VSS sg13g2_decap_8
+X_428_ _428_/Q _431_/CLK _428_/D fanout19/X VDD VSS sg13g2_dfrbpq_1
+X_359_ _359_/Y _449_/Q _359_/B _359_/C VDD VSS sg13g2_nor3_1
+Xinput2 input2/X ams_tdc_en_i VDD VSS sg13g2_buf_1
+XFILLER_19_10 VDD VSS sg13g2_fill_1
+XFILLER_19_87 VDD VSS sg13g2_decap_8
+XFILLER_19_98 VDD VSS sg13g2_fill_1
+XFILLER_25_7 VDD VSS sg13g2_decap_8
+X_213_ _226_/A _427_/Q _239_/A VDD VSS sg13g2_nand2b_1
+XFILLER_24_111 VDD VSS sg13g2_fill_2
+XFILLER_15_111 VDD VSS sg13g2_fill_1
+XFILLER_12_114 VDD VSS sg13g2_decap_4
+XFILLER_16_22 VDD VSS sg13g2_fill_1
+XFILLER_21_114 VDD VSS sg13g2_decap_8
+XFILLER_8_118 VDD VSS sg13g2_fill_2
+XFILLER_4_14 VDD VSS sg13g2_decap_8
+X_461_ _461_/Q _463_/CLK _461_/D fanout24/X VDD VSS sg13g2_dfrbpq_1
+X_392_ _395_/B _392_/A _398_/B VDD VSS sg13g2_nor2_1
+XFILLER_1_146 VDD VSS sg13g2_decap_8
+Xfanout24 fanout24/X fanout25/X VDD VSS sg13g2_buf_1
+X_444_ _444_/Q _447_/CLK _444_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_375_ _392_/A _438_/Q _439_/Q _440_/Q VDD VSS sg13g2_a21o_1
+XFILLER_24_55 VDD VSS sg13g2_decap_8
+X_427_ _427_/Q _427_/CLK _427_/D fanout24/X VDD VSS sg13g2_dfrbpq_1
+X_358_ _359_/C _361_/A _361_/C _381_/A _364_/C _357_/Y VDD VSS sg13g2_a221oi_1
+Xinput3 input3/X rst_n_i VDD VSS sg13g2_buf_1
+X_289_ _290_/B _291_/C _288_/Y _292_/B VDD VSS sg13g2_a21oi_1
+XFILLER_10_57 VDD VSS sg13g2_decap_8
+XFILLER_10_79 VDD VSS sg13g2_fill_1
+XFILLER_19_22 VDD VSS sg13g2_decap_4
+XFILLER_27_120 VDD VSS sg13g2_fill_2
+XFILLER_27_153 VDD VSS sg13g2_fill_2
+X_212_ _239_/A _425_/Q _426_/Q VDD VSS sg13g2_nand2_1
+XFILLER_21_78 VDD VSS sg13g2_fill_1
+XFILLER_21_89 VDD VSS sg13g2_decap_4
+XFILLER_15_134 VDD VSS sg13g2_fill_1
+XFILLER_15_145 VDD VSS sg13g2_fill_1
+XFILLER_27_11 VDD VSS sg13g2_fill_2
+X_460_ _460_/Q _460_/CLK _460_/D fanout19/X VDD VSS sg13g2_dfrbpq_1
+X_391_ _398_/B _437_/Q _391_/B VDD VSS sg13g2_nand2_1
+XFILLER_4_155 VDD VSS sg13g2_fill_1
+XFILLER_13_35 VDD VSS sg13g2_decap_8
+Xfanout25 fanout25/X input3/X VDD VSS sg13g2_buf_1
+X_443_ _443_/Q _443_/CLK _443_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_374_ _394_/A _440_/Q _441_/Q _439_/Q VDD VSS sg13g2_o21ai_1
+X_426_ _426_/Q _427_/CLK _426_/D fanout24/X VDD VSS sg13g2_dfrbpq_1
+X_357_ _357_/Y _444_/Q _445_/Q VDD VSS sg13g2_nor2_1
+X_288_ _288_/Y _291_/A _291_/B VDD VSS sg13g2_nor2_1
+X_211_ _219_/A _407_/B _414_/B _227_/A _214_/B VDD VSS sg13g2_nand4_1
+XFILLER_18_110 VDD VSS sg13g2_decap_4
+XFILLER_18_143 VDD VSS sg13g2_decap_8
+XFILLER_18_154 VDD VSS sg13g2_fill_2
+XFILLER_4_0 VDD VSS sg13g2_decap_8
+X_409_ _412_/A _409_/A _409_/B VDD VSS sg13g2_nor2_1
+XFILLER_16_13 VDD VSS sg13g2_decap_8
+Xclkbuf_3_1__f_clk_ref_i _436_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+XFILLER_27_78 VDD VSS sg13g2_decap_4
+X_390_ _395_/A _390_/A VDD VSS sg13g2_inv_1
+XFILLER_4_123 VDD VSS sg13g2_fill_1
+Xfanout26 _316_/A _308_/A VDD VSS sg13g2_buf_1
+X_442_ _442_/Q _443_/CLK _442_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_373_ _380_/C _440_/Q _441_/Q VDD VSS sg13g2_or2_1
+XFILLER_8_7 VDD VSS sg13g2_decap_8
+XFILLER_5_92 VDD VSS sg13g2_decap_8
+XFILLER_1_28 VDD VSS sg13g2_decap_8
+XFILLER_24_35 VDD VSS sg13g2_decap_8
+X_425_ _425_/Q _427_/CLK _425_/D fanout24/X VDD VSS sg13g2_dfrbpq_1
+X_356_ _356_/Y _444_/Q _445_/Q _446_/Q VDD VSS sg13g2_a21oi_1
+X_287_ _291_/C _277_/Y _287_/B VDD VSS sg13g2_nand2b_1
+XFILLER_27_155 VDD VSS sg13g2_fill_1
+Xclkbuf_3_6__f_clk_ref_i _449_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+X_408_ _409_/B _429_/Q _430_/Q _414_/A VDD VSS sg13g2_o21ai_1
+X_210_ _214_/B _427_/Q _428_/Q VDD VSS sg13g2_or2_1
+X_339_ _396_/A _434_/Q _435_/Q VDD VSS sg13g2_or2_1
+XFILLER_7_16 VDD VSS sg13g2_decap_4
+XFILLER_21_128 VDD VSS sg13g2_fill_2
+XFILLER_12_139 VDD VSS sg13g2_decap_4
+XFILLER_20_150 VDD VSS sg13g2_fill_1
+XFILLER_27_13 VDD VSS sg13g2_fill_1
+Xclkbuf_1_0__f_clk_div4_i u_tdc_gate/A clkbuf_0_clk_div4_i/X VDD VSS sg13g2_buf_16
+Xfanout27 _333_/A _308_/A VDD VSS sg13g2_buf_1
+X_441_ _441_/Q _443_/CLK _441_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_372_ _372_/Y _372_/A _372_/B _372_/C VDD VSS sg13g2_nand3_1
+XFILLER_24_47 VDD VSS sg13g2_decap_4
+XFILLER_24_69 VDD VSS sg13g2_decap_8
+Xgen_tdc_dly\[9\].u_tdc_dly _304_/B _303_/B VDD VSS sg13g2_buf_1
+X_424_ _424_/Q _427_/CLK _424_/D fanout24/X VDD VSS sg13g2_dfrbpq_1
+X_355_ _381_/A _444_/Q _445_/Q VDD VSS sg13g2_nand2_1
+X_286_ _292_/B _286_/A _286_/B VDD VSS sg13g2_nand2_1
+XFILLER_24_104 VDD VSS sg13g2_decap_8
+X_407_ _414_/A _431_/Q _407_/B VDD VSS sg13g2_nand2b_1
+X_338_ _349_/A _465_/A _459_/Q _457_/Q VDD VSS sg13g2_nand3_1
+X_269_ _282_/B _337_/Y _236_/B _418_/Q VDD VSS sg13g2_o21ai_1
+XFILLER_21_15 VDD VSS sg13g2_fill_1
+XFILLER_12_107 VDD VSS sg13g2_decap_8
+XFILLER_12_118 VDD VSS sg13g2_fill_2
+XFILLER_12_129 VDD VSS sg13g2_fill_2
+XFILLER_7_122 VDD VSS sg13g2_fill_1
+Xclkbuf_0_clk_ref_i clkbuf_0_clk_ref_i/X clk_ref_i VDD VSS sg13g2_buf_16
+XFILLER_8_93 VDD VSS sg13g2_decap_8
+XFILLER_8_60 VDD VSS sg13g2_decap_8
+XFILLER_1_117 VDD VSS sg13g2_fill_2
+Xfanout28 _308_/A input2/X VDD VSS sg13g2_buf_1
+Xgen_tdc_dly\[8\].u_tdc_dly _303_/B _302_/B VDD VSS sg13g2_buf_1
+X_440_ _440_/Q _443_/CLK _440_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_371_ _382_/B _463_/Q _371_/B VDD VSS sg13g2_nand2_2
+XFILLER_0_150 VDD VSS sg13g2_decap_4
+XFILLER_14_81 VDD VSS sg13g2_decap_8
+XFILLER_14_92 VDD VSS sg13g2_fill_1
+X_423_ _423_/Q _449_/CLK _423_/D fanout23/X VDD VSS sg13g2_dfrbpq_1
+X_354_ _361_/C _447_/Q _446_/Q _445_/Q VDD VSS sg13g2_a21o_1
+X_285_ _292_/A _285_/A _285_/B VDD VSS sg13g2_or2_1
+XFILLER_10_28 VDD VSS sg13g2_decap_4
+XFILLER_19_15 VDD VSS sg13g2_decap_8
+XFILLER_19_26 VDD VSS sg13g2_fill_1
+XFILLER_25_80 VDD VSS sg13g2_decap_8
+XFILLER_25_91 VDD VSS sg13g2_fill_1
+XFILLER_2_51 VDD VSS sg13g2_fill_1
+XFILLER_2_62 VDD VSS sg13g2_fill_2
+X_406_ _407_/B _429_/Q _430_/Q VDD VSS sg13g2_nand2_1
+X_337_ _337_/Y _420_/Q _419_/Q VDD VSS sg13g2_nor2_1
+X_268_ _270_/A _271_/A _267_/Y _246_/X VDD VSS sg13g2_a21oi_1
+XFILLER_11_60 VDD VSS sg13g2_fill_2
+XFILLER_15_127 VDD VSS sg13g2_fill_2
+XFILLER_21_108 VDD VSS sg13g2_fill_1
+XFILLER_2_0 VDD VSS sg13g2_decap_8
+XFILLER_16_27 VDD VSS sg13g2_decap_4
+Xgen_tdc_dly\[7\].u_tdc_dly _302_/B _301_/B VDD VSS sg13g2_buf_1
+XFILLER_13_28 VDD VSS sg13g2_decap_8
+Xfanout18 fanout18/X fanout21/X VDD VSS sg13g2_buf_1
+Xfanout29 _334_/A input2/X VDD VSS sg13g2_buf_1
+X_370_ _372_/C _381_/C _380_/B VDD VSS sg13g2_or2_1
+XFILLER_5_73 VDD VSS sg13g2_fill_1
+X_422_ _422_/Q _422_/CLK _422_/D fanout23/X VDD VSS sg13g2_dfrbpq_1
+X_353_ _359_/B _353_/A _353_/B _361_/B VDD VSS sg13g2_nor3_1
+X_284_ _458_/D _457_/Q _284_/B VDD VSS sg13g2_xor2_1
+XFILLER_18_103 VDD VSS sg13g2_decap_8
+XFILLER_18_114 VDD VSS sg13g2_fill_2
+X_405_ _409_/A _411_/B _405_/B VDD VSS sg13g2_nor2_1
+X_336_ _451_/D _460_/Q _459_/Q VDD VSS sg13g2_xor2_1
+X_267_ _267_/Y _272_/A _265_/Y _271_/B VDD VSS sg13g2_o21ai_1
+XFILLER_2_30 VDD VSS sg13g2_fill_1
+XFILLER_11_94 VDD VSS sg13g2_fill_2
+Xgen_tdc_dly\[6\].u_tdc_dly _301_/B _300_/B VDD VSS sg13g2_buf_1
+X_319_ _440_/D _333_/A _319_/B VDD VSS sg13g2_and2_1
+Xgen_tdc_dly\[19\].u_tdc_dly _315_/B _314_/B VDD VSS sg13g2_buf_1
+XFILLER_22_93 VDD VSS sg13g2_fill_2
+XFILLER_27_49 VDD VSS sg13g2_fill_1
+XFILLER_4_105 VDD VSS sg13g2_decap_4
+XFILLER_17_60 VDD VSS sg13g2_fill_1
+XFILLER_17_71 VDD VSS sg13g2_decap_8
+XFILLER_17_82 VDD VSS sg13g2_fill_1
+XFILLER_17_93 VDD VSS sg13g2_decap_8
+Xfanout19 fanout19/X fanout21/X VDD VSS sg13g2_buf_1
+Xdelaybuf_1_clk_div4 delaybuf_2_clk_div4/A delaybuf_1_clk_div4/A VDD VSS sg13g2_buf_8
+XFILLER_5_85 VDD VSS sg13g2_decap_8
+XFILLER_24_28 VDD VSS sg13g2_decap_8
+X_421_ _421_/Q _422_/CLK _421_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+X_352_ _352_/X _353_/B _361_/B VDD VSS sg13g2_or2_1
+X_283_ _283_/Y _283_/A _285_/B VDD VSS sg13g2_nor2_1
+Xgen_tdc_dly\[5\].u_tdc_dly _300_/B _299_/B VDD VSS sg13g2_buf_1
+X_404_ _453_/D _462_/Q _461_/Q VDD VSS sg13g2_xor2_1
+X_335_ _452_/D _461_/Q _460_/Q VDD VSS sg13g2_xor2_1
+X_266_ _271_/B _266_/A _266_/B VDD VSS sg13g2_nor2_1
+XFILLER_24_118 VDD VSS sg13g2_fill_2
+XFILLER_2_42 VDD VSS sg13g2_decap_8
+Xgen_tdc_dly\[18\].u_tdc_dly _314_/B _313_/B VDD VSS sg13g2_buf_1
+XFILLER_11_62 VDD VSS sg13g2_fill_1
+X_318_ _446_/D _333_/A _318_/B VDD VSS sg13g2_and2_1
+X_249_ _274_/A _409_/A _411_/C _412_/A VDD VSS sg13g2_a21oi_1
+XFILLER_8_30 VDD VSS sg13g2_fill_2
+XFILLER_5_31 VDD VSS sg13g2_fill_1
+Xgen_tdc_dly\[4\].u_tdc_dly _299_/B _298_/B VDD VSS sg13g2_buf_1
+X_420_ _420_/Q _422_/CLK _420_/D fanout25/X VDD VSS sg13g2_dfrbpq_1
+X_351_ _361_/B _447_/Q _446_/Q _448_/Q VDD VSS sg13g2_a21oi_1
+X_282_ _285_/B _246_/X _282_/B VDD VSS sg13g2_nand2b_1
+XFILLER_27_116 VDD VSS sg13g2_decap_4
+Xgen_tdc_dly\[17\].u_tdc_dly _313_/B _312_/B VDD VSS sg13g2_buf_1
+X_403_ _405_/B _432_/Q _431_/Q _430_/Q VDD VSS sg13g2_a21oi_1
+X_334_ _448_/D _334_/A _334_/B VDD VSS sg13g2_and2_1
+X_265_ _265_/Y _274_/A _263_/Y _272_/B VDD VSS sg13g2_a21oi_1
+X_317_ _364_/C _446_/Q VDD VSS sg13g2_inv_1
+X_248_ _272_/A _227_/A _227_/B _219_/B VDD VSS sg13g2_o21ai_1
+XFILLER_0_0 VDD VSS sg13g2_decap_8
+XFILLER_22_40 VDD VSS sg13g2_fill_1
+XFILLER_8_86 VDD VSS sg13g2_decap_8
+XFILLER_4_118 VDD VSS sg13g2_fill_1
+XFILLER_12_5 VDD VSS sg13g2_fill_2
+Xgen_tdc_dly\[3\].u_tdc_dly _298_/B _297_/B VDD VSS sg13g2_buf_1
+XFILLER_0_143 VDD VSS sg13g2_decap_8
+XFILLER_0_154 VDD VSS sg13g2_fill_2
+XFILLER_28_61 VDD VSS sg13g2_fill_2
+Xgen_tdc_dly\[16\].u_tdc_dly _312_/B _311_/B VDD VSS sg13g2_buf_1
+X_350_ _361_/A _447_/Q _446_/Q VDD VSS sg13g2_or2_1
+X_281_ _283_/A _286_/A _280_/Y _285_/A VDD VSS sg13g2_a21oi_1
+XFILLER_4_7 VDD VSS sg13g2_decap_8
+Xclkbuf_0_clk_div4_i_regs clkbuf_0_clk_div4_i_regs/X clkbuf_regs_0_clk_div4/X VDD VSS sg13g2_buf_16
+X_402_ _411_/B _432_/Q _431_/Q VDD VSS sg13g2_nor2_1
+X_333_ _445_/D _333_/A _333_/B VDD VSS sg13g2_and2_1
+X_264_ _272_/B _414_/A _414_/B _219_/A VDD VSS sg13g2_o21ai_1
+XFILLER_23_153 VDD VSS sg13g2_fill_2
+XFILLER_11_75 VDD VSS sg13g2_decap_4
+X_316_ _439_/D _316_/A _316_/B VDD VSS sg13g2_and2_1
+X_247_ _271_/A _247_/A _247_/B VDD VSS sg13g2_nor2_1
+XFILLER_20_101 VDD VSS sg13g2_fill_1
+XFILLER_20_134 VDD VSS sg13g2_fill_2
+XFILLER_7_127 VDD VSS sg13g2_decap_4
+XFILLER_26_0 VDD VSS sg13g2_fill_2
+XFILLER_8_32 VDD VSS sg13g2_fill_1
+Xgen_tdc_dly\[2\].u_tdc_dly _297_/B _296_/B VDD VSS sg13g2_buf_1
+XFILLER_3_152 VDD VSS sg13g2_decap_4
+Xgen_tdc_dly\[15\].u_tdc_dly _311_/B _310_/B VDD VSS sg13g2_buf_1
+Xclkbuf_3_2__f_clk_ref_i _443_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+XFILLER_0_122 VDD VSS sg13g2_decap_8
+XFILLER_5_66 VDD VSS sg13g2_decap_8
+XFILLER_5_99 VDD VSS sg13g2_decap_8
+X_280_ _280_/Y _291_/A _279_/Y _286_/B VDD VSS sg13g2_o21ai_1
+XFILLER_25_52 VDD VSS sg13g2_fill_1
+X_401_ _401_/Y _346_/Y _400_/Y _344_/Y VDD VSS sg13g2_o21ai_1
+X_332_ _449_/D _334_/A _332_/B VDD VSS sg13g2_and2_1
+X_263_ _263_/Y _275_/A _261_/Y _274_/B VDD VSS sg13g2_o21ai_1
+XFILLER_14_132 VDD VSS sg13g2_decap_4
+Xclkbuf_3_7__f_clk_ref_i _422_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+Xgen_tdc_dly\[1\].u_tdc_dly _296_/B _294_/B VDD VSS sg13g2_buf_1
+X_315_ _438_/D _316_/A _315_/B VDD VSS sg13g2_and2_1
+X_246_ _246_/X _246_/A _246_/B VDD VSS sg13g2_or2_1
+Xgen_tdc_dly\[14\].u_tdc_dly _310_/B _309_/B VDD VSS sg13g2_buf_1
+X_229_ _443_/D _333_/A _229_/B VDD VSS sg13g2_and2_1
+XFILLER_19_0 VDD VSS sg13g2_fill_2
+XFILLER_0_101 VDD VSS sg13g2_fill_2
+XFILLER_5_78 VDD VSS sg13g2_decap_8
+XFILLER_14_76 VDD VSS sg13g2_fill_1
+X_400_ _400_/Y _384_/Y _395_/Y _399_/Y VDD VSS sg13g2_a21oi_1
+X_331_ _447_/D _333_/A _331_/B VDD VSS sg13g2_and2_1
+X_262_ _462_/D _262_/A _262_/B VDD VSS sg13g2_nor2_1
+XFILLER_2_35 VDD VSS sg13g2_decap_8
+XFILLER_2_57 VDD VSS sg13g2_fill_1
+Xgen_tdc_dly\[0\].u_tdc_dly _294_/B _293_/B VDD VSS sg13g2_buf_1
+XFILLER_23_111 VDD VSS sg13g2_decap_4
+XFILLER_23_155 VDD VSS sg13g2_fill_1
+Xgen_tdc_dly\[13\].u_tdc_dly _309_/B _308_/B VDD VSS sg13g2_buf_1
+X_314_ _437_/D _316_/A _314_/B VDD VSS sg13g2_and2_1
+X_245_ _245_/Y _418_/Q _337_/Y _244_/Y VDD VSS sg13g2_a21oi_1
+XFILLER_11_103 VDD VSS sg13g2_decap_4
+Xclkbuf_1_0__f_rosc_raw_i _417_/CLK clkbuf_0_rosc_raw_i/X VDD VSS sg13g2_buf_16
+XFILLER_8_67 VDD VSS sg13g2_fill_1
+XFILLER_26_2 VDD VSS sg13g2_fill_1
+X_228_ _228_/Y _247_/A _266_/A _228_/C VDD VSS sg13g2_nor3_1
+XFILLER_17_87 VDD VSS sg13g2_fill_1
+XFILLER_0_90 VDD VSS sg13g2_decap_8
+XFILLER_14_88 VDD VSS sg13g2_decap_4
+Xgen_tdc_dly\[12\].u_tdc_dly _308_/B _307_/B VDD VSS sg13g2_buf_1
+X_330_ _444_/D _333_/A _330_/B VDD VSS sg13g2_and2_1
+X_261_ _261_/Y _276_/A _260_/Y _275_/B VDD VSS sg13g2_a21oi_1
+XFILLER_17_142 VDD VSS sg13g2_decap_8
+XFILLER_2_14 VDD VSS sg13g2_decap_8
+X_459_ _459_/Q _460_/CLK _459_/D fanout19/X VDD VSS sg13g2_dfrbpq_2
+XFILLER_9_0 VDD VSS sg13g2_fill_2
+XFILLER_11_12 VDD VSS sg13g2_decap_4
+XFILLER_2_7 VDD VSS sg13g2_decap_8
+X_313_ _436_/D _316_/A _313_/B VDD VSS sg13g2_and2_1
+X_244_ _244_/Y _418_/Q _236_/B _242_/Y _230_/Y _246_/B VDD VSS sg13g2_a221oi_1
+XFILLER_20_148 VDD VSS sg13g2_fill_2
+XFILLER_11_126 VDD VSS sg13g2_fill_1
+X_227_ _228_/C _227_/A _227_/B VDD VSS sg13g2_nor2_1
+XFILLER_8_79 VDD VSS sg13g2_decap_8
+XFILLER_17_11 VDD VSS sg13g2_decap_8
+XFILLER_24_0 VDD VSS sg13g2_fill_2
+XFILLER_0_136 VDD VSS sg13g2_decap_8
+XFILLER_28_54 VDD VSS sg13g2_fill_2
+XFILLER_5_14 VDD VSS sg13g2_decap_4
+Xgen_tdc_dly\[11\].u_tdc_dly _307_/B _305_/B VDD VSS sg13g2_buf_1
+XFILLER_14_67 VDD VSS sg13g2_decap_4
+X_260_ _260_/Y _278_/A _259_/Y _276_/B VDD VSS sg13g2_o21ai_1
+XFILLER_17_121 VDD VSS sg13g2_decap_8
+X_458_ _465_/A _460_/CLK _458_/D fanout19/X VDD VSS sg13g2_dfrbpq_2
+X_389_ _390_/A _396_/C _389_/B VDD VSS sg13g2_nand2b_1
+XFILLER_23_124 VDD VSS sg13g2_fill_2
+XFILLER_11_68 VDD VSS sg13g2_fill_2
+X_312_ _435_/D _316_/A _312_/B VDD VSS sg13g2_and2_1
+X_243_ _246_/B _243_/A _238_/D VDD VSS sg13g2_nor2b_1
+XFILLER_20_116 VDD VSS sg13g2_fill_1
+XFILLER_20_127 VDD VSS sg13g2_decap_8
+XFILLER_22_89 VDD VSS sg13g2_decap_4
+XFILLER_6_153 VDD VSS sg13g2_fill_2
+X_226_ _266_/A _226_/A _239_/B VDD VSS sg13g2_nor2_1
+XFILLER_8_14 VDD VSS sg13g2_decap_8
+XFILLER_17_78 VDD VSS sg13g2_decap_4
+XFILLER_3_145 VDD VSS sg13g2_decap_8
+Xgen_tdc_dly\[10\].u_tdc_dly _305_/B _304_/B VDD VSS sg13g2_buf_1
+XFILLER_17_0 VDD VSS sg13g2_fill_2
+Xgen_tdc_dly\[29\].u_tdc_dly _334_/B _331_/B VDD VSS sg13g2_buf_1
+X_209_ _227_/A _427_/Q _428_/Q _429_/Q VDD VSS sg13g2_a21o_1
+XFILLER_0_115 VDD VSS sg13g2_decap_8
+XFILLER_5_59 VDD VSS sg13g2_decap_8
+XFILLER_30_89 VDD VSS sg13g2_fill_2
+XFILLER_17_100 VDD VSS sg13g2_decap_8
+XFILLER_2_49 VDD VSS sg13g2_fill_2
+XFILLER_9_2 VDD VSS sg13g2_fill_1
+X_457_ _457_/Q _460_/CLK _457_/D fanout18/X VDD VSS sg13g2_dfrbpq_2
+X_388_ _389_/B _436_/Q _437_/Q _438_/Q VDD VSS sg13g2_a21oi_1
+XFILLER_14_125 VDD VSS sg13g2_decap_8
+XFILLER_14_136 VDD VSS sg13g2_fill_2
+X_311_ _434_/D _316_/A _311_/B VDD VSS sg13g2_and2_1
+X_242_ _242_/Y _246_/A _247_/B _266_/B VDD VSS sg13g2_nor3_1
+XFILLER_20_106 VDD VSS sg13g2_fill_1
+XFILLER_11_139 VDD VSS sg13g2_fill_1
+XFILLER_22_68 VDD VSS sg13g2_fill_1
+XFILLER_12_90 VDD VSS sg13g2_fill_2
+XFILLER_6_132 VDD VSS sg13g2_decap_8
+X_225_ _239_/B _425_/Q _426_/Q _424_/Q VDD VSS sg13g2_o21ai_1
+Xgen_tdc_dly\[28\].u_tdc_dly _331_/B _318_/B VDD VSS sg13g2_buf_1
+X_208_ _208_/Y _409_/A _411_/C _412_/Y _401_/Y _414_/Y VDD VSS sg13g2_a221oi_1
+XFILLER_28_56 VDD VSS sg13g2_fill_1
+Xclkbuf_2_3__f_clk_div4_i_regs _456_/CLK clkbuf_0_clk_div4_i_regs/X VDD VSS sg13g2_buf_16
+Xrebuffer31 _295_/B _349_/A VDD VSS sg13g2_buf_1
+XFILLER_23_104 VDD VSS sg13g2_decap_8
+X_456_ _456_/Q _456_/CLK _464_/Q fanout23/X VDD VSS sg13g2_dfrbpq_1
+X_387_ _396_/D _436_/Q _437_/Q VDD VSS sg13g2_nand2_1
+X_310_ _433_/D _316_/A _310_/B VDD VSS sg13g2_and2_1
+XFILLER_7_0 VDD VSS sg13g2_fill_2
+Xgen_tdc_dly\[27\].u_tdc_dly _318_/B _333_/B VDD VSS sg13g2_buf_1
+X_439_ _439_/Q _439_/CLK _439_/D fanout20/X VDD VSS sg13g2_dfrbpq_1
+X_241_ _266_/B _241_/A _241_/B _241_/C VDD VSS sg13g2_nor3_1
+XFILLER_0_7 VDD VSS sg13g2_decap_8
+XFILLER_10_140 VDD VSS sg13g2_fill_2
+XFILLER_6_155 VDD VSS sg13g2_fill_1
+X_224_ _247_/A _241_/A _238_/B VDD VSS sg13g2_and2_1
+XFILLER_17_58 VDD VSS sg13g2_fill_2
+XFILLER_17_2 VDD VSS sg13g2_fill_1
+XFILLER_23_90 VDD VSS sg13g2_decap_8
+XFILLER_31_4 VDD VSS sg13g2_fill_1
+X_207_ _218_/B _457_/Q _284_/B _459_/Q VDD VSS sg13g2_a21o_1
+XFILLER_0_83 VDD VSS sg13g2_decap_8
+XFILLER_9_81 VDD VSS sg13g2_decap_8
+XFILLER_20_91 VDD VSS sg13g2_fill_2
+XFILLER_25_14 VDD VSS sg13g2_decap_4
+Xgen_tdc_dly\[26\].u_tdc_dly _333_/B _330_/B VDD VSS sg13g2_buf_1
+Xrebuffer32 _273_/B _360_/C VDD VSS sg13g2_buf_1
+XFILLER_17_135 VDD VSS sg13g2_decap_8
+XFILLER_31_90 VDD VSS sg13g2_fill_1
+X_455_ _455_/Q _456_/CLK _455_/D fanout23/X VDD VSS sg13g2_dfrbpq_1
+X_386_ _396_/C _436_/Q _437_/Q _435_/Q VDD VSS sg13g2_o21ai_1
+XFILLER_14_149 VDD VSS sg13g2_decap_8
+X_240_ _450_/D _459_/Q _240_/B VDD VSS sg13g2_xor2_1
+XFILLER_11_119 VDD VSS sg13g2_decap_8
+X_438_ _438_/Q _439_/CLK _438_/D fanout18/X VDD VSS sg13g2_dfrbpq_1
+X_369_ _369_/Y _381_/C _380_/B VDD VSS sg13g2_nor2_1
+X_223_ _238_/B _241_/B _422_/Q VDD VSS sg13g2_nor2b_1
+XFILLER_23_80 VDD VSS sg13g2_fill_1
+X_206_ _349_/B _460_/Q VDD VSS sg13g2_inv_1
+XFILLER_0_129 VDD VSS sg13g2_decap_8
+XFILLER_28_47 VDD VSS sg13g2_decap_8
+XFILLER_5_18 VDD VSS sg13g2_fill_2
+XFILLER_5_29 VDD VSS sg13g2_fill_2
+XFILLER_15_0 VDD VSS sg13g2_fill_2
+Xgen_tdc_dly\[25\].u_tdc_dly _330_/B _229_/B VDD VSS sg13g2_buf_1
+Xclkbuf_3_3__f_clk_ref_i _447_/CLK clkbuf_0_clk_ref_i/X VDD VSS sg13g2_buf_16
+Xrebuffer33 _262_/A _371_/B VDD VSS sg13g2_buf_1
+XFILLER_15_92 VDD VSS sg13g2_decap_4
+XFILLER_17_114 VDD VSS sg13g2_decap_8
+X_454_ _454_/Q _456_/CLK _454_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+X_385_ _385_/Y _436_/Q _437_/Q VDD VSS sg13g2_nor2_1
+XFILLER_13_150 VDD VSS sg13g2_decap_4
+X_437_ _437_/Q _439_/CLK _437_/D fanout18/X VDD VSS sg13g2_dfrbpq_1
+X_368_ _380_/B _442_/Q _443_/Q _441_/Q VDD VSS sg13g2_o21ai_1
+X_299_ _423_/D _299_/A _299_/B VDD VSS sg13g2_and2_1
+XFILLER_22_27 VDD VSS sg13g2_decap_4
+XFILLER_10_142 VDD VSS sg13g2_fill_1
+XFILLER_6_124 VDD VSS sg13g2_fill_2
+XFILLER_6_146 VDD VSS sg13g2_decap_8
+Xdelaybuf_0_clk_div4 delaybuf_1_clk_div4/A clk_div4_i VDD VSS sg13g2_buf_8
+X_222_ _241_/B _423_/Q _424_/Q VDD VSS sg13g2_nor2_1
+XFILLER_3_138 VDD VSS sg13g2_decap_8
+X_205_ _457_/D _457_/Q VDD VSS sg13g2_inv_1
+XFILLER_0_108 VDD VSS sg13g2_decap_8
+Xgen_tdc_dly\[24\].u_tdc_dly _229_/B _321_/B VDD VSS sg13g2_buf_1
+XFILLER_30_27 VDD VSS sg13g2_decap_4
+XFILLER_20_60 VDD VSS sg13g2_decap_8
+XFILLER_26_104 VDD VSS sg13g2_fill_1
+XFILLER_26_115 VDD VSS sg13g2_fill_1
+Xrebuffer34 _284_/B _465_/A VDD VSS sg13g2_buf_1
+XFILLER_15_71 VDD VSS sg13g2_decap_8
+X_453_ _453_/Q _464_/CLK _453_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+X_384_ _384_/Y _359_/Y _372_/Y _383_/Y VDD VSS sg13g2_o21ai_1
+XFILLER_11_29 VDD VSS sg13g2_decap_4
+XFILLER_31_140 VDD VSS sg13g2_fill_2
+XFILLER_31_151 VDD VSS sg13g2_fill_1
+XFILLER_14_118 VDD VSS sg13g2_decap_8
+XFILLER_22_151 VDD VSS sg13g2_decap_4
+XFILLER_13_140 VDD VSS sg13g2_decap_4
+X_436_ _436_/Q _436_/CLK _436_/D fanout18/X VDD VSS sg13g2_dfrbpq_1
+X_367_ _381_/D _442_/Q _443_/Q VDD VSS sg13g2_or2_1
+X_298_ _422_/D _299_/A _298_/B VDD VSS sg13g2_and2_1
+XFILLER_3_85 VDD VSS sg13g2_fill_1
+XFILLER_10_154 VDD VSS sg13g2_fill_2
+XFILLER_12_72 VDD VSS sg13g2_decap_8
+XFILLER_5_0 VDD VSS sg13g2_decap_8
+XFILLER_6_114 VDD VSS sg13g2_decap_4
+X_221_ _241_/A _425_/Q _238_/A VDD VSS sg13g2_nor2_1
+Xgen_tdc_dly\[23\].u_tdc_dly _321_/B _320_/B VDD VSS sg13g2_buf_1
+X_419_ _419_/Q _422_/CLK _419_/D fanout25/X VDD VSS sg13g2_dfrbpq_1
+XFILLER_0_97 VDD VSS sg13g2_decap_4
+XFILLER_2_150 VDD VSS sg13g2_decap_4
+Xu_tdc_gate _293_/B u_tdc_gate/A _299_/A VDD VSS sg13g2_and2_1
+XFILLER_9_95 VDD VSS sg13g2_decap_8
+XFILLER_9_40 VDD VSS sg13g2_decap_8
+XFILLER_28_27 VDD VSS sg13g2_decap_4
+XFILLER_18_93 VDD VSS sg13g2_decap_4
+XFILLER_15_2 VDD VSS sg13g2_fill_1
+XFILLER_20_72 VDD VSS sg13g2_fill_1
+XFILLER_29_70 VDD VSS sg13g2_fill_2
+Xrebuffer35 _240_/B _465_/A VDD VSS sg13g2_buf_1
+XFILLER_17_149 VDD VSS sg13g2_decap_8
+X_452_ _452_/Q _464_/CLK _452_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+X_383_ _383_/Y _383_/A _383_/B _383_/C VDD VSS sg13g2_nor3_1
+Xgen_tdc_dly\[22\].u_tdc_dly _320_/B _319_/B VDD VSS sg13g2_buf_1
+X_435_ _435_/Q _436_/CLK _435_/D fanout18/X VDD VSS sg13g2_dfrbpq_1
+X_366_ _381_/C _442_/Q _443_/Q _444_/Q VDD VSS sg13g2_a21o_1
+X_297_ _421_/D _299_/A _297_/B VDD VSS sg13g2_and2_1
+XFILLER_9_123 VDD VSS sg13g2_decap_4
+XFILLER_10_133 VDD VSS sg13g2_decap_8
+XFILLER_6_126 VDD VSS sg13g2_fill_1
+X_220_ _238_/A _423_/Q _424_/Q VDD VSS sg13g2_and2_1
+XFILLER_17_18 VDD VSS sg13g2_fill_2
+XFILLER_17_29 VDD VSS sg13g2_fill_2
+X_418_ _418_/Q _449_/CLK _418_/D fanout25/X VDD VSS sg13g2_dfrbpq_1
+X_349_ _360_/C _349_/A _349_/B VDD VSS sg13g2_nor2_2
+XFILLER_0_21 VDD VSS sg13g2_decap_8
+XFILLER_0_76 VDD VSS sg13g2_decap_8
+XFILLER_9_74 VDD VSS sg13g2_decap_8
+Xclkbuf_2_2__f_clk_div4_i_regs _464_/CLK clkbuf_0_clk_div4_i_regs/X VDD VSS sg13g2_buf_16
+XFILLER_20_84 VDD VSS sg13g2_decap_8
+XFILLER_29_93 VDD VSS sg13g2_fill_1
+XFILLER_25_18 VDD VSS sg13g2_fill_2
+XFILLER_17_128 VDD VSS sg13g2_decap_8
+Xgen_tdc_dly\[21\].u_tdc_dly _319_/B _316_/B VDD VSS sg13g2_buf_1
+Xoutput4 dco_cnt_gray_o[0] _465_/X VDD VSS sg13g2_buf_1
+X_451_ _451_/Q _463_/CLK _451_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+X_382_ _464_/D _464_/Q _382_/B VDD VSS sg13g2_xnor2_1
+XFILLER_31_142 VDD VSS sg13g2_fill_1
+X_434_ _434_/Q _439_/CLK _434_/D fanout18/X VDD VSS sg13g2_dfrbpq_1
+X_365_ _380_/A _442_/Q _443_/Q VDD VSS sg13g2_nand2_1
+X_296_ _420_/D _299_/A _296_/B VDD VSS sg13g2_and2_1
+XFILLER_9_102 VDD VSS sg13g2_decap_8
+XFILLER_3_21 VDD VSS sg13g2_decap_8
+XFILLER_12_63 VDD VSS sg13g2_fill_1
+X_417_ _417_/Q _417_/CLK _417_/D fanout25/X VDD VSS sg13g2_dfrbpq_1
+X_348_ _353_/B _447_/Q _446_/Q VDD VSS sg13g2_nor2_1
+X_279_ _279_/Y _277_/Y _287_/B _291_/B VDD VSS sg13g2_a21oi_1
+XFILLER_23_73 VDD VSS sg13g2_decap_8
+XFILLER_31_9 VDD VSS sg13g2_fill_2
+XFILLER_29_126 VDD VSS sg13g2_fill_1
+Xgen_tdc_dly\[20\].u_tdc_dly _316_/B _315_/B VDD VSS sg13g2_buf_1
+XFILLER_6_32 VDD VSS sg13g2_fill_2
+XFILLER_15_30 VDD VSS sg13g2_fill_1
+XFILLER_15_85 VDD VSS sg13g2_decap_8
+XFILLER_17_107 VDD VSS sg13g2_decap_8
+XFILLER_31_51 VDD VSS sg13g2_decap_4
+Xdelaybuf_3_clk_div4 delaybuf_3_clk_div4/X delaybuf_3_clk_div4/A VDD VSS sg13g2_buf_8
+Xoutput5 dco_cnt_gray_o[1] _450_/Q VDD VSS sg13g2_buf_1
+X_450_ _450_/Q _464_/CLK _450_/D fanout22/X VDD VSS sg13g2_dfrbpq_1
+X_381_ _383_/C _381_/A _381_/B _381_/C _381_/D VDD VSS sg13g2_and4_1
+XFILLER_26_84 VDD VSS sg13g2_decap_4
+X_433_ _433_/Q _436_/CLK _433_/D fanout18/X VDD VSS sg13g2_dfrbpq_1
+XFILLER_13_154 VDD VSS sg13g2_fill_2
+X_364_ _372_/B _381_/B _381_/A _364_/C VDD VSS sg13g2_nand3b_1
+X_295_ _460_/D _460_/Q _295_/B VDD VSS sg13g2_xnor2_1
+XFILLER_10_102 VDD VSS sg13g2_fill_2
+XFILLER_12_86 VDD VSS sg13g2_decap_4
+XFILLER_6_139 VDD VSS sg13g2_decap_8
+X_416_ _416_/Q _417_/CLK _416_/D fanout25/X VDD VSS sg13g2_dfrbpq_1
+X_347_ _353_/A _447_/Q _448_/Q VDD VSS sg13g2_and2_1
+X_278_ _287_/B _278_/A _278_/B VDD VSS sg13g2_nor2_1
+XFILLER_3_0 VDD VSS sg13g2_decap_8
+XFILLER_9_54 VDD VSS sg13g2_decap_4
+XFILLER_20_20 VDD VSS sg13g2_decap_4
+XFILLER_20_97 VDD VSS sg13g2_decap_4
+XFILLER_6_77 VDD VSS sg13g2_decap_4
+Xoutput6 dco_cnt_gray_o[2] _451_/Q VDD VSS sg13g2_buf_1
+X_380_ _383_/B _380_/A _380_/B _380_/C _394_/B VDD VSS sg13g2_and4_1
+XFILLER_31_111 VDD VSS sg13g2_decap_8
+XFILLER_31_122 VDD VSS sg13g2_fill_1
+.ends
+
+* NEELSHIN V1 Custom Analog Sub-Macro CDL (neelshin_ams_ana) - IHP SG13G2
+
+.SUBCKT neelshin_lvlshift VDD VDDA VSS IN_LV OUT_HV OUT_HV_B
+Mip IN_LV_B IN_LV VDD  VDD  sg13_lv_pmos w=0.8u l=0.13u
+Min IN_LV_B IN_LV VSS  VSS  sg13_lv_nmos w=0.4u l=0.13u
+Mn1 N_B     IN_LV   VSS  VSS  sg13_hv_nmos w=2.0u l=0.45u
+Mn2 N_P     IN_LV_B VSS  VSS  sg13_hv_nmos w=2.0u l=0.45u
+Mp1 N_B     N_P     VDDA VDDA sg13_hv_pmos w=0.5u l=1.00u
+Mp2 N_P     N_B     VDDA VDDA sg13_hv_pmos w=0.5u l=1.00u
+Mb1p OUT_HV   N_B    VDDA VDDA sg13_hv_pmos w=2.0u l=0.45u
+Mb1n OUT_HV   N_B    VSS  VSS  sg13_hv_nmos w=1.0u l=0.45u
+Mb2p OUT_HV_B OUT_HV VDDA VDDA sg13_hv_pmos w=2.0u l=0.45u
+Mb2n OUT_HV_B OUT_HV VSS  VSS  sg13_hv_nmos w=1.0u l=0.45u
+.ENDS neelshin_lvlshift
+
+.SUBCKT neelshin_hv_ota VDDA VSS INP INN VOUT VBIAS_P EN_HV EN_HV_B
+Men   TAIL_S EN_HV_B VDDA   VDDA sg13_hv_pmos w=16.0u l=0.45u
+Mtail TAIL   VBIAS_P TAIL_S VDDA sg13_hv_pmos w=8.0u  l=1.00u
+Mp1   N_M    INP     TAIL   VDDA sg13_hv_pmos w=24.0u l=0.80u
+Mp2   VOUT   INN     TAIL   VDDA sg13_hv_pmos w=24.0u l=0.80u
+Mn1   N_M    N_M     NS_COM VSS  sg13_hv_nmos w=4.0u  l=1.50u
+Mn2   VOUT   N_M     NS_COM VSS  sg13_hv_nmos w=4.0u  l=1.50u
+Men_n NS_COM EN_HV   VSS    VSS  sg13_hv_nmos w=8.0u  l=0.45u
+.ENDS neelshin_hv_ota
+
+.SUBCKT neelshin_bandgap VDDA VSS EN_HV EN_HV_B VREF_OUT VBE_OUT VG_BG
+X_ota VDDA VSS R2B_3 R2A_3 VG_BG VG_BG EN_HV EN_HV_B neelshin_hv_ota
+Moff    VG_BG  EN_HV  VDDA  VDDA sg13_hv_pmos w=2.0u  l=0.45u
+Msu_off SU_N   EN_HV  VDDA  VDDA sg13_hv_pmos w=1.0u  l=0.45u
+Msu_p   SU_N   VG_BG  VDDA  VDDA sg13_hv_pmos w=12.0u l=1.00u
+Rsu     SU_N   SU_B   VSS        rhigh w=0.5u l=40.0u m=1
+Msu_en  SU_B   EN_HV  VSS   VSS  sg13_hv_nmos w=1.0u  l=0.45u
+Msu_ip  SU_DRV SU_N   VDDA  VDDA sg13_hv_pmos w=1.0u  l=1.00u
+Msu_in  SU_DRV SU_N   VSS   VSS  sg13_hv_nmos w=3.0u  l=0.45u
+Msu_inj VG_BG  SU_DRV VSS   VSS  sg13_hv_nmos w=1.0u  l=0.45u
+Cbg     VG_BG  VDDA              cap_cmim w=16.0u l=16.0u m=1
+Mm1     VBE_OUT  VG_BG VDDA VDDA sg13_hv_pmos w=12.0u l=1.00u
+Mm2     VB       VG_BG VDDA VDDA sg13_hv_pmos w=12.0u l=1.00u
+Mm3     VREF_OUT VG_BG VDDA VDDA sg13_hv_pmos w=12.0u l=1.00u
+Qq1     VSS VSS VBE_OUT pnpMPA a=2p p=6u m=1
+Qq2_0   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_1   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_2   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_3   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_4   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_5   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_6   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_7   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Rr1     VB      E8    VSS rhigh w=1.0u l=7.35u m=1
+Rr2a_0  VBE_OUT R2A_1 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_1  R2A_1   R2A_2 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_2  R2A_2   R2A_3 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_3  R2A_3   R2A_4 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_4  R2A_4   R2A_5 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_5  R2A_5   R2A_6 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_6  R2A_6   VSS   VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_0  VB      R2B_1 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_1  R2B_1   R2B_2 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_2  R2B_2   R2B_3 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_3  R2B_3   R2B_4 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_4  R2B_4   R2B_5 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_5  R2B_5   R2B_6 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_6  R2B_6   VSS   VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_0   VREF_OUT R3_1 VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_1   R3_1     R3_2 VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_2   R3_2     R3_3 VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_3   R3_3     VSS  VSS rhigh w=1.0u l=3.95u m=1
+.ENDS neelshin_bandgap
+
+.SUBCKT neelshin_ldo_1v2 VDDA VSS VREF_IN VG_BG EN_HV EN_HV_B VREG_1V2
+X_ota VDDA VSS VFB VREF_IN VG_PASS VG_BG EN_HV EN_HV_B neelshin_hv_ota
+Moff    VG_PASS EN_HV VDDA VDDA sg13_hv_pmos w=2.0u  l=0.45u
+Rrz     VG_PASS C_MID VSS       rppd w=0.5u l=5.0u m=1
+Cc      C_MID   VREG_1V2        cap_cmim w=22.0u l=22.0u m=1
+Mpass_0  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_1  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_2  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_3  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_4  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_5  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_6  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_7  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_8  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_9  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_10 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_11 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_12 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_13 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_14 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_15 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Rft0 VREG_1V2 FT1 VSS rhigh w=1.0u l=7.0u m=1
+Rft1 FT1      FT2 VSS rhigh w=1.0u l=7.0u m=1
+Rft2 FT2      FT3 VSS rhigh w=1.0u l=7.0u m=1
+Rft3 FT3      VFB VSS rhigh w=1.0u l=7.0u m=1
+Rfb0 VFB      FB1 VSS rhigh w=1.0u l=7.0u m=1
+Rfb1 FB1      FB2 VSS rhigh w=1.0u l=7.0u m=1
+Rfb2 FB2      FB3 VSS rhigh w=1.0u l=7.0u m=1
+Rfb3 FB3      VSS VSS rhigh w=1.0u l=7.0u m=1
+.ENDS neelshin_ldo_1v2
+
+.SUBCKT neelshin_cs_inv VDD VSS IN OUT VBP VBN
+Mhp PH  VBP VDD VDD sg13_lv_pmos w=1.0u l=0.50u
+Mp  OUT IN  PH  VDD sg13_lv_pmos w=1.0u l=0.25u
+Mn  OUT IN  NL  VSS sg13_lv_nmos w=0.5u l=0.25u
+Mhn NL  VBN VSS VSS sg13_lv_nmos w=0.5u l=0.50u
+Mcl VSS OUT VSS VSS sg13_lv_nmos w=2.0u l=0.60u
+.ENDS neelshin_cs_inv
+
+.SUBCKT neelshin_rosc_ana VDD VSS ROSC_EN SENS_MUX VBE_IN SENS_AIN ROSC_RAW
+Mmp   SENS_MUX_B SENS_MUX VDD VDD sg13_lv_pmos w=0.8u l=0.13u
+Mmn   SENS_MUX_B SENS_MUX VSS VSS sg13_lv_nmos w=0.4u l=0.13u
+Mtg0p VBE_IN   SENS_MUX   V_CTRL VDD sg13_lv_pmos w=1.0u l=0.13u
+Mtg0n VBE_IN   SENS_MUX_B V_CTRL VSS sg13_lv_nmos w=0.5u l=0.13u
+Mtg1p SENS_AIN SENS_MUX_B V_CTRL VDD sg13_lv_pmos w=1.0u l=0.13u
+Mtg1n SENS_AIN SENS_MUX   V_CTRL VSS sg13_lv_nmos w=0.5u l=0.13u
+Mvi   VBP    V_CTRL  N_DEG  VSS sg13_lv_nmos w=2.0u l=0.50u
+Rdeg  N_DEG  N_DEN   VSS        rppd w=0.5u l=30.0u m=1
+Mvien N_DEN  ROSC_EN VSS    VSS sg13_lv_nmos w=2.0u l=0.13u
+Mmp0  VBP VBP VDD VDD sg13_lv_pmos w=4.0u l=0.50u
+Mmp1  VBN VBP VDD VDD sg13_lv_pmos w=2.0u l=0.50u
+Mmn1  VBN VBN VSS VSS sg13_lv_nmos w=1.0u l=0.50u
+Mg_p1 N1  ROSC_EN VDD VDD sg13_lv_pmos w=1.0u l=0.25u
+Mg_p2 N1  N7      VDD VDD sg13_lv_pmos w=1.0u l=0.25u
+Mg_n1 N1  ROSC_EN NM0 VSS sg13_lv_nmos w=0.8u l=0.25u
+Mg_n2 NM0 N7      VSS VSS sg13_lv_nmos w=0.8u l=0.25u
+X_s1 VDD VSS N1 N2 VBP VBN neelshin_cs_inv
+X_s2 VDD VSS N2 N3 VBP VBN neelshin_cs_inv
+X_s3 VDD VSS N3 N4 VBP VBN neelshin_cs_inv
+X_s4 VDD VSS N4 N5 VBP VBN neelshin_cs_inv
+X_s5 VDD VSS N5 N6 VBP VBN neelshin_cs_inv
+X_s6 VDD VSS N6 N7 VBP VBN neelshin_cs_inv
+Mo1p OB       N7 VDD VDD sg13_lv_pmos w=1.2u l=0.13u
+Mo1n OB       N7 VSS VSS sg13_lv_nmos w=0.6u l=0.13u
+Mo2p ROSC_RAW OB VDD VDD sg13_lv_pmos w=2.4u l=0.13u
+Mo2n ROSC_RAW OB VSS VSS sg13_lv_nmos w=1.2u l=0.13u
+.ENDS neelshin_rosc_ana
+
+.SUBCKT neelshin_ams_ana VDD VDDA_1V8 VSS AMS_LDO_EN AMS_ROSC_EN AMS_SENS_MUX SENS_AIN VREG_1V2 VREF_TEST ROSC_RAW
+Morp1 OR_M      AMS_LDO_EN  VDD  VDD sg13_lv_pmos w=1.0u l=0.13u
+Morp2 BG_EN_B   AMS_ROSC_EN OR_M VDD sg13_lv_pmos w=1.0u l=0.13u
+Morn1 BG_EN_B   AMS_LDO_EN  VSS  VSS sg13_lv_nmos w=0.5u l=0.13u
+Morn2 BG_EN_B   AMS_ROSC_EN VSS  VSS sg13_lv_nmos w=0.5u l=0.13u
+Moip  BG_EN_LV  BG_EN_B     VDD  VDD sg13_lv_pmos w=1.0u l=0.13u
+Moin  BG_EN_LV  BG_EN_B     VSS  VSS sg13_lv_nmos w=0.5u l=0.13u
+X_ls_bg  VDD VDDA_1V8 VSS BG_EN_LV   BG_EN_HV  BG_EN_HV_B  neelshin_lvlshift
+X_ls_ldo VDD VDDA_1V8 VSS AMS_LDO_EN LDO_EN_HV LDO_EN_HV_B neelshin_lvlshift
+X_bg   VDDA_1V8 VSS BG_EN_HV BG_EN_HV_B VREF_TEST VBE_INT VG_BG neelshin_bandgap
+X_ldo  VDDA_1V8 VSS VREF_TEST VG_BG LDO_EN_HV LDO_EN_HV_B VREG_1V2 neelshin_ldo_1v2
+X_rosc VDD VSS AMS_ROSC_EN AMS_SENS_MUX VBE_INT SENS_AIN ROSC_RAW neelshin_rosc_ana
+.ENDS neelshin_ams_ana
+
+.SUBCKT neelshin_ams_top VDD VSS VDDA_1V8 VREG_1V2 clk_ref_i rst_n_i clk_div4_i ams_tdc_en_i ams_rosc_en_i ams_ldo_en_i ams_sens_mux_i sens_ain_i vref_test_o rosc_clk_o dco_cnt_gray_o[0] dco_cnt_gray_o[1] dco_cnt_gray_o[2] dco_cnt_gray_o[3] dco_cnt_gray_o[4] dco_cnt_gray_o[5] dco_cnt_gray_o[6] dco_cnt_gray_o[7] tdc_code_o[0] tdc_code_o[1] tdc_code_o[2] tdc_code_o[3] tdc_code_o[4]
+
+X_dig VDD VSS ams_rosc_en_i ams_tdc_en_i clk_div4_i clk_ref_i dco_cnt_gray_o[0] dco_cnt_gray_o[1] dco_cnt_gray_o[2] dco_cnt_gray_o[3] dco_cnt_gray_o[4] dco_cnt_gray_o[5] dco_cnt_gray_o[6] dco_cnt_gray_o[7] rosc_clk_o rosc_raw_int rst_n_i tdc_code_o[0] tdc_code_o[1] tdc_code_o[2] tdc_code_o[3] tdc_code_o[4] neelshin_ams_dig
+
+X_ana VDD VDDA_1V8 VSS ams_ldo_en_i ams_rosc_en_i ams_sens_mux_i sens_ain_i VREG_1V2 vref_test_o rosc_raw_int neelshin_ams_ana
+
+.ENDS neelshin_ams_top

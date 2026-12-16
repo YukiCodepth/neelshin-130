@@ -1,0 +1,16 @@
+09-Dec-2026 21:05:04 | INFO    | Your Klayout version is: KLayout 0.30.14 (required >= 0.30.5)
+09-Dec-2026 21:05:04 | INFO    | Running SG13G2 LVS checks on design /foss/designs/neelshin-130/macros/neelshin_ams/layout/neelshin_ams_ana.gds on cell neelshin_ams_ana
+09-Dec-2026 21:05:09 | INFO    | ==============================================================================
+09-Dec-2026 21:05:09 | INFO    | Important Summary
+09-Dec-2026 21:05:09 | INFO    | +------------------+--------------------------------------------------------------------------------------------------+
+09-Dec-2026 21:05:09 | INFO    | | Status           | PASS                                                                                             |
+09-Dec-2026 21:05:09 | INFO    | | Mode             | COMPARE                                                                                          |
+09-Dec-2026 21:05:09 | INFO    | | Outcome          | Comparison mode: PASS (netlists match).                                                          |
+09-Dec-2026 21:05:09 | INFO    | | Layout           | neelshin_ams_ana.gds                                                                             |
+09-Dec-2026 21:05:09 | INFO    | | Top Cell         | neelshin_ams_ana                                                                                 |
+09-Dec-2026 21:05:09 | INFO    | | Results Dir      | /foss/designs/neelshin-130/macros/neelshin_ams/verification/lvs/ana/neelshin_ams_ana.klayout.lvs |
+09-Dec-2026 21:05:09 | INFO    | | Warnings         | 0                                                                                                |
+09-Dec-2026 21:05:09 | INFO    | | Errors           | 0                                                                                                |
+09-Dec-2026 21:05:09 | INFO    | | Run Time (s)     | 4.244                                                                                            |
+09-Dec-2026 21:05:09 | INFO    | +------------------+--------------------------------------------------------------------------------------------------+
+09-Dec-2026 21:05:09 | INFO    | ==============================================================================

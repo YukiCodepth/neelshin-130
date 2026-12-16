@@ -1,0 +1,20 @@
+# EDA verification scratch runs (keep verification/CHECKSUMS.md5 & EM .s1p/.json/.png)
+verification/drc/
+verification/drc_*/
+verification/lvs_*/
+verification/rf/
+verification/rf_pex/
+verification/em/openems_run/
+
+# Unused template gm/Id lookup tables (~49 MB)
+scripts/sizing/data/*.mat
+
+# KPEX internal cache & intermediate run dir (keep netlist/pex/*_kpex_cc.spice)
+netlist/pex/.kpex_cache/
+netlist/pex/*__*/
+
+# Python & simulator scratch
+__pycache__/
+*.pyc
+*.log
+*.raw

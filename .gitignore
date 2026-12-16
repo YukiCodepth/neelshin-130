@@ -1,0 +1,24 @@
+# Local backups & release tarballs (distributed via GitHub Releases)
+submission/
+*.tar.gz
+*.zip
+
+# Heavy uncompressed intermediate & PDK GDS (>50 MB)
+flow/final/
+ip/sg13g2_io_custom/gds/*.gds
+*.drctmp.gds
+*.pre_ams_fix
+*.bak
+*.tmp
+
+# Transient EDA run & simulation artifacts
+runs/
+work/
+tmp/
+*.vcd
+*.raw
+*.spice.out
+__pycache__/
+*.pyc
+.DS_Store
+*~

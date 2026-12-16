@@ -1,0 +1,40 @@
+112. Printing statistics.
+
+=== neelshin_top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      136        - wires
+      158        - wire bits
+      135        - public wires
+      157        - public wire bits
+        6        - ports
+       28        - port bits
+       39 4.61E+05 cells
+        1        -   RM_IHPSG13_1P_64x16_c2
+        1        -   neelshin_ams_top
+        1        -   neelshin_dig_top
+        1        -   neelshin_rf_tx_top
+        8   115200   sg13g2_IOPadAnalog
+        1    14400   sg13g2_IOPadIOVdd
+        1    14400   sg13g2_IOPadIOVss
+        7   100800   sg13g2_IOPadIn
+        4    57600   sg13g2_IOPadInOut30mA
+        9   129600   sg13g2_IOPadOut30mA
+        1    14400   sg13g2_IOPadVdd
+        1    14400   sg13g2_IOPadVss
+        1        -   sg13g2_ip__jku
+        1        -   sg13g2_ip__jku_names
+        1    7.258   sg13g2_tiehi
+
+   Area for cell type \RM_IHPSG13_1P_64x16_c2 is unknown!
+   Area for cell type \neelshin_ams_top is unknown!
+   Area for cell type \neelshin_dig_top is unknown!
+   Area for cell type \neelshin_rf_tx_top is unknown!
+   Area for cell type \sg13g2_ip__jku is unknown!
+   Area for cell type \sg13g2_ip__jku_names is unknown!
+
+   Chip area for module '\neelshin_top': 460807.257600
+     of which used for sequential elements: 0.000000 (0.00%)
+

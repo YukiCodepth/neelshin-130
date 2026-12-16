@@ -1,0 +1,3785 @@
+*********************************************************
+*** NGSPICE file created by KLayout-PEX 0.11.1
+*** -----------------------------------------------------
+***     Extraction Engine: KPEX/2.5D
+***     Technology: ihp_sg13g2
+***     Date: 2026-12-09 14:04:41
+*********************************************************
+
+.SUBCKT neelshin_rf_tx_top ACQ0 ACQ1 ACQ2 ACQ3 ACQ4 ACQ5 CLK_DIV4 DCO_DITH
++ PA_OUT_N PA_OUT_P PA_PWR0 PA_PWR1 PVT0 PVT1 PVT2 PVT3 PVT4 PVT5 RF_DCO_EN
++ RF_PA_EN sub! TANK_N TANK_P TRK0 TRK1 TRK2 TRK3 TRK4 TRK5 TRK6 TRK7 VDD_DCO
++ VDD_PA VSS
+X$1 \$I44 TRK7 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$2 \$I4 ACQ4 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$3 \$I23 TRK1 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$4 \$I2 ACQ2 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$5 \$I8 ACQ1 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$6 \$I21 DCO_DITH VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13
++ ad=1.36e-13 ps=1.48e-06 pd=1.48e-06
+X$7 \$I3 ACQ3 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$8 \$I22 TRK0 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$9 \$I5 ACQ5 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$10 \$I26 TRK4 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$11 \$I25 TRK3 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$12 \$I7 ACQ0 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$13 \$I24 TRK2 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$14 \$I19 TRK5 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$15 \$I37 TRK6 VSS sub! sg13_lv_nmos w=4e-07 l=1.3e-07 as=1.36e-13 ad=1.36e-13
++ ps=1.48e-06 pd=1.48e-06
+X$16 \$I7 ACQ0 VDD_DCO \$I6 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$17 \$I7 TANK_P \$I7 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=1.53e-13 ps=1.58e-06 pd=1.58e-06
+X$18 \$I7 TANK_N \$I7 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=1.53e-13 ps=1.58e-06 pd=1.58e-06
+X$19 \$I8 ACQ1 VDD_DCO \$I6 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$20 \$I8 TANK_P \$I8 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$21 \$I8 TANK_P \$I8 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$22 \$I8 TANK_N \$I8 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$23 \$I8 TANK_N \$I8 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$24 \$I2 ACQ2 VDD_DCO \$I6 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$25 \$I2 TANK_P \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$26 \$I2 TANK_P \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$27 \$I2 TANK_P \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$28 \$I2 TANK_P \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$29 \$I2 TANK_N \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$30 \$I2 TANK_N \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$31 \$I2 TANK_N \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$32 \$I2 TANK_N \$I2 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$33 \$I3 ACQ3 VDD_DCO \$I6 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$34 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$35 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$36 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$37 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$38 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$39 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$40 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$41 \$I3 TANK_P \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$42 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$43 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$44 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$45 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$46 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$47 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$48 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$49 \$I3 TANK_N \$I3 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$50 \$I4 ACQ4 VDD_DCO \$I6 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$51 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$52 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$53 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$54 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$55 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$56 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$57 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$58 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$59 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$60 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$61 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$62 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$63 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$64 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$65 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$66 \$I4 TANK_P \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$67 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$68 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$69 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$70 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$71 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$72 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$73 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$74 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$75 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$76 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$77 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$78 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$79 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$80 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$81 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$82 \$I4 TANK_N \$I4 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$83 \$I5 ACQ5 VDD_DCO \$I6 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$84 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$85 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$86 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$87 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$88 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$89 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$90 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$91 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$92 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$93 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$94 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$95 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$96 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$97 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$98 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$99 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$100 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$101 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$102 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$103 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$104 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$105 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$106 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$107 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$108 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$109 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$110 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$111 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$112 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$113 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$114 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$115 \$I5 TANK_P \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$116 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=1.53e-13
++ ad=8.55e-14 ps=1.58e-06 pd=8.3e-07
+X$117 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$118 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$119 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$120 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$121 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$122 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$123 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$124 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$125 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$126 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$127 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$128 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$129 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$130 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$131 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$132 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$133 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$134 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$135 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$136 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$137 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$138 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$139 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$140 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$141 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$142 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$143 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$144 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$145 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$146 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=8.55e-14 ps=8.3e-07 pd=8.3e-07
+X$147 \$I5 TANK_N \$I5 \$I6 sg13_lv_pmos w=4.5e-07 l=2.2e-07 as=8.55e-14
++ ad=1.53e-13 ps=8.3e-07 pd=1.58e-06
+X$148 \$I21 DCO_DITH VDD_DCO \$I20 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$149 \$I21 \$I18 \$I21 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=1.04e-13 ps=1.34e-06 pd=1.34e-06
+X$150 \$I21 \$I17 \$I21 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=1.04e-13 ps=1.34e-06 pd=1.34e-06
+X$151 \$I22 TRK0 VDD_DCO \$I20 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$152 \$I22 \$I18 \$I22 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=1.04e-13 ps=1.34e-06 pd=1.34e-06
+X$153 \$I22 \$I17 \$I22 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=1.04e-13 ps=1.34e-06 pd=1.34e-06
+X$154 \$I23 TRK1 VDD_DCO \$I20 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$155 \$I23 \$I18 \$I23 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$156 \$I23 \$I18 \$I23 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$157 \$I23 \$I17 \$I23 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$158 \$I23 \$I17 \$I23 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$159 \$I24 TRK2 VDD_DCO \$I20 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$160 \$I24 \$I18 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$161 \$I24 \$I18 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$162 \$I24 \$I18 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$163 \$I24 \$I18 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$164 \$I24 \$I17 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$165 \$I24 \$I17 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$166 \$I24 \$I17 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$167 \$I24 \$I17 \$I24 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$168 \$I25 TRK3 VDD_DCO \$I20 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$169 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$170 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$171 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$172 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$173 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$174 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$175 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$176 \$I25 \$I18 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$177 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$178 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$179 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$180 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$181 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$182 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$183 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$184 \$I25 \$I17 \$I25 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$185 \$I26 TRK4 VDD_DCO \$I20 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$186 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$187 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$188 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$189 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$190 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$191 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$192 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$193 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$194 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$195 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$196 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$197 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$198 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$199 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$200 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$201 \$I26 \$I18 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$202 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$203 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$204 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$205 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$206 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$207 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$208 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$209 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$210 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$211 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$212 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$213 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$214 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$215 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$216 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$217 \$I26 \$I17 \$I26 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$218 \$I19 TRK5 VDD_DCO \$I20 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$219 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$220 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$221 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$222 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$223 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$224 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$225 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$226 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$227 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$228 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$229 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$230 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$231 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$232 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$233 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$234 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$235 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$236 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$237 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$238 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$239 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$240 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$241 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$242 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$243 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$244 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$245 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$246 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$247 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$248 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$249 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$250 \$I19 \$I18 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$251 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$252 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$253 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$254 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$255 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$256 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$257 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$258 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$259 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$260 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$261 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$262 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$263 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$264 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$265 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$266 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$267 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$268 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$269 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$270 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$271 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$272 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$273 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$274 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$275 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$276 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$277 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$278 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$279 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$280 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$281 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$282 \$I19 \$I17 \$I19 \$I20 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$283 \$I37 TRK6 VDD_DCO \$I36 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$284 \$I44 TRK7 VDD_DCO \$I43 sg13_lv_pmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$285 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$286 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$287 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$288 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$289 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$290 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$291 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$292 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$293 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$294 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$295 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$296 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$297 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$298 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$299 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$300 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$301 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$302 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$303 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$304 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$305 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$306 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$307 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$308 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$309 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$310 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$311 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$312 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$313 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$314 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$315 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$316 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$317 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$318 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$319 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$320 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$321 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$322 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$323 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$324 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$325 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$326 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$327 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$328 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$329 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$330 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$331 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$332 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$333 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$334 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$335 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$336 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$337 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$338 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$339 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$340 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$341 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$342 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$343 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$344 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$345 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$346 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$347 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$348 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$349 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$350 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$351 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$352 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$353 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$354 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$355 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$356 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$357 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$358 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$359 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$360 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$361 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$362 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$363 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$364 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$365 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$366 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$367 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$368 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$369 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$370 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$371 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$372 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$373 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$374 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$375 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$376 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$377 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$378 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$379 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$380 \$I37 \$I18 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$381 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$382 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$383 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$384 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$385 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$386 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$387 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$388 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$389 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$390 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$391 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$392 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$393 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$394 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$395 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$396 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$397 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$398 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$399 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$400 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$401 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$402 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$403 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$404 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$405 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$406 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$407 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$408 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$409 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$410 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$411 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$412 \$I37 \$I17 \$I37 \$I36 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$413 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$414 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$415 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$416 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$417 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$418 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$419 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$420 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$421 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$422 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$423 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$424 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$425 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$426 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$427 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$428 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$429 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$430 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$431 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$432 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$433 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$434 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$435 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$436 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$437 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$438 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$439 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$440 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$441 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$442 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$443 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$444 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$445 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$446 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$447 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$448 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$449 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$450 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$451 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$452 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$453 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$454 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$455 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$456 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$457 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$458 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$459 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$460 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$461 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$462 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$463 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$464 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$465 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$466 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$467 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$468 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$469 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$470 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$471 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$472 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$473 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$474 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$475 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$476 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$477 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$478 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$479 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$480 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$481 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$482 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$483 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$484 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$485 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$486 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$487 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$488 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$489 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$490 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$491 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$492 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$493 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$494 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$495 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$496 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$497 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$498 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$499 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$500 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$501 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$502 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$503 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$504 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$505 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$506 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$507 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$508 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$509 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$510 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$511 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$512 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$513 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$514 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$515 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$516 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$517 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$518 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$519 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$520 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$521 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$522 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$523 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$524 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$525 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$526 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$527 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$528 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$529 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$530 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$531 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$532 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$533 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$534 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$535 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$536 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$537 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$538 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$539 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$540 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$541 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$542 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$543 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$544 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$545 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$546 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$547 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$548 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$549 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$550 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$551 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$552 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$553 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$554 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$555 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$556 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$557 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$558 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$559 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$560 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$561 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$562 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$563 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$564 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$565 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$566 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$567 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$568 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$569 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$570 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$571 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$572 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$573 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$574 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$575 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$576 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$577 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$578 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$579 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$580 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$581 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$582 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$583 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$584 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$585 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$586 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$587 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$588 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$589 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$590 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$591 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$592 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$593 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$594 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$595 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$596 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$597 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$598 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$599 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$600 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$601 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$602 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$603 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$604 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$605 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$606 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$607 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$608 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$609 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$610 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$611 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$612 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$613 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$614 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$615 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$616 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$617 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$618 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$619 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$620 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$621 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$622 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$623 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$624 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$625 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$626 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$627 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$628 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$629 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$630 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$631 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$632 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$633 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$634 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$635 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$636 \$I44 \$I18 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$637 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=1.04e-13
++ ad=5.9e-14 ps=1.34e-06 pd=7.4e-07
+X$638 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$639 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$640 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$641 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$642 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$643 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$644 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$645 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$646 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$647 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$648 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$649 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$650 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$651 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$652 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$653 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$654 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$655 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$656 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$657 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$658 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$659 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$660 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$661 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$662 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$663 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$664 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$665 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$666 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$667 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=5.9e-14 ps=7.4e-07 pd=7.4e-07
+X$668 \$I44 \$I17 \$I44 \$I43 sg13_lv_pmos w=2e-07 l=1.3e-07 as=5.9e-14
++ ad=1.04e-13 ps=7.4e-07 pd=1.34e-06
+X$669 LC|VCT \$I18 sub! rppd w=5e-07 l=4e-05 ps=0 b=0 m=1
+X$670 LC|VCT \$I17 sub! rppd w=5e-07 l=4e-05 ps=0 b=0 m=1
+X$673 VDD_DCO \$I6 ntap1
+X$674 VDD_DCO \$I6 ntap1
+X$675 VDD_DCO \$I6 ntap1
+X$676 VDD_DCO \$I6 ntap1
+X$677 VDD_DCO \$I6 ntap1
+X$678 VDD_DCO \$I6 ntap1
+X$679 VDD_DCO \$I6 ntap1
+X$680 VDD_DCO \$I6 ntap1
+X$681 VDD_DCO \$I20 ntap1
+X$682 VDD_DCO \$I20 ntap1
+X$683 VDD_DCO \$I20 ntap1
+X$684 VDD_DCO \$I20 ntap1
+X$685 VDD_DCO \$I20 ntap1
+X$686 VDD_DCO \$I20 ntap1
+X$687 VDD_DCO \$I20 ntap1
+X$688 VDD_DCO \$I20 ntap1
+X$689 VDD_DCO \$I20 ntap1
+X$690 VDD_DCO \$I36 ntap1
+X$691 VDD_DCO \$I36 ntap1
+X$692 VDD_DCO \$I36 ntap1
+X$693 VDD_DCO \$I36 ntap1
+X$694 VDD_DCO \$I36 ntap1
+X$695 VDD_DCO \$I43 ntap1
+X$696 VDD_DCO \$I43 ntap1
+X$697 VDD_DCO \$I43 ntap1
+X$698 VDD_DCO \$I43 ntap1
+X$699 VDD_DCO \$I43 ntap1
+X$700 VDD_DCO \$I43 ntap1
+X$701 VDD_DCO \$I43 ntap1
+X$702 VDD_DCO \$I43 ntap1
+X$703 VDD_DCO \$I43 ntap1
+X$704 VSS sub! ptap1
+X$705 VSS sub! ptap1
+X$706 VSS sub! ptap1
+X$707 VSS sub! ptap1
+X$708 VSS sub! ptap1
+X$709 VSS sub! ptap1
+X$710 VSS sub! ptap1
+X$711 VSS sub! ptap1
+X$712 VSS sub! ptap1
+X$713 VSS sub! ptap1
+X$714 VSS sub! ptap1
+X$715 VSS sub! ptap1
+X$716 VSS sub! ptap1
+X$717 VSS sub! ptap1
+X$718 VSS sub! ptap1
+X$719 VSS sub! ptap1
+X$720 VSS sub! ptap1
+X$721 VSS sub! ptap1
+X$722 VSS sub! ptap1
+X$723 VSS sub! ptap1
+X$724 VSS sub! ptap1
+X$725 VSS sub! ptap1
+X$726 VSS sub! ptap1
+X$727 VSS sub! ptap1
+X$728 VSS sub! ptap1
+X$729 VSS sub! ptap1
+X$730 VSS sub! ptap1
+X$731 VSS sub! ptap1
+X$732 VSS sub! ptap1
+X$733 VSS sub! ptap1
+X$734 VSS sub! ptap1
+X$735 CLK_DIV4 \$I64 VSS sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=4.08e-13 ps=3.08e-06 pd=3.08e-06
+X$736 \$I57 \$I56 VSS sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=2.28e-13 ps=3.08e-06 pd=1.58e-06
+X$737 VSS \$I56 \$I57 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=2.28e-13
++ ad=4.08e-13 ps=1.58e-06 pd=3.08e-06
+X$738 \$I56 B_OUT_P|CLK_IN \$I55 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07
++ as=4.08e-13 ad=2.28e-13 ps=3.08e-06 pd=1.58e-06
+X$739 \$I55 B_OUT_P|CLK_IN \$I56 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07
++ as=2.28e-13 ad=4.08e-13 ps=1.58e-06 pd=3.08e-06
+X$740 \$I55 \$I54 VSS sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=2.28e-13 ps=3.08e-06 pd=1.58e-06
+X$741 VSS \$I54 \$I55 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=2.28e-13
++ ad=4.08e-13 ps=1.58e-06 pd=3.08e-06
+X$742 \$I59 \$I64 VSS sub! sg13_lv_nmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=2.72e-13 ps=2.28e-06 pd=2.28e-06
+X$743 \$I54 \$I63 VSS sub! sg13_lv_nmos w=8e-07 l=1.3e-07 as=2.72e-13
++ ad=1.52e-13 ps=2.28e-06 pd=1.18e-06
+X$744 VSS \$I63 \$I54 sub! sg13_lv_nmos w=8e-07 l=1.3e-07 as=1.52e-13
++ ad=2.72e-13 ps=1.18e-06 pd=2.28e-06
+X$745 \$I58 \$I63 VSS sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=2.28e-13 ps=3.08e-06 pd=1.58e-06
+X$746 VSS \$I63 \$I58 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=2.28e-13
++ ad=4.08e-13 ps=1.58e-06 pd=3.08e-06
+X$747 \$I61 \$I58 \$I60 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=4.08e-13 ps=3.08e-06 pd=3.08e-06
+X$748 \$I63 B_OUT_P|CLK_IN \$I57 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07
++ as=4.08e-13 ad=2.28e-13 ps=3.08e-06 pd=1.58e-06
+X$749 \$I57 B_OUT_P|CLK_IN \$I63 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07
++ as=2.28e-13 ad=4.08e-13 ps=1.58e-06 pd=3.08e-06
+X$750 \$I60 \$I59 VSS sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=4.08e-13 ps=3.08e-06 pd=3.08e-06
+X$751 \$I62 \$I61 VSS sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=4.08e-13 ps=3.08e-06 pd=3.08e-06
+X$752 \$I64 \$I58 \$I62 sub! sg13_lv_nmos w=1.2e-06 l=1.3e-07 as=4.08e-13
++ ad=4.08e-13 ps=3.08e-06 pd=3.08e-06
+X$753 \$I64 \$I61 VDD_DCO \$I68 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=5.44e-13
++ ad=5.44e-13 ps=3.88e-06 pd=3.88e-06
+X$754 \$I61 \$I58 VDD_DCO \$I68 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=5.44e-13
++ ad=5.44e-13 ps=3.88e-06 pd=3.88e-06
+X$755 CLK_DIV4 \$I64 VDD_DCO \$I68 sg13_lv_pmos w=2.4e-06 l=1.3e-07 as=8.16e-13
++ ad=8.16e-13 ps=5.48e-06 pd=5.48e-06
+X$756 \$I59 \$I58 \$I66 \$I68 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=5.44e-13
++ ad=5.44e-13 ps=3.88e-06 pd=3.88e-06
+X$757 \$I65 \$I63 VDD_DCO \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=5.44e-13
++ ad=3.04e-13 ps=3.88e-06 pd=1.98e-06
+X$758 VDD_DCO \$I63 \$I65 \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=3.04e-13
++ ad=5.44e-13 ps=1.98e-06 pd=3.88e-06
+X$759 \$I66 \$I64 VDD_DCO \$I68 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=5.44e-13
++ ad=5.44e-13 ps=3.88e-06 pd=3.88e-06
+X$760 \$I54 B_OUT_P|CLK_IN \$I65 \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07
++ as=5.44e-13 ad=3.04e-13 ps=3.88e-06 pd=1.98e-06
+X$761 \$I65 B_OUT_P|CLK_IN \$I54 \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07
++ as=3.04e-13 ad=5.44e-13 ps=1.98e-06 pd=3.88e-06
+X$762 \$I58 \$I63 VDD_DCO \$I67 sg13_lv_pmos w=2.4e-06 l=1.3e-07 as=8.16e-13
++ ad=4.56e-13 ps=5.48e-06 pd=2.78e-06
+X$763 VDD_DCO \$I63 \$I58 \$I67 sg13_lv_pmos w=2.4e-06 l=1.3e-07 as=4.56e-13
++ ad=8.16e-13 ps=2.78e-06 pd=5.48e-06
+X$764 \$I56 B_OUT_P|CLK_IN VDD_DCO \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07
++ as=5.44e-13 ad=3.04e-13 ps=3.88e-06 pd=1.98e-06
+X$765 VDD_DCO B_OUT_P|CLK_IN \$I56 \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07
++ as=3.04e-13 ad=5.44e-13 ps=1.98e-06 pd=3.88e-06
+X$766 \$I63 \$I56 VDD_DCO \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=5.44e-13
++ ad=3.04e-13 ps=3.88e-06 pd=1.98e-06
+X$767 VDD_DCO \$I56 \$I63 \$I67 sg13_lv_pmos w=1.6e-06 l=1.3e-07 as=3.04e-13
++ ad=5.44e-13 ps=1.98e-06 pd=3.88e-06
+X$768 VDD_DCO \$I68 ntap1
+X$769 VDD_DCO \$I68 ntap1
+X$770 VDD_DCO \$I67 ntap1
+X$771 VDD_DCO \$I67 ntap1
+X$772 VDD_DCO \$I67 ntap1
+X$773 VSS sub! ptap1
+X$774 VSS sub! ptap1
+X$775 VSS sub! ptap1
+X$776 VSS sub! ptap1
+X$777 VSS sub! ptap1
+X$778 \$I80 RF_PA_EN VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13
++ ad=1.7e-13 ps=1.68e-06 pd=1.68e-06
+X$779 \$I78 RF_PA_EN \$I75 sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$780 \$I75 PA_PWR0 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$781 \$I79 \$I78 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13 ad=1.7e-13
++ ps=1.68e-06 pd=1.68e-06
+X$782 \$I76 RF_PA_EN \$I74 sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$783 \$I74 PA_PWR1 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$784 \$I77 \$I76 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13 ad=1.7e-13
++ ps=1.68e-06 pd=1.68e-06
+X$785 \$I85 \$I88 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13 ad=3.8e-13
++ ps=4.68e-06 pd=2.38e-06
+X$786 VSS \$I88 \$I85 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$787 \$I85 \$I88 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$788 VSS \$I88 \$I85 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=6.8e-13
++ ps=2.38e-06 pd=4.68e-06
+X$789 B_OUT_P|CLK_IN \$I85 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$790 VSS \$I85 B_OUT_P|CLK_IN sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$791 B_OUT_P|CLK_IN \$I85 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$792 VSS \$I85 B_OUT_P|CLK_IN sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$793 B_OUT_P|CLK_IN \$I85 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$794 VSS \$I85 B_OUT_P|CLK_IN sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$795 \$I86 \$I87 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13 ad=3.8e-13
++ ps=4.68e-06 pd=2.38e-06
+X$796 VSS \$I87 \$I86 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$797 \$I86 \$I87 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$798 VSS \$I87 \$I86 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=6.8e-13
++ ps=2.38e-06 pd=4.68e-06
+X$799 \$I90 \$I86 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13 ad=3.8e-13
++ ps=4.68e-06 pd=2.38e-06
+X$800 VSS \$I86 \$I90 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$801 \$I90 \$I86 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$802 VSS \$I86 \$I90 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$803 \$I90 \$I86 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=3.8e-13
++ ps=2.38e-06 pd=2.38e-06
+X$804 VSS \$I86 \$I90 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13 ad=6.8e-13
++ ps=2.38e-06 pd=4.68e-06
+X$805 \$I105 \$I90 \$I101 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$806 \$I95 B_OUT_P|CLK_IN \$I91 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$807 \$I91 RF_PA_EN VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$808 \$I101 RF_PA_EN VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$809 \$I96 \$I95 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$810 \$I106 \$I105 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$811 \$I98 B_OUT_P|CLK_IN VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$812 \$I108 \$I90 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$813 \$I98 \$I80 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13 ad=3.4e-13
++ ps=2.68e-06 pd=2.68e-06
+X$814 \$I108 \$I80 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$815 \$I107 \$I108 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$816 \$I97 \$I98 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13 ad=6.8e-13
++ ps=4.68e-06 pd=4.68e-06
+X$817 PA_OUT_P \$I96 VSS sub! sg13_lv_nmos w=1.75e-06 l=1.3e-07 as=5.95e-13
++ ad=3.325e-13 ps=4.18e-06 pd=2.13e-06
+X$818 VSS \$I96 PA_OUT_P sub! sg13_lv_nmos w=1.75e-06 l=1.3e-07 as=3.325e-13
++ ad=5.95e-13 ps=2.13e-06 pd=4.18e-06
+X$819 PA_OUT_N \$I106 VSS sub! sg13_lv_nmos w=1.75e-06 l=1.3e-07 as=5.95e-13
++ ad=3.325e-13 ps=4.18e-06 pd=2.13e-06
+X$820 VSS \$I106 PA_OUT_N sub! sg13_lv_nmos w=1.75e-06 l=1.3e-07 as=3.325e-13
++ ad=5.95e-13 ps=2.13e-06 pd=4.18e-06
+X$821 \$I115 B_OUT_P|CLK_IN \$I114 sub! sg13_lv_nmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$822 \$I114 \$I79 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$823 \$I117 \$I115 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$824 \$I118 B_OUT_P|CLK_IN VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$825 \$I118 \$I78 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$826 \$I116 \$I118 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$827 PA_OUT_P \$I117 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=5.1e-13
++ ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$828 VSS \$I117 PA_OUT_P sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$829 PA_OUT_P \$I117 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$830 \$I125 \$I90 \$I124 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$831 \$I124 \$I79 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$832 \$I126 \$I125 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$833 \$I128 \$I90 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$834 \$I128 \$I78 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$835 \$I127 \$I128 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$836 PA_OUT_N \$I126 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=5.1e-13
++ ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$837 VSS \$I126 PA_OUT_N sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$838 PA_OUT_N \$I126 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$839 \$I135 B_OUT_P|CLK_IN \$I134 sub! sg13_lv_nmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$840 \$I134 \$I77 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$841 \$I136 \$I135 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$842 \$I137 B_OUT_P|CLK_IN VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$843 \$I137 \$I76 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$844 \$I138 \$I137 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$845 PA_OUT_P \$I136 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=5.1e-13
++ ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$846 VSS \$I136 PA_OUT_P sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$847 PA_OUT_P \$I136 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$848 VSS \$I136 PA_OUT_P sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$849 PA_OUT_P \$I136 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$850 VSS \$I136 PA_OUT_P sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$851 \$I145 \$I90 \$I141 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$852 \$I141 \$I77 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$853 \$I146 \$I145 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$854 \$I147 \$I90 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$855 \$I147 \$I76 VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$856 \$I148 \$I147 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$857 PA_OUT_N \$I146 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=5.1e-13
++ ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$858 VSS \$I146 PA_OUT_N sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$859 PA_OUT_N \$I146 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$860 VSS \$I146 PA_OUT_N sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$861 PA_OUT_N \$I146 VSS sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$862 VSS \$I146 PA_OUT_N sub! sg13_lv_nmos w=1.5e-06 l=1.3e-07 as=2.85e-13
++ ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$863 \$I80 RF_PA_EN VDD_PA \$I81 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$864 \$I78 RF_PA_EN VDD_PA \$I81 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$865 \$I78 PA_PWR0 VDD_PA \$I81 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$866 \$I79 \$I78 VDD_PA \$I81 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$867 \$I76 RF_PA_EN VDD_PA \$I81 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$868 \$I76 PA_PWR1 VDD_PA \$I81 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$869 \$I77 \$I76 VDD_PA \$I81 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$870 \$I85 \$I88 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$871 VDD_PA \$I88 \$I85 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$872 \$I85 \$I88 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$873 VDD_PA \$I88 \$I85 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$874 \$I85 \$I88 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$875 VDD_PA \$I88 \$I85 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$876 \$I85 \$I88 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$877 VDD_PA \$I88 \$I85 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$878 B_OUT_P|CLK_IN \$I85 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$879 VDD_PA \$I85 B_OUT_P|CLK_IN \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$880 B_OUT_P|CLK_IN \$I85 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$881 VDD_PA \$I85 B_OUT_P|CLK_IN \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$882 B_OUT_P|CLK_IN \$I85 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$883 VDD_PA \$I85 B_OUT_P|CLK_IN \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$884 B_OUT_P|CLK_IN \$I85 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$885 VDD_PA \$I85 B_OUT_P|CLK_IN \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$886 B_OUT_P|CLK_IN \$I85 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$887 VDD_PA \$I85 B_OUT_P|CLK_IN \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$888 B_OUT_P|CLK_IN \$I85 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$889 VDD_PA \$I85 B_OUT_P|CLK_IN \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$890 \$I86 \$I87 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$891 VDD_PA \$I87 \$I86 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$892 \$I86 \$I87 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$893 VDD_PA \$I87 \$I86 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$894 \$I86 \$I87 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$895 VDD_PA \$I87 \$I86 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$896 \$I86 \$I87 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$897 VDD_PA \$I87 \$I86 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$898 \$I90 \$I86 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$899 VDD_PA \$I86 \$I90 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$900 \$I90 \$I86 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$901 VDD_PA \$I86 \$I90 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$902 \$I90 \$I86 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$903 VDD_PA \$I86 \$I90 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$904 \$I90 \$I86 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$905 VDD_PA \$I86 \$I90 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$906 \$I90 \$I86 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$907 VDD_PA \$I86 \$I90 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$908 \$I90 \$I86 VDD_PA \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$909 VDD_PA \$I86 \$I90 \$I89 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$910 \$I95 B_OUT_P|CLK_IN VDD_PA \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$911 \$I105 \$I90 VDD_PA \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$912 \$I115 B_OUT_P|CLK_IN VDD_PA \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$913 \$I115 \$I79 VDD_PA \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$914 \$I95 RF_PA_EN VDD_PA \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$915 \$I105 RF_PA_EN VDD_PA \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$916 \$I117 \$I115 VDD_PA \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$917 VDD_PA \$I115 \$I117 \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$918 \$I106 \$I105 VDD_PA \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$919 VDD_PA \$I105 \$I106 \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$920 \$I96 \$I95 VDD_PA \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$921 VDD_PA \$I95 \$I96 \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$922 \$I109 \$I90 VDD_PA \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$923 VDD_PA \$I90 \$I109 \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$924 \$I119 B_OUT_P|CLK_IN VDD_PA \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$925 VDD_PA B_OUT_P|CLK_IN \$I119 \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$926 \$I99 B_OUT_P|CLK_IN VDD_PA \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$927 VDD_PA B_OUT_P|CLK_IN \$I99 \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$928 \$I108 \$I80 \$I109 \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$929 \$I109 \$I80 \$I108 \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$930 \$I118 \$I78 \$I119 \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$931 \$I119 \$I78 \$I118 \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$932 \$I98 \$I80 \$I99 \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$933 \$I99 \$I80 \$I98 \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$934 \$I107 \$I108 VDD_PA \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$935 VDD_PA \$I108 \$I107 \$I110 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$936 \$I97 \$I98 VDD_PA \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$937 VDD_PA \$I98 \$I97 \$I100 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$938 \$I116 \$I118 VDD_PA \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$939 VDD_PA \$I118 \$I116 \$I120 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$940 PA_OUT_N \$I107 VDD_PA \$I110 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=5.95e-13 ad=3.325e-13 ps=4.18e-06 pd=2.13e-06
+X$941 VDD_PA \$I107 PA_OUT_N \$I110 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=3.325e-13 ad=3.325e-13 ps=2.13e-06 pd=2.13e-06
+X$942 PA_OUT_N \$I107 VDD_PA \$I110 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=3.325e-13 ad=3.325e-13 ps=2.13e-06 pd=2.13e-06
+X$943 VDD_PA \$I107 PA_OUT_N \$I110 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=3.325e-13 ad=5.95e-13 ps=2.13e-06 pd=4.18e-06
+X$944 PA_OUT_P \$I97 VDD_PA \$I100 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=5.95e-13 ad=3.325e-13 ps=4.18e-06 pd=2.13e-06
+X$945 VDD_PA \$I97 PA_OUT_P \$I100 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=3.325e-13 ad=3.325e-13 ps=2.13e-06 pd=2.13e-06
+X$946 PA_OUT_P \$I97 VDD_PA \$I100 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=3.325e-13 ad=3.325e-13 ps=2.13e-06 pd=2.13e-06
+X$947 VDD_PA \$I97 PA_OUT_P \$I100 sg13_lv_pmos w=1.75e-06 l=1.3e-07
++ as=3.325e-13 ad=5.95e-13 ps=2.13e-06 pd=4.18e-06
+X$948 PA_OUT_P \$I116 VDD_PA \$I120 sg13_lv_pmos w=1.5e-06 l=1.3e-07 as=5.1e-13
++ ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$949 VDD_PA \$I116 PA_OUT_P \$I120 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$950 PA_OUT_P \$I116 VDD_PA \$I120 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$951 VDD_PA \$I116 PA_OUT_P \$I120 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$952 PA_OUT_P \$I116 VDD_PA \$I120 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$953 VDD_PA \$I116 PA_OUT_P \$I120 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$954 \$I125 \$I90 VDD_PA \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$955 \$I125 \$I79 VDD_PA \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$956 \$I126 \$I125 VDD_PA \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$957 VDD_PA \$I125 \$I126 \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$958 \$I129 \$I90 VDD_PA \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$959 VDD_PA \$I90 \$I129 \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$960 \$I128 \$I78 \$I129 \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$961 \$I129 \$I78 \$I128 \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$962 \$I127 \$I128 VDD_PA \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$963 VDD_PA \$I128 \$I127 \$I130 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$964 PA_OUT_N \$I127 VDD_PA \$I130 sg13_lv_pmos w=1.5e-06 l=1.3e-07 as=5.1e-13
++ ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$965 VDD_PA \$I127 PA_OUT_N \$I130 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$966 PA_OUT_N \$I127 VDD_PA \$I130 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$967 VDD_PA \$I127 PA_OUT_N \$I130 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$968 PA_OUT_N \$I127 VDD_PA \$I130 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$969 VDD_PA \$I127 PA_OUT_N \$I130 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$970 \$I135 B_OUT_P|CLK_IN VDD_PA \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$971 \$I135 \$I77 VDD_PA \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$972 \$I136 \$I135 VDD_PA \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$973 VDD_PA \$I135 \$I136 \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$974 \$I139 B_OUT_P|CLK_IN VDD_PA \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$975 VDD_PA B_OUT_P|CLK_IN \$I139 \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=3.8e-13 ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$976 \$I137 \$I76 \$I139 \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$977 \$I139 \$I76 \$I137 \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$978 \$I138 \$I137 VDD_PA \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$979 VDD_PA \$I137 \$I138 \$I140 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$980 PA_OUT_P \$I138 VDD_PA \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07 as=5.1e-13
++ ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$981 VDD_PA \$I138 PA_OUT_P \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$982 PA_OUT_P \$I138 VDD_PA \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$983 VDD_PA \$I138 PA_OUT_P \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$984 PA_OUT_P \$I138 VDD_PA \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$985 VDD_PA \$I138 PA_OUT_P \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$986 PA_OUT_P \$I138 VDD_PA \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$987 VDD_PA \$I138 PA_OUT_P \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$988 PA_OUT_P \$I138 VDD_PA \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$989 VDD_PA \$I138 PA_OUT_P \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$990 PA_OUT_P \$I138 VDD_PA \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$991 VDD_PA \$I138 PA_OUT_P \$I140 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$992 \$I145 \$I90 VDD_PA \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$993 \$I145 \$I77 VDD_PA \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$994 \$I146 \$I145 VDD_PA \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$995 VDD_PA \$I145 \$I146 \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$996 \$I149 \$I90 VDD_PA \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$997 VDD_PA \$I90 \$I149 \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$998 \$I147 \$I76 \$I149 \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$999 \$I149 \$I76 \$I147 \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1000 \$I148 \$I147 VDD_PA \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1001 VDD_PA \$I147 \$I148 \$I150 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1002 PA_OUT_N \$I148 VDD_PA \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=5.1e-13 ad=2.85e-13 ps=3.68e-06 pd=1.88e-06
+X$1003 VDD_PA \$I148 PA_OUT_N \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1004 PA_OUT_N \$I148 VDD_PA \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1005 VDD_PA \$I148 PA_OUT_N \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1006 PA_OUT_N \$I148 VDD_PA \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1007 VDD_PA \$I148 PA_OUT_N \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1008 PA_OUT_N \$I148 VDD_PA \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1009 VDD_PA \$I148 PA_OUT_N \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1010 PA_OUT_N \$I148 VDD_PA \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1011 VDD_PA \$I148 PA_OUT_N \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1012 PA_OUT_N \$I148 VDD_PA \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=2.85e-13 ps=1.88e-06 pd=1.88e-06
+X$1013 VDD_PA \$I148 PA_OUT_N \$I150 sg13_lv_pmos w=1.5e-06 l=1.3e-07
++ as=2.85e-13 ad=5.1e-13 ps=1.88e-06 pd=3.68e-06
+X$1014 \$I85 \$I88 sub! rppd w=5e-07 l=4e-05 ps=0 b=0 m=1
+X$1015 \$I86 \$I87 sub! rppd w=5e-07 l=4e-05 ps=0 b=0 m=1
+X$1018 VDD_PA \$I81 ntap1
+X$1019 VDD_PA \$I81 ntap1
+X$1020 VDD_PA \$I81 ntap1
+X$1021 VDD_PA \$I89 ntap1
+X$1022 VDD_PA \$I89 ntap1
+X$1023 VDD_PA \$I89 ntap1
+X$1024 VDD_PA \$I100 ntap1
+X$1025 VDD_PA \$I100 ntap1
+X$1026 VDD_PA \$I100 ntap1
+X$1027 VDD_PA \$I110 ntap1
+X$1028 VDD_PA \$I110 ntap1
+X$1029 VDD_PA \$I110 ntap1
+X$1030 VDD_PA \$I120 ntap1
+X$1031 VDD_PA \$I120 ntap1
+X$1032 VDD_PA \$I120 ntap1
+X$1033 VDD_PA \$I130 ntap1
+X$1034 VDD_PA \$I130 ntap1
+X$1035 VDD_PA \$I130 ntap1
+X$1036 VDD_PA \$I140 ntap1
+X$1037 VDD_PA \$I140 ntap1
+X$1038 VDD_PA \$I140 ntap1
+X$1039 VDD_PA \$I150 ntap1
+X$1040 VDD_PA \$I150 ntap1
+X$1041 VDD_PA \$I150 ntap1
+X$1042 VSS sub! ptap1
+X$1043 VSS sub! ptap1
+X$1044 VSS sub! ptap1
+X$1045 VSS sub! ptap1
+X$1046 VSS sub! ptap1
+X$1047 VSS sub! ptap1
+X$1048 VSS sub! ptap1
+X$1049 VSS sub! ptap1
+X$1050 VSS sub! ptap1
+X$1051 VSS sub! ptap1
+X$1052 VSS sub! ptap1
+X$1053 VSS sub! ptap1
+X$1054 VSS sub! ptap1
+X$1055 VSS sub! ptap1
+X$1056 VSS sub! ptap1
+X$1057 VSS sub! ptap1
+X$1058 VSS sub! ptap1
+X$1059 VSS sub! ptap1
+X$1060 VSS sub! ptap1
+X$1061 VSS sub! ptap1
+X$1062 VSS sub! ptap1
+X$1063 VSS sub! ptap1
+X$1064 VSS sub! ptap1
+X$1065 VSS sub! ptap1
+X$1066 \$I155 PVT0 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13
++ ad=1.7e-13 ps=1.68e-06 pd=1.68e-06
+X$1067 \$I156 \$I155 \$I154 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1068 \$I154 \$I155 \$I156 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1069 \$I163 PVT1 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13
++ ad=1.7e-13 ps=1.68e-06 pd=1.68e-06
+X$1070 \$I162 \$I163 \$I161 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1071 \$I161 \$I163 \$I162 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1072 \$I162 \$I163 \$I161 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1073 \$I161 \$I163 \$I162 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1074 \$I170 PVT2 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13
++ ad=1.7e-13 ps=1.68e-06 pd=1.68e-06
+X$1075 \$I169 \$I170 \$I168 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1076 \$I168 \$I170 \$I169 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1077 \$I169 \$I170 \$I168 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1078 \$I168 \$I170 \$I169 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1079 \$I169 \$I170 \$I168 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1080 \$I168 \$I170 \$I169 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1081 \$I169 \$I170 \$I168 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1082 \$I168 \$I170 \$I169 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1083 \$I177 PVT3 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13
++ ad=1.7e-13 ps=1.68e-06 pd=1.68e-06
+X$1084 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1085 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1086 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1087 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1088 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1089 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1090 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1091 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1092 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1093 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1094 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1095 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1096 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1097 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1098 \$I176 \$I177 \$I175 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1099 \$I175 \$I177 \$I176 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1100 \$I184 PVT4 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13
++ ad=1.7e-13 ps=1.68e-06 pd=1.68e-06
+X$1101 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1102 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1103 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1104 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1105 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1106 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1107 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1108 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1109 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1110 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1111 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1112 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1113 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1114 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1115 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1116 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1117 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1118 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1119 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1120 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1121 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1122 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1123 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1124 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1125 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1126 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1127 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1128 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1129 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1130 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1131 \$I183 \$I184 \$I182 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1132 \$I182 \$I184 \$I183 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1133 \$I190 PVT5 VSS sub! sg13_lv_nmos w=5e-07 l=1.3e-07 as=1.7e-13
++ ad=1.7e-13 ps=1.68e-06 pd=1.68e-06
+X$1134 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1135 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1136 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1137 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1138 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1139 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1140 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1141 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1142 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1143 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1144 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1145 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1146 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1147 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1148 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1149 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1150 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1151 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1152 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1153 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1154 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1155 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1156 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1157 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1158 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1159 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1160 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1161 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1162 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1163 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1164 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1165 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1166 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1167 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1168 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1169 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1170 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1171 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1172 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1173 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1174 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1175 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1176 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1177 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1178 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1179 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1180 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1181 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1182 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1183 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1184 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1185 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1186 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1187 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1188 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1189 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1190 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1191 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1192 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1193 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1194 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1195 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1196 \$I191 \$I190 \$I189 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1197 \$I189 \$I190 \$I191 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1198 \$I190 PVT5 VDD_DCO \$I192 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$1199 \$I191 \$I190 VDD_DCO \$I192 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1200 \$I189 \$I190 VDD_DCO \$I192 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1201 \$I161 \$I163 VDD_DCO \$I164 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1202 \$I163 PVT1 VDD_DCO \$I164 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$1203 \$I155 PVT0 VDD_DCO \$I157 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$1204 \$I176 \$I177 VDD_DCO \$I178 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1205 \$I162 \$I163 VDD_DCO \$I164 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1206 \$I170 PVT2 VDD_DCO \$I171 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$1207 \$I154 \$I155 VDD_DCO \$I157 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1208 \$I156 \$I155 VDD_DCO \$I157 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1209 \$I168 \$I170 VDD_DCO \$I171 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1210 \$I183 \$I184 VDD_DCO \$I185 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1211 \$I184 PVT4 VDD_DCO \$I185 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$1212 \$I169 \$I170 VDD_DCO \$I171 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1213 \$I175 \$I177 VDD_DCO \$I178 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1214 \$I177 PVT3 VDD_DCO \$I178 sg13_lv_pmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$1215 \$I182 \$I184 VDD_DCO \$I185 sg13_lv_pmos w=6e-07 l=5e-07 as=2.04e-13
++ ad=2.04e-13 ps=1.88e-06 pd=1.88e-06
+X$1216 VSS \$I154 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1217 VSS \$I156 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1218 VSS \$I161 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1219 VSS \$I162 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1220 VSS \$I168 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1221 VSS \$I169 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1222 VSS \$I175 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1223 VSS \$I176 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1224 VSS \$I182 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1225 VSS \$I183 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1226 VSS \$I189 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1227 VSS \$I191 sub! rppd w=5e-07 l=3e-05 ps=0 b=0 m=1
+X$1354 VDD_DCO \$I192 ntap1
+X$1355 VDD_DCO \$I192 ntap1
+X$1356 VDD_DCO \$I192 ntap1
+X$1357 VDD_DCO \$I185 ntap1
+X$1358 VDD_DCO \$I185 ntap1
+X$1359 VDD_DCO \$I185 ntap1
+X$1360 VDD_DCO \$I157 ntap1
+X$1361 VDD_DCO \$I157 ntap1
+X$1362 VDD_DCO \$I157 ntap1
+X$1363 VDD_DCO \$I178 ntap1
+X$1364 VDD_DCO \$I178 ntap1
+X$1365 VDD_DCO \$I178 ntap1
+X$1366 VDD_DCO \$I171 ntap1
+X$1367 VDD_DCO \$I171 ntap1
+X$1368 VDD_DCO \$I171 ntap1
+X$1369 VDD_DCO \$I164 ntap1
+X$1370 VDD_DCO \$I164 ntap1
+X$1371 VDD_DCO \$I164 ntap1
+X$1372 VSS sub! ptap1
+X$1373 VSS sub! ptap1
+X$1374 VSS sub! ptap1
+X$1375 VSS sub! ptap1
+X$1376 VSS sub! ptap1
+X$1377 VSS sub! ptap1
+X$1378 VSS sub! ptap1
+X$1379 VSS sub! ptap1
+X$1380 VSS sub! ptap1
+X$1381 VSS sub! ptap1
+X$1382 VSS sub! ptap1
+X$1383 VSS sub! ptap1
+X$1384 VSS sub! ptap1
+X$1385 VSS sub! ptap1
+X$1386 VSS sub! ptap1
+X$1387 VSS sub! ptap1
+X$1388 VSS sub! ptap1
+X$1389 VSS sub! ptap1
+X$1390 VSS sub! ptap1
+X$1391 \$I199 RF_DCO_EN VSS sub! sg13_lv_nmos w=1e-06 l=1.3e-07 as=3.4e-13
++ ad=3.4e-13 ps=2.68e-06 pd=2.68e-06
+X$1392 \$I197 \$I199 VSS sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1393 VSS \$I199 \$I197 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1394 \$I197 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1395 VSS \$I197 \$I197 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1396 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1397 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1398 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1399 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1400 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1401 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1402 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1403 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1404 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1405 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1406 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1407 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1408 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1409 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1410 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1411 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1412 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1413 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1414 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1415 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1416 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1417 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1418 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1419 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1420 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1421 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1422 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1423 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1424 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1425 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1426 \$I196 \$I197 VSS sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1427 VSS \$I197 \$I196 sub! sg13_lv_nmos w=2e-06 l=2.6e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1428 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1429 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1430 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1431 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1432 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1433 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1434 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1435 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1436 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1437 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1438 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1439 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1440 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1441 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1442 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1443 \$I196 TANK_N TANK_P sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1444 TANK_P TANK_N \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1445 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1446 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1447 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1448 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1449 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1450 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1451 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1452 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1453 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1454 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1455 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1456 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1457 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1458 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1459 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1460 \$I196 TANK_P TANK_N sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1461 TANK_N TANK_P \$I196 sub! sg13_lv_nmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1462 \$I199 RF_DCO_EN VDD_DCO \$I198 sg13_lv_pmos w=2e-06 l=1.3e-07
++ as=6.8e-13 ad=6.8e-13 ps=4.68e-06 pd=4.68e-06
+X$1463 \$I200 \$I199 VDD_DCO \$I198 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1464 VDD_DCO \$I199 \$I200 \$I198 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1465 \$I200 \$I199 VDD_DCO \$I198 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1466 VDD_DCO \$I199 \$I200 \$I198 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1467 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1468 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1469 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1470 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1471 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1472 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1473 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1474 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1475 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1476 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1477 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1478 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1479 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1480 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1481 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1482 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1483 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1484 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1485 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1486 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1487 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1488 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1489 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1490 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1491 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1492 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1493 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1494 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1495 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1496 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1497 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1498 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1499 TANK_P TANK_N VDD_DCO \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1500 VDD_DCO TANK_N TANK_P \$I202 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1501 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=6.8e-13
++ ad=3.8e-13 ps=4.68e-06 pd=2.38e-06
+X$1502 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1503 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1504 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1505 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1506 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1507 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1508 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1509 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1510 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1511 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1512 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1513 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1514 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1515 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1516 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1517 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1518 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1519 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1520 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1521 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1522 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1523 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1524 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1525 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1526 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1527 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1528 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1529 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1530 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1531 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1532 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1533 TANK_N TANK_P VDD_DCO \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=3.8e-13 ps=2.38e-06 pd=2.38e-06
+X$1534 VDD_DCO TANK_P TANK_N \$I203 sg13_lv_pmos w=2e-06 l=1.3e-07 as=3.8e-13
++ ad=6.8e-13 ps=2.38e-06 pd=4.68e-06
+X$1535 \$I197 \$I200 sub! rppd w=1e-06 l=7.5e-06 ps=0 b=0 m=1
+X$1540 TANK_P LC|VCT TANK_N sub! inductor3 w=8e-06 s=2.496e-06 d=0.000127744
++ nr_r=4
+X$1541 VDD_DCO \$I203 ntap1
+X$1542 VDD_DCO \$I203 ntap1
+X$1543 VDD_DCO \$I202 ntap1
+X$1544 VDD_DCO \$I202 ntap1
+X$1545 VDD_DCO \$I198 ntap1
+X$1546 VSS sub! ptap1
+X$1547 VSS sub! ptap1
+X$1548 VSS sub! ptap1
+X$1549 VSS sub! ptap1
+X$1550 VSS sub! ptap1
+Cext_1 \$I100 \$I80 0.125717f
+Cext_2 \$I100 \$I95 0.893692f
+Cext_3 \$I100 \$I96 0.287738f
+Cext_4 \$I100 \$I97 0.492532f
+Cext_5 \$I100 \$I98 0.419037f
+Cext_6 \$I100 \$I99 0.685572f
+Cext_7 \$I100 B_OUT_P|CLK_IN 0.366031f
+Cext_8 \$I100 PA_OUT_P 0.354936f
+Cext_9 \$I100 RF_PA_EN 0.122791f
+Cext_10 \$I100 VDD_PA 2.98677f
+Cext_11 \$I100 VSS 0.00336854f
+Cext_12 \$I101 \$I105 0.430159f
+Cext_13 \$I101 \$I106 0.0245235f
+Cext_14 \$I101 \$I80 0.0259907f
+Cext_15 \$I101 \$I90 0.231403f
+Cext_16 \$I101 RF_PA_EN 0.402624f
+Cext_17 \$I101 VSS 0.574606f
+Cext_18 \$I101 sub! 2.55508f
+Cext_19 \$I105 \$I106 0.813648f
+Cext_20 \$I105 \$I108 0.000123312f
+Cext_21 \$I105 \$I110 0.893692f
+Cext_22 \$I105 \$I80 0.78002f
+Cext_23 \$I105 \$I90 1.05134f
+Cext_24 \$I105 RF_PA_EN 0.743639f
+Cext_25 \$I105 VDD_PA 1.22257f
+Cext_26 \$I105 VSS 0.105129f
+Cext_27 \$I105 sub! 4.34781f
+Cext_28 \$I106 \$I107 0.553104f
+Cext_29 \$I106 \$I108 1.01033f
+Cext_30 \$I106 \$I109 0.0395598f
+Cext_31 \$I106 \$I110 0.287738f
+Cext_32 \$I106 \$I80 0.262478f
+Cext_33 \$I106 \$I90 0.374914f
+Cext_34 \$I106 PA_OUT_N 0.745887f
+Cext_35 \$I106 VDD_PA 0.657076f
+Cext_36 \$I106 VSS 0.283926f
+Cext_37 \$I106 sub! 4.43334f
+Cext_38 \$I107 \$I108 0.849935f
+Cext_39 \$I107 \$I110 0.492532f
+Cext_40 \$I107 \$I80 0.00621173f
+Cext_41 \$I107 PA_OUT_N 0.409406f
+Cext_42 \$I107 VDD_PA 1.10346f
+Cext_43 \$I107 VSS 0.214156f
+Cext_44 \$I107 sub! 2.97964f
+Cext_45 \$I108 \$I109 0.417903f
+Cext_46 \$I108 \$I110 0.419037f
+Cext_47 \$I108 \$I80 1.07748f
+Cext_48 \$I108 \$I90 0.416488f
+Cext_49 \$I108 VDD_PA 0.582475f
+Cext_50 \$I108 VSS 0.400627f
+Cext_51 \$I108 sub! 4.99302f
+Cext_52 \$I109 \$I110 0.685572f
+Cext_53 \$I109 \$I80 0.461996f
+Cext_54 \$I109 \$I90 0.138293f
+Cext_55 \$I109 VDD_PA 1.10471f
+Cext_56 \$I109 VSS 0.000506034f
+Cext_57 \$I109 sub! 1.47349f
+Cext_58 \$I110 \$I79 0.00519835f
+Cext_59 \$I110 \$I80 0.125717f
+Cext_60 \$I110 \$I90 0.366031f
+Cext_61 \$I110 PA_OUT_N 0.354936f
+Cext_62 \$I110 RF_PA_EN 0.0898473f
+Cext_63 \$I110 VDD_PA 2.98677f
+Cext_64 \$I110 VSS 0.00336854f
+Cext_65 \$I114 \$I115 0.430159f
+Cext_66 \$I114 \$I117 0.0245235f
+Cext_67 \$I114 \$I78 0.0259907f
+Cext_68 \$I114 \$I79 0.402624f
+Cext_69 \$I114 B_OUT_P|CLK_IN 0.231403f
+Cext_70 \$I114 VSS 0.574606f
+Cext_71 \$I114 sub! 2.55508f
+Cext_72 \$I115 \$I117 0.813648f
+Cext_73 \$I115 \$I118 0.000123312f
+Cext_74 \$I115 \$I120 0.893692f
+Cext_75 \$I115 \$I78 0.78002f
+Cext_76 \$I115 \$I79 0.743639f
+Cext_77 \$I115 B_OUT_P|CLK_IN 1.05134f
+Cext_78 \$I115 VDD_PA 1.22257f
+Cext_79 \$I115 VSS 0.105129f
+Cext_80 \$I115 sub! 4.34781f
+Cext_81 \$I116 \$I117 0.571362f
+Cext_82 \$I116 \$I118 0.849559f
+Cext_83 \$I116 \$I120 0.582198f
+Cext_84 \$I116 \$I78 0.00621173f
+Cext_85 \$I116 PA_OUT_P 0.401702f
+Cext_86 \$I116 VDD_PA 1.20365f
+Cext_87 \$I116 VSS 0.212783f
+Cext_88 \$I116 sub! 3.24638f
+Cext_89 \$I117 \$I118 1.00683f
+Cext_90 \$I117 \$I119 0.0395598f
+Cext_91 \$I117 \$I120 0.287738f
+Cext_92 \$I117 \$I78 0.262478f
+Cext_93 \$I117 B_OUT_P|CLK_IN 0.374914f
+Cext_94 \$I117 PA_OUT_P 0.679975f
+Cext_95 \$I117 VDD_PA 0.657076f
+Cext_96 \$I117 VSS 0.307627f
+Cext_97 \$I117 sub! 4.63696f
+Cext_98 \$I118 \$I119 0.417903f
+Cext_99 \$I118 \$I120 0.419037f
+Cext_100 \$I118 \$I78 1.07748f
+Cext_101 \$I118 B_OUT_P|CLK_IN 0.416488f
+Cext_102 \$I118 VDD_PA 0.582493f
+Cext_103 \$I118 VSS 0.400627f
+Cext_104 \$I118 sub! 4.99395f
+Cext_105 \$I119 \$I120 0.685572f
+Cext_106 \$I119 \$I78 0.461996f
+Cext_107 \$I119 B_OUT_P|CLK_IN 0.138293f
+Cext_108 \$I119 VDD_PA 1.10471f
+Cext_109 \$I119 VSS 0.000506034f
+Cext_110 \$I119 sub! 1.47349f
+Cext_111 \$I120 \$I78 0.125717f
+Cext_112 \$I120 \$I79 0.0950456f
+Cext_113 \$I120 B_OUT_P|CLK_IN 0.366031f
+Cext_114 \$I120 PA_OUT_P 0.40665f
+Cext_115 \$I120 VDD_PA 2.99019f
+Cext_116 \$I120 VSS 0.00370615f
+Cext_117 \$I124 \$I125 0.430159f
+Cext_118 \$I124 \$I126 0.0245235f
+Cext_119 \$I124 \$I78 0.0259907f
+Cext_120 \$I124 \$I79 0.402624f
+Cext_121 \$I124 \$I90 0.231403f
+Cext_122 \$I124 VSS 0.574606f
+Cext_123 \$I124 sub! 2.55508f
+Cext_124 \$I125 \$I126 0.813648f
+Cext_125 \$I125 \$I128 0.000123312f
+Cext_126 \$I125 \$I130 0.893692f
+Cext_127 \$I125 \$I78 0.78002f
+Cext_128 \$I125 \$I79 0.743639f
+Cext_129 \$I125 \$I90 1.05134f
+Cext_130 \$I125 VDD_PA 1.22257f
+Cext_131 \$I125 VSS 0.105129f
+Cext_132 \$I125 sub! 4.34781f
+Cext_133 \$I126 \$I127 0.571362f
+Cext_134 \$I126 \$I128 1.00683f
+Cext_135 \$I126 \$I129 0.0395598f
+Cext_136 \$I126 \$I130 0.287738f
+Cext_137 \$I126 \$I78 0.262478f
+Cext_138 \$I126 \$I90 0.374914f
+Cext_139 \$I126 PA_OUT_N 0.679975f
+Cext_140 \$I126 VDD_PA 0.657076f
+Cext_141 \$I126 VSS 0.307627f
+Cext_142 \$I126 sub! 4.63696f
+Cext_143 \$I127 \$I128 0.849559f
+Cext_144 \$I127 \$I130 0.582198f
+Cext_145 \$I127 \$I78 0.00621173f
+Cext_146 \$I127 PA_OUT_N 0.401702f
+Cext_147 \$I127 VDD_PA 1.20365f
+Cext_148 \$I127 VSS 0.212783f
+Cext_149 \$I127 sub! 3.24638f
+Cext_150 \$I128 \$I129 0.417903f
+Cext_151 \$I128 \$I130 0.419037f
+Cext_152 \$I128 \$I78 1.07748f
+Cext_153 \$I128 \$I90 0.416488f
+Cext_154 \$I128 VDD_PA 0.582493f
+Cext_155 \$I128 VSS 0.400627f
+Cext_156 \$I128 sub! 4.99395f
+Cext_157 \$I129 \$I130 0.685572f
+Cext_158 \$I129 \$I78 0.461996f
+Cext_159 \$I129 \$I90 0.138293f
+Cext_160 \$I129 VDD_PA 1.10471f
+Cext_161 \$I129 VSS 0.000506034f
+Cext_162 \$I129 sub! 1.47349f
+Cext_163 \$I130 \$I78 0.125717f
+Cext_164 \$I130 \$I79 0.0898473f
+Cext_165 \$I130 \$I90 0.366031f
+Cext_166 \$I130 PA_OUT_N 0.40665f
+Cext_167 \$I130 VDD_PA 2.99019f
+Cext_168 \$I130 VSS 0.00370615f
+Cext_169 \$I134 \$I135 0.430159f
+Cext_170 \$I134 \$I136 0.0245235f
+Cext_171 \$I134 \$I76 0.0259907f
+Cext_172 \$I134 \$I77 0.402624f
+Cext_173 \$I134 B_OUT_P|CLK_IN 0.231403f
+Cext_174 \$I134 VSS 0.574606f
+Cext_175 \$I134 sub! 2.55508f
+Cext_176 \$I135 \$I136 0.813648f
+Cext_177 \$I135 \$I137 0.000123312f
+Cext_178 \$I135 \$I140 0.893692f
+Cext_179 \$I135 \$I76 0.78002f
+Cext_180 \$I135 \$I77 0.743639f
+Cext_181 \$I135 B_OUT_P|CLK_IN 1.05134f
+Cext_182 \$I135 VDD_PA 1.22257f
+Cext_183 \$I135 VSS 0.105129f
+Cext_184 \$I135 sub! 4.34781f
+Cext_185 \$I136 \$I137 1.00673f
+Cext_186 \$I136 \$I138 0.576893f
+Cext_187 \$I136 \$I139 0.0395598f
+Cext_188 \$I136 \$I140 0.287738f
+Cext_189 \$I136 \$I76 0.262478f
+Cext_190 \$I136 B_OUT_P|CLK_IN 0.374914f
+Cext_191 \$I136 PA_OUT_P 0.488123f
+Cext_192 \$I136 VDD_PA 0.657076f
+Cext_193 \$I136 VSS 0.382892f
+Cext_194 \$I136 sub! 4.9358f
+Cext_195 \$I137 \$I138 0.844513f
+Cext_196 \$I137 \$I139 0.417903f
+Cext_197 \$I137 \$I140 0.419037f
+Cext_198 \$I137 \$I76 1.07748f
+Cext_199 \$I137 B_OUT_P|CLK_IN 0.416488f
+Cext_200 \$I137 VDD_PA 0.582673f
+Cext_201 \$I137 VSS 0.400627f
+Cext_202 \$I137 sub! 4.99426f
+Cext_203 \$I138 \$I140 0.838844f
+Cext_204 \$I138 \$I76 0.00621173f
+Cext_205 \$I138 PA_OUT_P 0.491406f
+Cext_206 \$I138 VDD_PA 1.54066f
+Cext_207 \$I138 VSS 0.213953f
+Cext_208 \$I138 sub! 4.04443f
+Cext_209 \$I139 \$I140 0.685572f
+Cext_210 \$I139 \$I76 0.461996f
+Cext_211 \$I139 B_OUT_P|CLK_IN 0.138293f
+Cext_212 \$I139 VDD_PA 1.10471f
+Cext_213 \$I139 VSS 0.000506034f
+Cext_214 \$I139 sub! 1.47349f
+Cext_215 \$I140 \$I76 0.125717f
+Cext_216 \$I140 \$I77 0.0898473f
+Cext_217 \$I140 B_OUT_P|CLK_IN 0.366031f
+Cext_218 \$I140 PA_OUT_P 0.507583f
+Cext_219 \$I140 VDD_PA 3.05599f
+Cext_220 \$I140 VSS 0.00393675f
+Cext_221 \$I141 \$I145 0.430159f
+Cext_222 \$I141 \$I146 0.0245235f
+Cext_223 \$I141 \$I76 0.0259907f
+Cext_224 \$I141 \$I77 0.402624f
+Cext_225 \$I141 \$I90 0.231403f
+Cext_226 \$I141 VSS 0.574606f
+Cext_227 \$I141 sub! 2.55508f
+Cext_228 \$I145 \$I146 0.813648f
+Cext_229 \$I145 \$I147 0.000123312f
+Cext_230 \$I145 \$I150 0.893692f
+Cext_231 \$I145 \$I76 0.78002f
+Cext_232 \$I145 \$I77 0.743639f
+Cext_233 \$I145 \$I90 1.05134f
+Cext_234 \$I145 VDD_PA 1.22257f
+Cext_235 \$I145 VSS 0.104222f
+Cext_236 \$I145 sub! 4.34781f
+Cext_237 \$I146 \$I147 1.00673f
+Cext_238 \$I146 \$I148 0.576893f
+Cext_239 \$I146 \$I149 0.0395598f
+Cext_240 \$I146 \$I150 0.287738f
+Cext_241 \$I146 \$I76 0.262478f
+Cext_242 \$I146 \$I90 0.374914f
+Cext_243 \$I146 PA_OUT_N 0.488123f
+Cext_244 \$I146 VDD_PA 0.657076f
+Cext_245 \$I146 VSS 0.382386f
+Cext_246 \$I146 sub! 4.9358f
+Cext_247 \$I147 \$I148 0.844513f
+Cext_248 \$I147 \$I149 0.417903f
+Cext_249 \$I147 \$I150 0.419037f
+Cext_250 \$I147 \$I76 1.07748f
+Cext_251 \$I147 \$I90 0.416488f
+Cext_252 \$I147 VDD_PA 0.582673f
+Cext_253 \$I147 VSS 0.400121f
+Cext_254 \$I147 sub! 4.99426f
+Cext_255 \$I148 \$I150 0.838844f
+Cext_256 \$I148 \$I76 0.00621173f
+Cext_257 \$I148 PA_OUT_N 0.491406f
+Cext_258 \$I148 VDD_PA 1.54066f
+Cext_259 \$I148 VSS 0.213447f
+Cext_260 \$I148 sub! 4.04443f
+Cext_261 \$I149 \$I150 0.685572f
+Cext_262 \$I149 \$I76 0.461996f
+Cext_263 \$I149 \$I90 0.138293f
+Cext_264 \$I149 VDD_PA 1.10471f
+Cext_265 \$I149 sub! 1.47349f
+Cext_266 \$I150 \$I76 0.125717f
+Cext_267 \$I150 \$I77 0.0898473f
+Cext_268 \$I150 \$I90 0.366031f
+Cext_269 \$I150 PA_OUT_N 0.507583f
+Cext_270 \$I150 VDD_PA 3.05599f
+Cext_271 \$I154 \$I155 0.914401f
+Cext_272 \$I154 \$I156 3.41656f
+Cext_273 \$I154 \$I157 0.291655f
+Cext_274 \$I154 PVT0 0.212656f
+Cext_275 \$I154 TANK_N 0.598144f
+Cext_276 \$I154 TANK_P 20.4095f
+Cext_277 \$I154 VDD_DCO 0.633966f
+Cext_278 \$I154 VSS 0.674649f
+Cext_279 \$I154 sub! 10.8751f
+Cext_280 \$I155 \$I156 1.37658f
+Cext_281 \$I155 \$I157 0.567834f
+Cext_282 \$I155 PVT0 0.721138f
+Cext_283 \$I155 VDD_DCO 0.805095f
+Cext_284 \$I155 VSS 0.137996f
+Cext_285 \$I155 sub! 4.27366f
+Cext_286 \$I156 \$I157 0.30502f
+Cext_287 \$I156 PVT0 0.406825f
+Cext_288 \$I156 TANK_N 20.6363f
+Cext_289 \$I156 TANK_P 0.0775013f
+Cext_290 \$I156 VDD_DCO 0.631548f
+Cext_291 \$I156 VSS 0.144947f
+Cext_292 \$I156 sub! 9.63883f
+Cext_293 \$I157 PVT0 0.1125f
+Cext_294 \$I157 VDD_DCO 1.26633f
+Cext_295 \$I161 \$I162 3.77981f
+Cext_296 \$I161 \$I163 0.960234f
+Cext_297 \$I161 \$I164 0.291655f
+Cext_298 \$I161 PVT1 0.212656f
+Cext_299 \$I161 TANK_N 0.60471f
+Cext_300 \$I161 TANK_P 40.8613f
+Cext_301 \$I161 VDD_DCO 0.633966f
+Cext_302 \$I161 VSS 0.725726f
+Cext_303 \$I161 sub! 11.5189f
+Cext_304 \$I162 \$I163 1.43538f
+Cext_305 \$I162 \$I164 0.30502f
+Cext_306 \$I162 PVT1 0.406825f
+Cext_307 \$I162 TANK_N 41.0846f
+Cext_308 \$I162 TANK_P 0.0775013f
+Cext_309 \$I162 VDD_DCO 0.631548f
+Cext_310 \$I162 VSS 0.156663f
+Cext_311 \$I162 sub! 10.2548f
+Cext_312 \$I163 \$I164 0.568083f
+Cext_313 \$I163 PVT1 0.721138f
+Cext_314 \$I163 VDD_DCO 0.805758f
+Cext_315 \$I163 VSS 0.145887f
+Cext_316 \$I163 sub! 4.58954f
+Cext_317 \$I164 PVT1 0.1125f
+Cext_318 \$I164 VDD_DCO 1.30063f
+Cext_319 \$I168 \$I169 4.52547f
+Cext_320 \$I168 \$I170 1.06998f
+Cext_321 \$I168 \$I171 0.291655f
+Cext_322 \$I168 PVT2 0.212656f
+Cext_323 \$I168 TANK_N 0.60471f
+Cext_324 \$I168 TANK_P 81.7528f
+Cext_325 \$I168 VDD_DCO 0.633966f
+Cext_326 \$I168 VSS 0.824137f
+Cext_327 \$I168 sub! 12.7876f
+Cext_328 \$I169 \$I170 1.64992f
+Cext_329 \$I169 \$I171 0.30502f
+Cext_330 \$I169 PVT2 0.406825f
+Cext_331 \$I169 TANK_N 81.9761f
+Cext_332 \$I169 TANK_P 0.0775013f
+Cext_333 \$I169 VDD_DCO 0.631548f
+Cext_334 \$I169 VSS 0.181556f
+Cext_335 \$I169 sub! 11.517f
+Cext_336 \$I17 \$I18 16.1102f
+Cext_337 \$I17 \$I19 1.80933f
+Cext_338 \$I17 \$I20 3.27296f
+Cext_339 \$I17 \$I21 0.263472f
+Cext_340 \$I17 \$I22 0.247562f
+Cext_341 \$I17 \$I23 0.347017f
+Cext_342 \$I17 \$I24 0.436567f
+Cext_343 \$I17 \$I25 0.633326f
+Cext_344 \$I17 \$I26 1.02841f
+Cext_345 \$I17 \$I36 3.09394f
+Cext_346 \$I17 \$I37 3.53197f
+Cext_347 \$I17 \$I43 6.18787f
+Cext_348 \$I17 \$I44 6.97746f
+Cext_349 \$I17 DCO_DITH 0.145505f
+Cext_350 \$I17 LC|VCT 0.653192f
+Cext_351 \$I17 TANK_N 65.528f
+Cext_352 \$I17 TRK0 0.280743f
+Cext_353 \$I17 TRK1 0.28068f
+Cext_354 \$I17 TRK2 0.273374f
+Cext_355 \$I17 TRK3 0.263743f
+Cext_356 \$I17 TRK4 0.251581f
+Cext_357 \$I17 TRK5 0.2311f
+Cext_358 \$I17 TRK6 0.302395f
+Cext_359 \$I17 TRK7 0.293638f
+Cext_360 \$I17 VDD_DCO 0.206858f
+Cext_361 \$I17 VSS 0.0922552f
+Cext_362 \$I17 sub! 72.7054f
+Cext_363 \$I170 \$I171 0.568583f
+Cext_364 \$I170 PVT2 0.721138f
+Cext_365 \$I170 VDD_DCO 0.807085f
+Cext_366 \$I170 VSS 0.15961f
+Cext_367 \$I170 sub! 5.21931f
+Cext_368 \$I171 PVT2 0.1125f
+Cext_369 \$I171 VDD_DCO 1.35734f
+Cext_370 \$I175 \$I176 6.41567f
+Cext_371 \$I175 \$I177 1.31107f
+Cext_372 \$I175 \$I178 0.291655f
+Cext_373 \$I175 PVT3 0.212656f
+Cext_374 \$I175 TANK_N 0.856536f
+Cext_375 \$I175 TANK_P 163.51f
+Cext_376 \$I175 VDD_DCO 0.633966f
+Cext_377 \$I175 VSS 1.0284f
+Cext_378 \$I175 sub! 15.0631f
+Cext_379 \$I176 \$I177 2.13055f
+Cext_380 \$I176 \$I178 0.30502f
+Cext_381 \$I176 PVT3 0.406825f
+Cext_382 \$I176 TANK_N 163.818f
+Cext_383 \$I176 TANK_P 0.0895436f
+Cext_384 \$I176 VDD_DCO 0.631548f
+Cext_385 \$I176 VSS 0.227872f
+Cext_386 \$I176 sub! 13.453f
+Cext_387 \$I177 \$I178 0.569583f
+Cext_388 \$I177 PVT3 0.721138f
+Cext_389 \$I177 VDD_DCO 0.809738f
+Cext_390 \$I177 VSS 0.184257f
+Cext_391 \$I177 sub! 6.47001f
+Cext_392 \$I178 PVT3 0.1125f
+Cext_393 \$I178 VDD_DCO 1.43012f
+Cext_394 \$I18 \$I19 1.82144f
+Cext_395 \$I18 \$I20 3.42276f
+Cext_396 \$I18 \$I21 0.373214f
+Cext_397 \$I18 \$I22 0.293355f
+Cext_398 \$I18 \$I23 0.453906f
+Cext_399 \$I18 \$I24 0.527919f
+Cext_400 \$I18 \$I25 0.707196f
+Cext_401 \$I18 \$I26 1.03412f
+Cext_402 \$I18 \$I36 3.13101f
+Cext_403 \$I18 \$I37 3.5576f
+Cext_404 \$I18 \$I43 6.26377f
+Cext_405 \$I18 \$I44 7.01146f
+Cext_406 \$I18 DCO_DITH 0.131401f
+Cext_407 \$I18 LC|VCT 0.419082f
+Cext_408 \$I18 TANK_N 0.156266f
+Cext_409 \$I18 TANK_P 65.0964f
+Cext_410 \$I18 TRK0 0.112388f
+Cext_411 \$I18 TRK1 0.130192f
+Cext_412 \$I18 TRK2 0.13387f
+Cext_413 \$I18 TRK3 0.138399f
+Cext_414 \$I18 TRK4 0.114121f
+Cext_415 \$I18 TRK5 0.114987f
+Cext_416 \$I18 TRK6 0.251453f
+Cext_417 \$I18 TRK7 0.969304f
+Cext_418 \$I18 VDD_DCO 0.323487f
+Cext_419 \$I18 VSS 0.0243168f
+Cext_420 \$I18 sub! 62.7627f
+Cext_421 \$I182 \$I183 9.56439f
+Cext_422 \$I182 \$I184 1.79297f
+Cext_423 \$I182 \$I185 0.291655f
+Cext_424 \$I182 LC|VCT 0.11583f
+Cext_425 \$I182 PVT4 0.212656f
+Cext_426 \$I182 TANK_N 0.869399f
+Cext_427 \$I182 TANK_P 327.16f
+Cext_428 \$I182 VDD_DCO 0.633966f
+Cext_429 \$I182 VSS 1.43959f
+Cext_430 \$I182 sub! 19.4453f
+Cext_431 \$I183 \$I184 3.09818f
+Cext_432 \$I183 \$I185 0.30502f
+Cext_433 \$I183 LC|VCT 0.151804f
+Cext_434 \$I183 PVT4 0.406825f
+Cext_435 \$I183 TANK_N 327.468f
+Cext_436 \$I183 TANK_P 0.102407f
+Cext_437 \$I183 VDD_DCO 0.631548f
+Cext_438 \$I183 VSS 0.320505f
+Cext_439 \$I183 sub! 17.7044f
+Cext_440 \$I184 \$I185 0.571581f
+Cext_441 \$I184 PVT4 0.721138f
+Cext_442 \$I184 VDD_DCO 0.815045f
+Cext_443 \$I184 VSS 0.233549f
+Cext_444 \$I184 sub! 8.90955f
+Cext_445 \$I185 PVT4 0.1125f
+Cext_446 \$I185 VDD_DCO 1.55849f
+Cext_447 \$I189 \$I190 2.96792f
+Cext_448 \$I189 \$I191 16.0758f
+Cext_449 \$I189 \$I192 0.291655f
+Cext_450 \$I189 LC|VCT 0.338416f
+Cext_451 \$I189 PVT5 0.212656f
+Cext_452 \$I189 TANK_N 0.621198f
+Cext_453 \$I189 TANK_P 655.052f
+Cext_454 \$I189 VDD_DCO 0.638666f
+Cext_455 \$I189 VSS 3.112f
+Cext_456 \$I189 sub! 28.3096f
+Cext_457 \$I19 \$I20 3.43148f
+Cext_458 \$I19 \$I26 0.0105225f
+Cext_459 \$I19 \$I5 0.00448063f
+Cext_460 \$I19 TRK5 0.835528f
+Cext_461 \$I19 VDD_DCO 1.14226f
+Cext_462 \$I19 VSS 0.256965f
+Cext_463 \$I19 sub! 7.22047f
+Cext_464 \$I190 \$I191 5.77244f
+Cext_465 \$I190 \$I192 0.584483f
+Cext_466 \$I190 PVT5 0.721138f
+Cext_467 \$I190 TANK_P 0.178067f
+Cext_468 \$I190 VDD_DCO 0.854828f
+Cext_469 \$I190 VSS 0.342319f
+Cext_470 \$I190 sub! 15.3641f
+Cext_471 \$I191 \$I192 0.30502f
+Cext_472 \$I191 LC|VCT 0.347606f
+Cext_473 \$I191 PVT5 0.406825f
+Cext_474 \$I191 TANK_N 654.757f
+Cext_475 \$I191 TANK_P 0.322787f
+Cext_476 \$I191 VDD_DCO 0.675295f
+Cext_477 \$I191 VSS 0.513694f
+Cext_478 \$I191 sub! 26.3454f
+Cext_479 \$I192 PVT5 0.1125f
+Cext_480 \$I192 TANK_P 0.129452f
+Cext_481 \$I192 VDD_DCO 1.9919f
+Cext_482 \$I196 \$I197 1.98303f
+Cext_483 \$I196 \$I202 0.00328563f
+Cext_484 \$I196 \$I203 0.000447482f
+Cext_485 \$I196 LC|VCT 1.13133f
+Cext_486 \$I196 TANK_N 4.37333f
+Cext_487 \$I196 TANK_P 5.77054f
+Cext_488 \$I196 VDD_DCO 0.937066f
+Cext_489 \$I196 VSS 2.92218p
+Cext_490 \$I196 sub! 13.7085f
+Cext_491 \$I197 \$I199 0.316447f
+Cext_492 \$I197 \$I200 0.00868024f
+Cext_493 \$I197 LC|VCT 0.391763f
+Cext_494 \$I197 RF_DCO_EN 0.0478747f
+Cext_495 \$I197 VSS 6.1265f
+Cext_496 \$I197 sub! 13.4525f
+Cext_497 \$I198 \$I199 0.275558f
+Cext_498 \$I198 \$I200 0.0391746f
+Cext_499 \$I198 RF_DCO_EN 0.0767183f
+Cext_500 \$I198 TANK_P 0.0621175f
+Cext_501 \$I198 VDD_DCO 0.612762f
+Cext_502 \$I198 VSS 0.0127781f
+Cext_503 \$I199 \$I200 0.30269f
+Cext_504 \$I199 RF_DCO_EN 0.292982f
+Cext_505 \$I199 TANK_P 0.153863f
+Cext_506 \$I199 VDD_DCO 0.778033f
+Cext_507 \$I199 VSS 1.09838f
+Cext_508 \$I199 sub! 4.8569f
+Cext_509 \$I2 \$I3 0.0448992f
+Cext_510 \$I2 \$I6 1.12939f
+Cext_511 \$I2 \$I8 0.0495249f
+Cext_512 \$I2 ACQ2 0.66538f
+Cext_513 \$I2 ACQ3 0.000429256f
+Cext_514 \$I2 TANK_N 0.533529f
+Cext_515 \$I2 TANK_P 0.626562f
+Cext_516 \$I2 TRK1 0.329928f
+Cext_517 \$I2 TRK2 0.0293697f
+Cext_518 \$I2 VDD_DCO 0.607451f
+Cext_519 \$I2 VSS 0.169621f
+Cext_520 \$I2 sub! 2.87769f
+Cext_521 \$I20 \$I21 0.874845f
+Cext_522 \$I20 \$I22 0.980117f
+Cext_523 \$I20 \$I23 1.04639f
+Cext_524 \$I20 \$I24 1.18432f
+Cext_525 \$I20 \$I25 1.47358f
+Cext_526 \$I20 \$I26 2.06301f
+Cext_527 \$I20 DCO_DITH 0.0864649f
+Cext_528 \$I20 TRK0 0.0861814f
+Cext_529 \$I20 TRK1 0.0853608f
+Cext_530 \$I20 TRK2 0.0853397f
+Cext_531 \$I20 TRK3 0.0853608f
+Cext_532 \$I20 TRK4 0.0861814f
+Cext_533 \$I20 TRK5 0.0861814f
+Cext_534 \$I20 TRK6 0.0865171f
+Cext_535 \$I20 TRK7 0.0557617f
+Cext_536 \$I20 VDD_DCO 3.96337f
+Cext_537 \$I20 VSS 0.00340045f
+Cext_538 \$I200 RF_DCO_EN 0.00102663f
+Cext_539 \$I200 TANK_P 0.0747925f
+Cext_540 \$I200 VDD_DCO 0.748208f
+Cext_541 \$I200 VSS 0.00439986f
+Cext_542 \$I200 sub! 2.33561f
+Cext_543 \$I202 TANK_N 0.86316f
+Cext_544 \$I202 TANK_P 0.342324f
+Cext_545 \$I202 VDD_DCO 0.701034f
+Cext_546 \$I203 TANK_N 0.346162f
+Cext_547 \$I203 TANK_P 0.863374f
+Cext_548 \$I203 VDD_DCO 0.7003f
+Cext_549 \$I21 \$I22 0.0538021f
+Cext_550 \$I21 \$I37 0.0116766f
+Cext_551 \$I21 \$I7 0.0116766f
+Cext_552 \$I21 DCO_DITH 0.835259f
+Cext_553 \$I21 TRK0 0.00080358f
+Cext_554 \$I21 TRK6 0.19226f
+Cext_555 \$I21 TRK7 0.0130868f
+Cext_556 \$I21 VDD_DCO 0.417191f
+Cext_557 \$I21 VSS 0.148546f
+Cext_558 \$I21 sub! 2.17338f
+Cext_559 \$I22 \$I23 0.0568183f
+Cext_560 \$I22 \$I8 0.0111308f
+Cext_561 \$I22 DCO_DITH 0.000734259f
+Cext_562 \$I22 TRK0 0.835484f
+Cext_563 \$I22 TRK1 0.000793449f
+Cext_564 \$I22 TRK6 0.018888f
+Cext_565 \$I22 VDD_DCO 0.559332f
+Cext_566 \$I22 VSS 0.158398f
+Cext_567 \$I22 sub! 2.65757f
+Cext_568 \$I23 \$I24 0.0465203f
+Cext_569 \$I23 TRK1 0.835675f
+Cext_570 \$I23 TRK2 0.000147983f
+Cext_571 \$I23 VDD_DCO 0.57455f
+Cext_572 \$I23 VSS 0.154681f
+Cext_573 \$I23 sub! 2.57943f
+Cext_574 \$I24 \$I25 0.0417262f
+Cext_575 \$I24 TRK2 0.835465f
+Cext_576 \$I24 TRK3 0.000359879f
+Cext_577 \$I24 VDD_DCO 0.60373f
+Cext_578 \$I24 VSS 0.165863f
+Cext_579 \$I24 sub! 2.86019f
+Cext_580 \$I25 \$I26 0.0363404f
+Cext_581 \$I25 \$I3 0.00391052f
+Cext_582 \$I25 TRK3 0.836256f
+Cext_583 \$I25 TRK4 0.000448036f
+Cext_584 \$I25 VDD_DCO 0.682956f
+Cext_585 \$I25 VSS 0.173455f
+Cext_586 \$I25 sub! 3.45126f
+Cext_587 \$I26 \$I4 0.00448063f
+Cext_588 \$I26 TRK4 0.835505f
+Cext_589 \$I26 TRK5 0.000486361f
+Cext_590 \$I26 VDD_DCO 0.778958f
+Cext_591 \$I26 VSS 0.204388f
+Cext_592 \$I26 sub! 4.63291f
+Cext_593 \$I3 \$I4 0.0396333f
+Cext_594 \$I3 \$I6 1.37001f
+Cext_595 \$I3 ACQ3 0.675631f
+Cext_596 \$I3 ACQ4 0.000362939f
+Cext_597 \$I3 TANK_N 0.830605f
+Cext_598 \$I3 TANK_P 0.909225f
+Cext_599 \$I3 TRK2 0.108449f
+Cext_600 \$I3 TRK3 0.13811f
+Cext_601 \$I3 VDD_DCO 0.694134f
+Cext_602 \$I3 VSS 0.184119f
+Cext_603 \$I3 sub! 3.49593f
+Cext_604 \$I36 \$I37 6.53977f
+Cext_605 \$I36 TRK6 0.0864649f
+Cext_606 \$I36 TRK7 0.0557617f
+Cext_607 \$I36 VDD_DCO 1.42582f
+Cext_608 \$I36 VSS 0.00358637f
+Cext_609 \$I37 \$I44 0.0116766f
+Cext_610 \$I37 TRK6 0.797218f
+Cext_611 \$I37 TRK7 0.0131496f
+Cext_612 \$I37 VDD_DCO 1.98943f
+Cext_613 \$I37 VSS 0.403827f
+Cext_614 \$I37 sub! 13.1602f
+Cext_615 \$I4 \$I5 0.0141091f
+Cext_616 \$I4 \$I6 1.87327f
+Cext_617 \$I4 ACQ4 0.68212f
+Cext_618 \$I4 ACQ5 0.000242969f
+Cext_619 \$I4 TANK_N 1.42545f
+Cext_620 \$I4 TANK_P 1.43615f
+Cext_621 \$I4 TRK3 0.0104744f
+Cext_622 \$I4 TRK4 0.16724f
+Cext_623 \$I4 VDD_DCO 0.802873f
+Cext_624 \$I4 VSS 0.222465f
+Cext_625 \$I4 sub! 4.72638f
+Cext_626 \$I43 \$I44 12.9012f
+Cext_627 \$I43 TRK7 0.0864649f
+Cext_628 \$I43 VDD_DCO 2.49832f
+Cext_629 \$I44 LC|VCT 0.0783949f
+Cext_630 \$I44 TRK7 0.667517f
+Cext_631 \$I44 VDD_DCO 3.94028f
+Cext_632 \$I44 VSS 0.197567f
+Cext_633 \$I44 sub! 25.7642f
+Cext_634 \$I5 \$I6 3.0807f
+Cext_635 \$I5 ACQ5 0.68178f
+Cext_636 \$I5 TANK_N 2.59567f
+Cext_637 \$I5 TANK_P 2.61919f
+Cext_638 \$I5 TRK5 0.198379f
+Cext_639 \$I5 VDD_DCO 1.19075f
+Cext_640 \$I5 VSS 0.289973f
+Cext_641 \$I5 sub! 7.42099f
+Cext_642 \$I54 \$I55 0.40928f
+Cext_643 \$I54 \$I56 0.0358174f
+Cext_644 \$I54 \$I63 0.836734f
+Cext_645 \$I54 \$I65 0.390805f
+Cext_646 \$I54 \$I67 0.366587f
+Cext_647 \$I54 B_OUT_P|CLK_IN 0.328949f
+Cext_648 \$I54 VDD_DCO 0.248443f
+Cext_649 \$I54 VSS 0.342909f
+Cext_650 \$I54 sub! 2.51242f
+Cext_651 \$I55 \$I56 0.306734f
+Cext_652 \$I55 \$I63 0.0190519f
+Cext_653 \$I55 B_OUT_P|CLK_IN 0.125033f
+Cext_654 \$I55 RF_PA_EN 0.0014444f
+Cext_655 \$I55 VSS 0.722247f
+Cext_656 \$I55 sub! 1.4236f
+Cext_657 \$I56 \$I57 0.379621f
+Cext_658 \$I56 \$I63 0.47749f
+Cext_659 \$I56 \$I67 0.478082f
+Cext_660 \$I56 B_OUT_P|CLK_IN 1.06476f
+Cext_661 \$I56 VDD_DCO 0.95269f
+Cext_662 \$I56 VSS 0.122003f
+Cext_663 \$I56 sub! 3.09993f
+Cext_664 \$I57 \$I63 0.322442f
+Cext_665 \$I57 B_OUT_P|CLK_IN 0.103794f
+Cext_666 \$I57 RF_PA_EN 0.0014444f
+Cext_667 \$I57 VSS 0.719903f
+Cext_668 \$I57 sub! 1.36084f
+Cext_669 \$I58 \$I59 0.333519f
+Cext_670 \$I58 \$I60 0.134726f
+Cext_671 \$I58 \$I61 0.973057f
+Cext_672 \$I58 \$I62 0.106267f
+Cext_673 \$I58 \$I63 1.17922f
+Cext_674 \$I58 \$I64 1.93428f
+Cext_675 \$I58 \$I66 0.42922f
+Cext_676 \$I58 \$I67 0.325967f
+Cext_677 \$I58 \$I68 0.381525f
+Cext_678 \$I58 B_OUT_P|CLK_IN 0.346258f
+Cext_679 \$I58 CLK_DIV4 0.367316f
+Cext_680 \$I58 VDD_DCO 1.19376f
+Cext_681 \$I58 VSS 0.365239f
+Cext_682 \$I58 sub! 7.03221f
+Cext_683 \$I59 \$I60 0.301789f
+Cext_684 \$I59 \$I61 0.0391076f
+Cext_685 \$I59 \$I64 0.704072f
+Cext_686 \$I59 \$I66 0.203149f
+Cext_687 \$I59 \$I68 0.419157f
+Cext_688 \$I59 B_OUT_P|CLK_IN 0.000302742f
+Cext_689 \$I59 VDD_DCO 0.253312f
+Cext_690 \$I59 VSS 0.204949f
+Cext_691 \$I59 sub! 2.33919f
+Cext_692 \$I6 \$I7 0.859501f
+Cext_693 \$I6 \$I8 0.968823f
+Cext_694 \$I6 ACQ0 0.0864494f
+Cext_695 \$I6 ACQ1 0.0861567f
+Cext_696 \$I6 ACQ2 0.0853207f
+Cext_697 \$I6 ACQ3 0.0853207f
+Cext_698 \$I6 ACQ4 0.0861567f
+Cext_699 \$I6 ACQ5 0.0861567f
+Cext_700 \$I6 DCO_DITH 0.0657413f
+Cext_701 \$I6 TANK_N 3.52398f
+Cext_702 \$I6 TANK_P 3.65033f
+Cext_703 \$I6 TRK0 0.0916307f
+Cext_704 \$I6 TRK1 0.0865422f
+Cext_705 \$I6 TRK2 0.0818724f
+Cext_706 \$I6 TRK3 0.0746421f
+Cext_707 \$I6 TRK4 0.0361344f
+Cext_708 \$I6 TRK5 0.0269274f
+Cext_709 \$I6 TRK6 0.0567002f
+Cext_710 \$I6 TRK7 0.0557617f
+Cext_711 \$I6 VDD_DCO 3.41769f
+Cext_712 \$I6 VSS 0.0119388f
+Cext_713 \$I60 \$I61 0.152384f
+Cext_714 \$I60 \$I62 0.000154965f
+Cext_715 \$I60 \$I64 0.0186704f
+Cext_716 \$I60 RF_PA_EN 0.000808936f
+Cext_717 \$I60 VSS 0.495012f
+Cext_718 \$I60 sub! 1.38336f
+Cext_719 \$I61 \$I62 0.270096f
+Cext_720 \$I61 \$I64 0.467595f
+Cext_721 \$I61 \$I68 0.503922f
+Cext_722 \$I61 B_OUT_P|CLK_IN 0.000302742f
+Cext_723 \$I61 VDD_DCO 0.64667f
+Cext_724 \$I61 VSS 0.106268f
+Cext_725 \$I61 sub! 2.86235f
+Cext_726 \$I62 \$I64 0.167174f
+Cext_727 \$I62 CLK_DIV4 0.000154965f
+Cext_728 \$I62 RF_PA_EN 0.000808936f
+Cext_729 \$I62 VSS 0.4967f
+Cext_730 \$I62 sub! 1.31974f
+Cext_731 \$I63 \$I65 0.119678f
+Cext_732 \$I63 \$I67 0.649272f
+Cext_733 \$I63 B_OUT_P|CLK_IN 2.16364f
+Cext_734 \$I63 VDD_DCO 1.34455f
+Cext_735 \$I63 VSS 0.16546f
+Cext_736 \$I63 sub! 6.13854f
+Cext_737 \$I64 \$I66 0.113294f
+Cext_738 \$I64 \$I68 0.631806f
+Cext_739 \$I64 CLK_DIV4 1.0651f
+Cext_740 \$I64 VDD_DCO 0.960701f
+Cext_741 \$I64 VSS 0.153366f
+Cext_742 \$I64 sub! 5.58301f
+Cext_743 \$I65 \$I67 0.675562f
+Cext_744 \$I65 B_OUT_P|CLK_IN 0.49453f
+Cext_745 \$I65 VDD_DCO 0.974363f
+Cext_746 \$I65 sub! 0.711742f
+Cext_747 \$I66 \$I68 0.664319f
+Cext_748 \$I66 B_OUT_P|CLK_IN 0.000302742f
+Cext_749 \$I66 VDD_DCO 0.720067f
+Cext_750 \$I66 sub! 0.66181f
+Cext_751 \$I67 B_OUT_P|CLK_IN 0.559521f
+Cext_752 \$I67 RF_PA_EN 0.00620076f
+Cext_753 \$I67 VDD_DCO 2.28057f
+Cext_754 \$I68 B_OUT_P|CLK_IN 0.0382156f
+Cext_755 \$I68 CLK_DIV4 0.421846f
+Cext_756 \$I68 VDD_DCO 1.79134f
+Cext_757 \$I7 \$I8 0.0571835f
+Cext_758 \$I7 ACQ0 0.681518f
+Cext_759 \$I7 ACQ1 0.0260017f
+Cext_760 \$I7 DCO_DITH 0.291618f
+Cext_761 \$I7 TANK_N 0.283747f
+Cext_762 \$I7 TANK_P 0.391825f
+Cext_763 \$I7 TRK0 0.0051758f
+Cext_764 \$I7 TRK6 0.162632f
+Cext_765 \$I7 TRK7 0.0113226f
+Cext_766 \$I7 VDD_DCO 0.415126f
+Cext_767 \$I7 VSS 0.149283f
+Cext_768 \$I7 sub! 2.18785f
+Cext_769 \$I74 \$I76 0.297914f
+Cext_770 \$I74 \$I77 0.535687f
+Cext_771 \$I74 \$I79 0.0307983f
+Cext_772 \$I74 B_OUT_P|CLK_IN 0.00189464f
+Cext_773 \$I74 PA_PWR1 0.384163f
+Cext_774 \$I74 RF_PA_EN 0.211127f
+Cext_775 \$I74 VSS 0.527898f
+Cext_776 \$I74 sub! 2.11816f
+Cext_777 \$I75 \$I76 0.0031298f
+Cext_778 \$I75 \$I77 0.526662f
+Cext_779 \$I75 \$I78 0.288837f
+Cext_780 \$I75 \$I79 0.0102467f
+Cext_781 \$I75 \$I80 0.26144f
+Cext_782 \$I75 B_OUT_P|CLK_IN 0.00189464f
+Cext_783 \$I75 PA_PWR0 0.384163f
+Cext_784 \$I75 RF_PA_EN 0.211864f
+Cext_785 \$I75 VSS 0.525367f
+Cext_786 \$I75 sub! 1.98017f
+Cext_787 \$I76 \$I77 16.0087f
+Cext_788 \$I76 \$I78 0.212017f
+Cext_789 \$I76 \$I79 1.68988f
+Cext_790 \$I76 \$I80 0.0853105f
+Cext_791 \$I76 \$I81 0.754106f
+Cext_792 \$I76 \$I85 0.022855f
+Cext_793 \$I76 \$I86 0.0286042f
+Cext_794 \$I76 \$I87 0.0286042f
+Cext_795 \$I76 \$I88 0.0321932f
+Cext_796 \$I76 \$I90 1.19379f
+Cext_797 \$I76 B_OUT_P|CLK_IN 7.69122f
+Cext_798 \$I76 PA_PWR0 0.127538f
+Cext_799 \$I76 PA_PWR1 1.07351f
+Cext_800 \$I76 RF_PA_EN 1.16768f
+Cext_801 \$I76 VDD_PA 1.15796f
+Cext_802 \$I76 VSS 0.217904f
+Cext_803 \$I76 sub! 21.0009f
+Cext_804 \$I77 \$I78 7.18199f
+Cext_805 \$I77 \$I79 0.152421f
+Cext_806 \$I77 \$I80 0.0947691f
+Cext_807 \$I77 \$I81 0.33856f
+Cext_808 \$I77 \$I85 0.022855f
+Cext_809 \$I77 \$I86 0.022855f
+Cext_810 \$I77 \$I87 0.022855f
+Cext_811 \$I77 \$I88 0.0321932f
+Cext_812 \$I77 \$I90 1.44498f
+Cext_813 \$I77 B_OUT_P|CLK_IN 1.45411f
+Cext_814 \$I77 PA_PWR0 0.11467f
+Cext_815 \$I77 PA_PWR1 0.113441f
+Cext_816 \$I77 RF_PA_EN 0.333349f
+Cext_817 \$I77 VDD_PA 0.847244f
+Cext_818 \$I77 VSS 0.347747f
+Cext_819 \$I77 sub! 15.4376f
+Cext_820 \$I78 \$I79 11.5485f
+Cext_821 \$I78 \$I80 0.824542f
+Cext_822 \$I78 \$I81 0.744603f
+Cext_823 \$I78 \$I85 0.022855f
+Cext_824 \$I78 \$I86 0.022855f
+Cext_825 \$I78 \$I87 0.022855f
+Cext_826 \$I78 \$I88 0.0321932f
+Cext_827 \$I78 \$I90 0.525892f
+Cext_828 \$I78 B_OUT_P|CLK_IN 0.551945f
+Cext_829 \$I78 PA_PWR0 0.815939f
+Cext_830 \$I78 PA_PWR1 0.639859f
+Cext_831 \$I78 RF_PA_EN 1.25788f
+Cext_832 \$I78 VDD_PA 1.15499f
+Cext_833 \$I78 VSS 0.21885f
+Cext_834 \$I78 sub! 16.8038f
+Cext_835 \$I79 \$I80 4.29258f
+Cext_836 \$I79 \$I81 0.342821f
+Cext_837 \$I79 \$I85 0.022855f
+Cext_838 \$I79 \$I86 0.022855f
+Cext_839 \$I79 \$I87 0.022855f
+Cext_840 \$I79 \$I88 0.0321932f
+Cext_841 \$I79 \$I90 1.22433f
+Cext_842 \$I79 B_OUT_P|CLK_IN 1.24617f
+Cext_843 \$I79 PA_PWR0 0.115046f
+Cext_844 \$I79 PA_PWR1 0.143726f
+Cext_845 \$I79 RF_PA_EN 0.365361f
+Cext_846 \$I79 VDD_PA 0.859806f
+Cext_847 \$I79 VSS 0.298942f
+Cext_848 \$I79 sub! 11.7712f
+Cext_849 \$I8 ACQ1 0.682125f
+Cext_850 \$I8 ACQ2 0.000366699f
+Cext_851 \$I8 DCO_DITH 0.000724856f
+Cext_852 \$I8 TANK_N 0.397977f
+Cext_853 \$I8 TANK_P 0.435713f
+Cext_854 \$I8 TRK0 0.253884f
+Cext_855 \$I8 TRK1 0.00882683f
+Cext_856 \$I8 TRK6 0.0148735f
+Cext_857 \$I8 VDD_DCO 0.552631f
+Cext_858 \$I8 VSS 0.166279f
+Cext_859 \$I8 sub! 2.64936f
+Cext_860 \$I80 \$I81 0.336167f
+Cext_861 \$I80 \$I85 0.022855f
+Cext_862 \$I80 \$I86 0.022855f
+Cext_863 \$I80 \$I87 0.022855f
+Cext_864 \$I80 \$I88 0.0321932f
+Cext_865 \$I80 \$I90 0.481973f
+Cext_866 \$I80 \$I91 0.0259907f
+Cext_867 \$I80 \$I95 0.78002f
+Cext_868 \$I80 \$I96 0.262478f
+Cext_869 \$I80 \$I97 0.00621173f
+Cext_870 \$I80 \$I98 1.07748f
+Cext_871 \$I80 \$I99 0.461996f
+Cext_872 \$I80 B_OUT_P|CLK_IN 0.505683f
+Cext_873 \$I80 PA_PWR0 0.109284f
+Cext_874 \$I80 PA_PWR1 0.790167f
+Cext_875 \$I80 RF_PA_EN 7.14373f
+Cext_876 \$I80 VDD_PA 0.592885f
+Cext_877 \$I80 VSS 0.280874f
+Cext_878 \$I80 sub! 12.2603f
+Cext_879 \$I81 PA_PWR0 0.0911888f
+Cext_880 \$I81 PA_PWR1 0.0981909f
+Cext_881 \$I81 RF_PA_EN 0.50175f
+Cext_882 \$I81 VDD_PA 2.3792f
+Cext_883 \$I85 \$I86 0.437281f
+Cext_884 \$I85 \$I87 0.381201f
+Cext_885 \$I85 \$I88 2.14668f
+Cext_886 \$I85 \$I89 0.851701f
+Cext_887 \$I85 \$I90 0.257487f
+Cext_888 \$I85 B_OUT_P|CLK_IN 2.23654f
+Cext_889 \$I85 RF_PA_EN 0.0345634f
+Cext_890 \$I85 VDD_PA 2.75943f
+Cext_891 \$I85 VSS 0.999376f
+Cext_892 \$I85 sub! 8.75599f
+Cext_893 \$I86 \$I87 3.11509f
+Cext_894 \$I86 \$I88 0.0882974f
+Cext_895 \$I86 \$I89 0.846059f
+Cext_896 \$I86 \$I90 3.17429f
+Cext_897 \$I86 B_OUT_P|CLK_IN 0.403864f
+Cext_898 \$I86 RF_PA_EN 0.0345634f
+Cext_899 \$I86 VDD_PA 2.74005f
+Cext_900 \$I86 VSS 1.00058f
+Cext_901 \$I86 sub! 9.84937f
+Cext_902 \$I87 \$I88 0.651703f
+Cext_903 \$I87 \$I89 0.369984f
+Cext_904 \$I87 \$I90 0.15754f
+Cext_905 \$I87 B_OUT_P|CLK_IN 1.74559f
+Cext_906 \$I87 RF_PA_EN 0.0345634f
+Cext_907 \$I87 TANK_N 123.943f
+Cext_908 \$I87 TANK_P 0.0122458f
+Cext_909 \$I87 VDD_PA 0.706226f
+Cext_910 \$I87 VSS 0.145662f
+Cext_911 \$I87 sub! 9.88773f
+Cext_912 \$I88 \$I89 0.393688f
+Cext_913 \$I88 \$I90 0.154336f
+Cext_914 \$I88 B_OUT_P|CLK_IN 0.120928f
+Cext_915 \$I88 RF_PA_EN 0.0439016f
+Cext_916 \$I88 TANK_N 0.0971426f
+Cext_917 \$I88 TANK_P 123.86f
+Cext_918 \$I88 VDD_PA 0.75033f
+Cext_919 \$I88 VSS 0.145576f
+Cext_920 \$I88 sub! 9.29374f
+Cext_921 \$I89 \$I90 0.36843f
+Cext_922 \$I89 B_OUT_P|CLK_IN 0.374551f
+Cext_923 \$I89 RF_PA_EN 0.032944f
+Cext_924 \$I89 VDD_PA 2.58703f
+Cext_925 \$I89 VSS 0.0025411f
+Cext_926 \$I90 B_OUT_P|CLK_IN 7.44467f
+Cext_927 \$I90 RF_PA_EN 1.02349f
+Cext_928 \$I90 VDD_PA 4.59767f
+Cext_929 \$I90 VSS 1.45815f
+Cext_930 \$I90 sub! 33.538f
+Cext_931 \$I91 \$I95 0.430159f
+Cext_932 \$I91 \$I96 0.0245235f
+Cext_933 \$I91 B_OUT_P|CLK_IN 0.231403f
+Cext_934 \$I91 RF_PA_EN 0.402624f
+Cext_935 \$I91 VSS 0.574606f
+Cext_936 \$I91 sub! 2.55508f
+Cext_937 \$I95 \$I96 0.813648f
+Cext_938 \$I95 \$I98 0.000123312f
+Cext_939 \$I95 B_OUT_P|CLK_IN 1.05134f
+Cext_940 \$I95 RF_PA_EN 0.743639f
+Cext_941 \$I95 VDD_PA 1.22257f
+Cext_942 \$I95 VSS 0.105129f
+Cext_943 \$I95 sub! 4.34781f
+Cext_944 \$I96 \$I97 0.553104f
+Cext_945 \$I96 \$I98 1.01033f
+Cext_946 \$I96 \$I99 0.0395598f
+Cext_947 \$I96 B_OUT_P|CLK_IN 0.374914f
+Cext_948 \$I96 PA_OUT_P 0.745887f
+Cext_949 \$I96 VDD_PA 0.657076f
+Cext_950 \$I96 VSS 0.283926f
+Cext_951 \$I96 sub! 4.43334f
+Cext_952 \$I97 \$I98 0.849935f
+Cext_953 \$I97 PA_OUT_P 0.409406f
+Cext_954 \$I97 VDD_PA 1.10346f
+Cext_955 \$I97 VSS 0.214156f
+Cext_956 \$I97 sub! 2.97964f
+Cext_957 \$I98 \$I99 0.417903f
+Cext_958 \$I98 B_OUT_P|CLK_IN 0.416488f
+Cext_959 \$I98 VDD_PA 0.582475f
+Cext_960 \$I98 VSS 0.400627f
+Cext_961 \$I98 sub! 4.99302f
+Cext_962 \$I99 B_OUT_P|CLK_IN 0.138293f
+Cext_963 \$I99 VDD_PA 1.10471f
+Cext_964 \$I99 VSS 0.000506034f
+Cext_965 \$I99 sub! 1.47349f
+Cext_966 ACQ0 ACQ1 0.0137149f
+Cext_967 ACQ0 DCO_DITH 0.200244f
+Cext_968 ACQ0 TANK_N 0.14818f
+Cext_969 ACQ0 TANK_P 0.132722f
+Cext_970 ACQ0 TRK6 0.0022848f
+Cext_971 ACQ0 TRK7 0.39869f
+Cext_972 ACQ0 VDD_DCO 0.155493f
+Cext_973 ACQ0 VSS 0.38646f
+Cext_974 ACQ0 sub! 2.57243f
+Cext_975 ACQ1 DCO_DITH 0.015011f
+Cext_976 ACQ1 TANK_N 0.304696f
+Cext_977 ACQ1 TANK_P 0.111507f
+Cext_978 ACQ1 TRK0 0.203341f
+Cext_979 ACQ1 TRK6 0.801865f
+Cext_980 ACQ1 VDD_DCO 0.155245f
+Cext_981 ACQ1 VSS 0.363418f
+Cext_982 ACQ1 sub! 2.36474f
+Cext_983 ACQ2 TANK_N 0.288899f
+Cext_984 ACQ2 TANK_P 0.134905f
+Cext_985 ACQ2 TRK1 0.30355f
+Cext_986 ACQ2 VDD_DCO 0.155057f
+Cext_987 ACQ2 VSS 0.387207f
+Cext_988 ACQ2 sub! 2.6737f
+Cext_989 ACQ3 TANK_N 0.266953f
+Cext_990 ACQ3 TANK_P 0.139257f
+Cext_991 ACQ3 TRK2 0.856774f
+Cext_992 ACQ3 VDD_DCO 0.154985f
+Cext_993 ACQ3 VSS 0.374152f
+Cext_994 ACQ3 sub! 2.57065f
+Cext_995 ACQ4 TANK_N 0.255184f
+Cext_996 ACQ4 TANK_P 0.114992f
+Cext_997 ACQ4 TRK3 0.41449f
+Cext_998 ACQ4 VDD_DCO 0.155094f
+Cext_999 ACQ4 VSS 0.379533f
+Cext_1000 ACQ4 sub! 2.62705f
+Cext_1001 ACQ5 TANK_N 0.234784f
+Cext_1002 ACQ5 TANK_P 0.115855f
+Cext_1003 ACQ5 VDD_DCO 0.155094f
+Cext_1004 ACQ5 VSS 0.391528f
+Cext_1005 ACQ5 sub! 2.8976f
+Cext_1006 B_OUT_P|CLK_IN RF_PA_EN 1.38458f
+Cext_1007 B_OUT_P|CLK_IN VDD_DCO 0.637777f
+Cext_1008 B_OUT_P|CLK_IN VDD_PA 4.87126f
+Cext_1009 B_OUT_P|CLK_IN VSS 2.76448f
+Cext_1010 B_OUT_P|CLK_IN sub! 42.1776f
+Cext_1011 CLK_DIV4 VDD_DCO 0.593441f
+Cext_1012 CLK_DIV4 VSS 0.334839f
+Cext_1013 CLK_DIV4 sub! 3.29484f
+Cext_1014 DCO_DITH TANK_N 0.0465094f
+Cext_1015 DCO_DITH TANK_P 0.10048f
+Cext_1016 DCO_DITH TRK0 0.0212674f
+Cext_1017 DCO_DITH TRK6 0.977714f
+Cext_1018 DCO_DITH TRK7 0.0253456f
+Cext_1019 DCO_DITH VDD_DCO 0.442338f
+Cext_1020 DCO_DITH VSS 0.631721f
+Cext_1021 DCO_DITH sub! 3.3008f
+Cext_1022 LC|VCT TANK_N 5.99933f
+Cext_1023 LC|VCT TANK_P 6.65606f
+Cext_1024 LC|VCT VDD_DCO 1.17967f
+Cext_1025 LC|VCT VSS 1.95965p
+Cext_1026 LC|VCT sub! 47.3744f
+Cext_1027 PA_OUT_N PA_OUT_P 3.27063f
+Cext_1028 PA_OUT_N VDD_PA 9.77206f
+Cext_1029 PA_OUT_N VSS 5.5447f
+Cext_1030 PA_OUT_N sub! 21.705f
+Cext_1031 PA_OUT_P VDD_PA 7.70896f
+Cext_1032 PA_OUT_P VSS 5.55039f
+Cext_1033 PA_OUT_P sub! 22.1201f
+Cext_1034 PA_PWR0 PA_PWR1 5.37234f
+Cext_1035 PA_PWR0 RF_PA_EN 3.24362f
+Cext_1036 PA_PWR0 VDD_DCO 0.330647f
+Cext_1037 PA_PWR0 VDD_PA 0.234834f
+Cext_1038 PA_PWR0 VSS 0.431051f
+Cext_1039 PA_PWR0 sub! 11.3891f
+Cext_1040 PA_PWR1 RF_PA_EN 0.639686f
+Cext_1041 PA_PWR1 VDD_DCO 0.33838f
+Cext_1042 PA_PWR1 VDD_PA 0.247757f
+Cext_1043 PA_PWR1 VSS 0.440331f
+Cext_1044 PA_PWR1 sub! 15.3587f
+Cext_1045 PVT0 VDD_DCO 0.296442f
+Cext_1046 PVT0 VSS 0.0426436f
+Cext_1047 PVT0 sub! 3.75418f
+Cext_1048 PVT1 VDD_DCO 0.296442f
+Cext_1049 PVT1 VSS 0.0426436f
+Cext_1050 PVT1 sub! 3.75418f
+Cext_1051 PVT2 VDD_DCO 0.296442f
+Cext_1052 PVT2 VSS 0.0426436f
+Cext_1053 PVT2 sub! 3.75418f
+Cext_1054 PVT3 VDD_DCO 0.296442f
+Cext_1055 PVT3 VSS 0.0426436f
+Cext_1056 PVT3 sub! 3.75418f
+Cext_1057 PVT4 VDD_DCO 0.296442f
+Cext_1058 PVT4 VSS 0.0426436f
+Cext_1059 PVT4 sub! 3.75418f
+Cext_1060 PVT5 VDD_DCO 0.296442f
+Cext_1061 PVT5 VSS 0.0426436f
+Cext_1062 PVT5 sub! 3.75418f
+Cext_1063 RF_DCO_EN TANK_P 0.106835f
+Cext_1064 RF_DCO_EN VDD_DCO 0.431445f
+Cext_1065 RF_DCO_EN VSS 0.352415f
+Cext_1066 RF_DCO_EN sub! 10.5879f
+Cext_1067 RF_PA_EN VDD_DCO 0.339191f
+Cext_1068 RF_PA_EN VDD_PA 1.48867f
+Cext_1069 RF_PA_EN VSS 1.62479f
+Cext_1070 RF_PA_EN sub! 24.6246f
+Cext_1071 TANK_N TANK_P 574.191f
+Cext_1072 TANK_N TRK0 0.0578631f
+Cext_1073 TANK_N TRK1 0.0497953f
+Cext_1074 TANK_N TRK2 0.0856738f
+Cext_1075 TANK_N TRK3 0.194569f
+Cext_1076 TANK_N TRK4 0.0759324f
+Cext_1077 TANK_N TRK5 0.0569868f
+Cext_1078 TANK_N TRK6 0.129835f
+Cext_1079 TANK_N TRK7 0.0581291f
+Cext_1080 TANK_N VDD_DCO 15.799f
+Cext_1081 TANK_N VSS 6.47878f
+Cext_1082 TANK_N sub! 137.975f
+Cext_1083 TANK_P TRK0 0.0597718f
+Cext_1084 TANK_P TRK1 0.0570289f
+Cext_1085 TANK_P TRK2 0.0600309f
+Cext_1086 TANK_P TRK3 0.0435252f
+Cext_1087 TANK_P TRK4 0.111729f
+Cext_1088 TANK_P TRK5 0.144345f
+Cext_1089 TANK_P TRK6 0.104144f
+Cext_1090 TANK_P TRK7 0.0581444f
+Cext_1091 TANK_P VDD_DCO 13.4147f
+Cext_1092 TANK_P VSS 8.88603f
+Cext_1093 TANK_P sub! 176.831f
+Cext_1094 TRK0 TRK6 0.245622f
+Cext_1095 TRK0 VDD_DCO 0.475857f
+Cext_1096 TRK0 VSS 0.667358f
+Cext_1097 TRK0 sub! 3.72074f
+Cext_1098 TRK1 VDD_DCO 0.493523f
+Cext_1099 TRK1 VSS 0.653937f
+Cext_1100 TRK1 sub! 3.69371f
+Cext_1101 TRK2 VDD_DCO 0.727298f
+Cext_1102 TRK2 VSS 0.645031f
+Cext_1103 TRK2 sub! 3.5951f
+Cext_1104 TRK3 VDD_DCO 0.438061f
+Cext_1105 TRK3 VSS 0.646832f
+Cext_1106 TRK3 sub! 3.68987f
+Cext_1107 TRK4 VDD_DCO 0.428672f
+Cext_1108 TRK4 VSS 0.663517f
+Cext_1109 TRK4 sub! 3.95341f
+Cext_1110 TRK5 VDD_DCO 0.428672f
+Cext_1111 TRK5 VSS 0.663517f
+Cext_1112 TRK5 sub! 3.99859f
+Cext_1113 TRK6 TRK7 0.0240077f
+Cext_1114 TRK6 VDD_DCO 0.708691f
+Cext_1115 TRK6 VSS 0.90123f
+Cext_1116 TRK6 sub! 4.33507f
+Cext_1117 TRK7 VDD_DCO 1.62135f
+Cext_1118 TRK7 VSS 1.34897f
+Cext_1119 TRK7 sub! 6.11934f
+Cext_1120 VDD_DCO VSS 50.6732f
+Cext_1121 VDD_DCO sub! 165.836f
+Cext_1122 VDD_PA VSS 8.70172f
+Cext_1123 VDD_PA sub! 67.9656f
+Cext_1124 VSS sub! 334.312f
+.ENDS neelshin_rf_tx_top

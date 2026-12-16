@@ -1,0 +1,116 @@
+16-Dec-2026 11:00:21 | INFO    | KLayout version detected: 0.30.14 (required >= 0.30.5)
+16-Dec-2026 11:00:21 | INFO    | Using DRC JSON file: /foss/pdks/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+16-Dec-2026 11:00:21 | INFO    | Running IHP-SG13G2 antenna checks on design /foss/designs/neelshin-130/verification/drc_full_audit/neelshin_top_logo_fill.drctmp.gds, topcell: neelshin_top_logo_fill
+2026-12-16 11:00:26 +0100: Memory Usage (456556K) : Starting running IHP-SG13G2 Klayout DRC antenna runset on /foss/designs/neelshin-130/verification/drc_full_audit/neelshin_top_logo_fill.drctmp.gds
+2026-12-16 11:00:26 +0100: Memory Usage (456556K) : Ruby Version for klayout: 3.2.3
+2026-12-16 11:00:26 +0100: Memory Usage (494008K) : Loading database to memory is complete.
+2026-12-16 11:00:26 +0100: Memory Usage (494008K) : IHP-SG13G2 Klayout DRC antenna runset output at: /foss/designs/neelshin-130/verification/drc_full_audit/neelshin_top_logo_fill.klayout.drc/antenna/neelshin_top_logo_fill.drctmp_neelshin_top_logo_fill_antenna.lyrdb
+2026-12-16 11:00:26 +0100: Memory Usage (494008K) : Evaluate switches.
+2026-12-16 11:00:26 +0100: Memory Usage (494008K) : KLayout will use 1 thread(s) in tiling mode.
+2026-12-16 11:00:26 +0100: Memory Usage (494008K) : deep mode is enabled for antenna table.
+2026-12-16 11:00:26 +0100: Memory Usage (494008K) : Read in polygons from layers.
+2026-12-16 11:00:27 +0100: Memory Usage (502920K) : activ_drw has 179968 polygons
+2026-12-16 11:00:27 +0100: Memory Usage (502920K) : gatpoly_drw has 171318 polygons
+2026-12-16 11:00:29 +0100: Memory Usage (515592K) : cont_drw has 4706856 polygons
+2026-12-16 11:00:29 +0100: Memory Usage (515592K) : nsd_block has 0 polygons
+2026-12-16 11:00:29 +0100: Memory Usage (515592K) : metal1_drw has 338818 polygons
+2026-12-16 11:00:29 +0100: Memory Usage (517640K) : metal2_drw has 208851 polygons
+2026-12-16 11:00:29 +0100: Memory Usage (517640K) : psd_drw has 74531 polygons
+2026-12-16 11:00:30 +0100: Memory Usage (517640K) : digisub_drw has 2011 polygons
+2026-12-16 11:00:30 +0100: Memory Usage (517640K) : via1_drw has 144926 polygons
+2026-12-16 11:00:30 +0100: Memory Usage (517640K) : via2_drw has 152491 polygons
+2026-12-16 11:00:30 +0100: Memory Usage (519176K) : metal3_drw has 111080 polygons
+2026-12-16 11:00:31 +0100: Memory Usage (519176K) : nwell_drw has 38793 polygons
+2026-12-16 11:00:31 +0100: Memory Usage (519176K) : nbulay_drw has 111 polygons
+2026-12-16 11:00:31 +0100: Memory Usage (519176K) : pwell_block has 1 polygons
+2026-12-16 11:00:31 +0100: Memory Usage (519176K) : via3_drw has 113115 polygons
+2026-12-16 11:00:32 +0100: Memory Usage (519304K) : metal4_drw has 22267 polygons
+2026-12-16 11:00:32 +0100: Memory Usage (519816K) : via4_drw has 113719 polygons
+2026-12-16 11:00:33 +0100: Memory Usage (519816K) : metal5_drw has 8777 polygons
+2026-12-16 11:00:33 +0100: Memory Usage (519816K) : recog_diode has 241 polygons
+2026-12-16 11:00:33 +0100: Memory Usage (519816K) : recog_esd has 0 polygons
+2026-12-16 11:00:34 +0100: Memory Usage (520456K) : topvia1_drw has 87631 polygons
+2026-12-16 11:00:34 +0100: Memory Usage (519892K) : topmetal1_drw has 4053 polygons
+2026-12-16 11:00:34 +0100: Memory Usage (519892K) : topvia2_drw has 59921 polygons
+2026-12-16 11:00:34 +0100: Memory Usage (519892K) : topmetal2_drw has 3835 polygons
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) : text_drw has 15002 polygons
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) : Total no. of polygons in the design is 6558316
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) : Loaded TECH DRC rules values from /foss/pdks/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) : Loaded default DRC rules values from /foss/pdks/ihp-sg13g2/libs.tech/klayout/tech/drc/rule_decks/sg13g2_tech_default.json
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) : The following rules values were missing in tech json and default values were used:
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) :   - NW_f1_digibnd
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) :   - Cnt_c_digibnd
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) :   - Cnt_c_sram
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) :   - Sdiod_b
+2026-12-16 11:00:35 +0100: Memory Usage (520424K) :   - Sdiod_c
+2026-12-16 11:00:35 +0100: Memory Usage (533240K) : Total area of the design is 2560000.0 um^2.
+2026-12-16 11:00:35 +0100: Memory Usage (533240K) : The design dimensions are 1600.0 µm * 1600.0 µm.
+2026-12-16 11:00:35 +0100: Memory Usage (533240K) : Starting general IHP-SG13G2 derivations.
+2026-12-16 11:01:10 +0100: Memory Usage (517996K) : Starting IHP-SG13G2 DRC rules.
+2026-12-16 11:01:10 +0100: Memory Usage (517996K) : Starting 7.1 Antenna Rules table
+2026-12-16 11:01:10 +0100: Memory Usage (518128K) : Executing rule Ant.a
+2026-12-16 11:01:24 +0100: Memory Usage (473116K) : Executing rule Ant.c
+2026-12-16 11:01:25 +0100: Memory Usage (473116K) : Starting cumulative antenna ratio calculations
+2026-12-16 11:01:25 +0100: Memory Usage (473116K) : Evaluating metal1_drw ratio
+2026-12-16 11:01:55 +0100: Memory Usage (438440K) : Evaluating via1_drw ratio
+2026-12-16 11:02:22 +0100: Memory Usage (417684K) : Evaluating metal2_drw ratio
+2026-12-16 11:02:58 +0100: Memory Usage (465208K) : Evaluating via2_drw ratio
+2026-12-16 11:03:35 +0100: Memory Usage (478428K) : Evaluating metal3_drw ratio
+2026-12-16 11:04:35 +0100: Memory Usage (487432K) : Evaluating via3_drw ratio
+2026-12-16 11:05:26 +0100: Memory Usage (488620K) : Evaluating metal4_drw ratio
+2026-12-16 11:05:59 +0100: Memory Usage (500648K) : Evaluating via4_drw ratio
+2026-12-16 11:06:32 +0100: Memory Usage (500008K) : Evaluating metal5_drw ratio
+2026-12-16 11:07:10 +0100: Memory Usage (478816K) : Evaluating topvia1_drw ratio
+2026-12-16 11:08:24 +0100: Memory Usage (492292K) : Evaluating topmetal1_drw ratio
+2026-12-16 11:08:58 +0100: Memory Usage (497672K) : Evaluating topvia2_drw ratio
+2026-12-16 11:09:33 +0100: Memory Usage (500744K) : Evaluating topmetal2_drw ratio
+2026-12-16 11:10:12 +0100: Memory Usage (504456K) : Evaluating diode presence
+2026-12-16 11:10:16 +0100: Memory Usage (523336K) : Creating base layer with all individual ratios and diode flag
+2026-12-16 11:10:53 +0100: Memory Usage (805276K) : Executing rules Ant.b and Ant.e
+2026-12-16 11:10:53 +0100: Memory Usage (805276K) : Executing Ant.b_Metal1
+2026-12-16 11:10:54 +0100: Memory Usage (807136K) : Executing Ant.e_Metal1
+2026-12-16 11:10:54 +0100: Memory Usage (807136K) : Evaluating cumulative ratio after Metal2
+2026-12-16 11:10:56 +0100: Memory Usage (807468K) : Executing Ant.b_Metal2
+2026-12-16 11:10:56 +0100: Memory Usage (807468K) : Executing Ant.e_Metal2
+2026-12-16 11:10:57 +0100: Memory Usage (807468K) : Evaluating cumulative ratio after Metal3
+2026-12-16 11:10:59 +0100: Memory Usage (807468K) : Executing Ant.b_Metal3
+2026-12-16 11:11:00 +0100: Memory Usage (807468K) : Executing Ant.e_Metal3
+2026-12-16 11:11:00 +0100: Memory Usage (807468K) : Evaluating cumulative ratio after Metal4
+2026-12-16 11:11:02 +0100: Memory Usage (807468K) : Executing Ant.b_Metal4
+2026-12-16 11:11:02 +0100: Memory Usage (807468K) : Executing Ant.e_Metal4
+2026-12-16 11:11:02 +0100: Memory Usage (807468K) : Evaluating cumulative ratio after Metal5
+2026-12-16 11:11:04 +0100: Memory Usage (813100K) : Executing Ant.b_Metal5
+2026-12-16 11:11:04 +0100: Memory Usage (813100K) : Executing Ant.e_Metal5
+2026-12-16 11:11:05 +0100: Memory Usage (813100K) : Evaluating cumulative ratio after TopMetal1
+2026-12-16 11:11:07 +0100: Memory Usage (849452K) : Executing Ant.b_TopMetal1
+2026-12-16 11:11:08 +0100: Memory Usage (849452K) : Executing Ant.e_TopMetal1
+2026-12-16 11:11:08 +0100: Memory Usage (849452K) : Evaluating cumulative ratio after TopMetal2
+2026-12-16 11:11:11 +0100: Memory Usage (928044K) : Executing Ant.b_TopMetal2
+2026-12-16 11:11:11 +0100: Memory Usage (928300K) : Executing Ant.e_TopMetal2
+2026-12-16 11:11:11 +0100: Memory Usage (928300K) : Executing rules Ant.d and Ant.f
+2026-12-16 11:11:11 +0100: Memory Usage (928300K) : Evaluating cumulative ratio after Via1
+2026-12-16 11:11:14 +0100: Memory Usage (1010988K) : Executing Ant.d_Via1
+2026-12-16 11:11:14 +0100: Memory Usage (1011244K) : Executing Ant.f_Via1
+2026-12-16 11:11:14 +0100: Memory Usage (1011244K) : Evaluating cumulative ratio after Via2
+2026-12-16 11:11:16 +0100: Memory Usage (1098412K) : Executing Ant.d_Via2
+2026-12-16 11:11:17 +0100: Memory Usage (1098668K) : Executing Ant.f_Via2
+2026-12-16 11:11:17 +0100: Memory Usage (1098668K) : Evaluating cumulative ratio after Via3
+2026-12-16 11:11:19 +0100: Memory Usage (1190060K) : Executing Ant.d_Via3
+2026-12-16 11:11:20 +0100: Memory Usage (1190188K) : Executing Ant.f_Via3
+2026-12-16 11:11:20 +0100: Memory Usage (1190188K) : Evaluating cumulative ratio after Via4
+2026-12-16 11:11:22 +0100: Memory Usage (1284524K) : Executing Ant.d_Via4
+2026-12-16 11:11:22 +0100: Memory Usage (1284780K) : Executing Ant.f_Via4
+2026-12-16 11:11:23 +0100: Memory Usage (1284780K) : Evaluating cumulative ratio after TopVia1
+2026-12-16 11:11:25 +0100: Memory Usage (1382188K) : Executing Ant.d_TopVia1
+2026-12-16 11:11:25 +0100: Memory Usage (1382444K) : Executing Ant.f_TopVia1
+2026-12-16 11:11:26 +0100: Memory Usage (1382444K) : Evaluating cumulative ratio after TopVia2
+2026-12-16 11:11:29 +0100: Memory Usage (1483180K) : Executing Ant.d_TopVia2
+2026-12-16 11:11:29 +0100: Memory Usage (1483308K) : Executing Ant.f_TopVia2
+2026-12-16 11:11:29 +0100: Memory Usage (1483308K) : Executing rule Ant.g
+2026-12-16 11:11:31 +0100: Memory Usage (1492804K) : Executing rule Ant.h
+2026-12-16 11:11:32 +0100: Memory Usage (1502020K) : Executing rule Ant.i
+16-Dec-2026 11:11:41 | INFO    | Completed running Antenna checks.
+16-Dec-2026 11:11:41 | INFO    | =====================================================================================
+16-Dec-2026 11:11:41 | INFO    | ✅ --- KLayout DRC Check Passed: No DRC violations detected in the layout. --- ✅
+16-Dec-2026 11:11:41 | INFO    | =====================================================================================
+16-Dec-2026 11:11:41 | INFO    | Total DRC Run time: 679.85 seconds (including execution, analysis, and reporting)

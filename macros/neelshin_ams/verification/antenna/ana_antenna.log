@@ -1,0 +1,59 @@
+
+Magic 8.3 revision 706 - Compiled on Mon Nov 23 04:18:12 PM CET 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology ihp-sg13g2 ...
+2 Magic internal units = 1 Lambda
+Input style sg13g2(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    pblock sealcont difffill nemitter hvnemitter hvisodiffres sealvia1 sealvia2 sealvia3 sealvia4 sealvia5 sealvia6 pillar solder seal glass thruvia inductor 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading ihp-sg13g2 Device Generator Menu ...
+Using technology "ihp-sg13g2", version 1.0.2
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "neelshin_ams_ana".
+Moving label "sub!" from space to ptapdiff in cell neelshin_ams_ana.
+Moving label "sub!" from space to ptapdiff in cell neelshin_ams_ana.
+Moving label "sub!" from space to ptapdiff in cell neelshin_ams_ana.
+Moving label "sub!" from space to ptapdiff in cell neelshin_ams_ana.
+Moving label "sub!" from space to ptapdiff in cell neelshin_ams_ana.
+Moving label "sub!" from space to ptapdiff in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal6 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal6 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal6 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Moving label "sub!" from space to metal5 in cell neelshin_ams_ana.
+Extracting neelshin_ams_ana into neelshin_ams_ana.ext:
+Processing neelshin_ams_ana
+neelshin_ams_ana: 6 warnings
+Total of 6 warnings.
+Reading extract file.
+Warning:  Ports "well" and "VDDA_1V8" are electrically shorted.
+Warning:  Ports "VDD" and "well" are electrically shorted.
+Building flattened netlist.
+Running antenna checks.
+antennacheck finished.

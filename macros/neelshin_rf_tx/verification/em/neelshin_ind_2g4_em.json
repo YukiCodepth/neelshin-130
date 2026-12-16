@@ -1,0 +1,13 @@
+{
+  "target_layer": "TopMetal1",
+  "f_eval_GHz": 2.45,
+  "L_diff_2p44GHz_nH": 3.8495,
+  "L_dc_0p5GHz_nH": 3.4476,
+  "R_diff_2p44GHz_Ohm": 3.488,
+  "Q_diff_2p44GHz": 16.99,
+  "SRF_GHz": 9.77,
+  "spice_L_half_nH": 1.0447,
+  "spice_R_half_Ohm": 1.744,
+  "spice_K_ind": 0.65,
+  "spice_C_sub_fF": 153.8
+}

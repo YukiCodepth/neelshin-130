@@ -1,0 +1,150 @@
+* NEELSHIN V1 Custom Analog Sub-Macro CDL (neelshin_ams_ana) - IHP SG13G2
+
+.SUBCKT neelshin_lvlshift VDD VDDA VSS IN_LV OUT_HV OUT_HV_B
+Mip IN_LV_B IN_LV VDD  VDD  sg13_lv_pmos w=0.8u l=0.13u
+Min IN_LV_B IN_LV VSS  VSS  sg13_lv_nmos w=0.4u l=0.13u
+Mn1 N_B     IN_LV   VSS  VSS  sg13_hv_nmos w=2.0u l=0.45u
+Mn2 N_P     IN_LV_B VSS  VSS  sg13_hv_nmos w=2.0u l=0.45u
+Mp1 N_B     N_P     VDDA VDDA sg13_hv_pmos w=0.5u l=1.00u
+Mp2 N_P     N_B     VDDA VDDA sg13_hv_pmos w=0.5u l=1.00u
+Mb1p OUT_HV   N_B    VDDA VDDA sg13_hv_pmos w=2.0u l=0.45u
+Mb1n OUT_HV   N_B    VSS  VSS  sg13_hv_nmos w=1.0u l=0.45u
+Mb2p OUT_HV_B OUT_HV VDDA VDDA sg13_hv_pmos w=2.0u l=0.45u
+Mb2n OUT_HV_B OUT_HV VSS  VSS  sg13_hv_nmos w=1.0u l=0.45u
+.ENDS neelshin_lvlshift
+
+.SUBCKT neelshin_hv_ota VDDA VSS INP INN VOUT VBIAS_P EN_HV EN_HV_B
+Men   TAIL_S EN_HV_B VDDA   VDDA sg13_hv_pmos w=16.0u l=0.45u
+Mtail TAIL   VBIAS_P TAIL_S VDDA sg13_hv_pmos w=8.0u  l=1.00u
+Mp1   N_M    INP     TAIL   VDDA sg13_hv_pmos w=24.0u l=0.80u
+Mp2   VOUT   INN     TAIL   VDDA sg13_hv_pmos w=24.0u l=0.80u
+Mn1   N_M    N_M     NS_COM VSS  sg13_hv_nmos w=4.0u  l=1.50u
+Mn2   VOUT   N_M     NS_COM VSS  sg13_hv_nmos w=4.0u  l=1.50u
+Men_n NS_COM EN_HV   VSS    VSS  sg13_hv_nmos w=8.0u  l=0.45u
+.ENDS neelshin_hv_ota
+
+.SUBCKT neelshin_bandgap VDDA VSS EN_HV EN_HV_B VREF_OUT VBE_OUT VG_BG
+X_ota VDDA VSS R2B_3 R2A_3 VG_BG VG_BG EN_HV EN_HV_B neelshin_hv_ota
+Moff    VG_BG  EN_HV  VDDA  VDDA sg13_hv_pmos w=2.0u  l=0.45u
+Msu_off SU_N   EN_HV  VDDA  VDDA sg13_hv_pmos w=1.0u  l=0.45u
+Msu_p   SU_N   VG_BG  VDDA  VDDA sg13_hv_pmos w=12.0u l=1.00u
+Rsu     SU_N   SU_B   VSS        rhigh w=0.5u l=40.0u m=1
+Msu_en  SU_B   EN_HV  VSS   VSS  sg13_hv_nmos w=1.0u  l=0.45u
+Msu_ip  SU_DRV SU_N   VDDA  VDDA sg13_hv_pmos w=1.0u  l=1.00u
+Msu_in  SU_DRV SU_N   VSS   VSS  sg13_hv_nmos w=3.0u  l=0.45u
+Msu_inj VG_BG  SU_DRV VSS   VSS  sg13_hv_nmos w=1.0u  l=0.45u
+Cbg     VG_BG  VDDA              cap_cmim w=16.0u l=16.0u m=1
+Mm1     VBE_OUT  VG_BG VDDA VDDA sg13_hv_pmos w=12.0u l=1.00u
+Mm2     VB       VG_BG VDDA VDDA sg13_hv_pmos w=12.0u l=1.00u
+Mm3     VREF_OUT VG_BG VDDA VDDA sg13_hv_pmos w=12.0u l=1.00u
+Qq1     VSS VSS VBE_OUT pnpMPA a=2p p=6u m=1
+Qq2_0   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_1   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_2   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_3   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_4   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_5   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_6   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Qq2_7   VSS VSS E8      pnpMPA a=2p p=6u m=1
+Rr1     VB      E8    VSS rhigh w=1.0u l=7.35u m=1
+Rr2a_0  VBE_OUT R2A_1 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_1  R2A_1   R2A_2 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_2  R2A_2   R2A_3 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_3  R2A_3   R2A_4 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_4  R2A_4   R2A_5 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_5  R2A_5   R2A_6 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2a_6  R2A_6   VSS   VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_0  VB      R2B_1 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_1  R2B_1   R2B_2 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_2  R2B_2   R2B_3 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_3  R2B_3   R2B_4 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_4  R2B_4   R2B_5 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_5  R2B_5   R2B_6 VSS rhigh w=1.0u l=7.0u  m=1
+Rr2b_6  R2B_6   VSS   VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_0   VREF_OUT R3_1 VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_1   R3_1     R3_2 VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_2   R3_2     R3_3 VSS rhigh w=1.0u l=7.0u  m=1
+Rr3_3   R3_3     VSS  VSS rhigh w=1.0u l=3.95u m=1
+.ENDS neelshin_bandgap
+
+.SUBCKT neelshin_ldo_1v2 VDDA VSS VREF_IN VG_BG EN_HV EN_HV_B VREG_1V2
+X_ota VDDA VSS VFB VREF_IN VG_PASS VG_BG EN_HV EN_HV_B neelshin_hv_ota
+Moff    VG_PASS EN_HV VDDA VDDA sg13_hv_pmos w=2.0u  l=0.45u
+Rrz     VG_PASS C_MID VSS       rppd w=0.5u l=5.0u m=1
+Cc      C_MID   VREG_1V2        cap_cmim w=22.0u l=22.0u m=1
+Mpass_0  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_1  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_2  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_3  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_4  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_5  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_6  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_7  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_8  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_9  VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_10 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_11 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_12 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_13 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_14 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Mpass_15 VREG_1V2 VG_PASS VDDA VDDA sg13_hv_pmos w=90.0u l=0.45u
+Rft0 VREG_1V2 FT1 VSS rhigh w=1.0u l=7.0u m=1
+Rft1 FT1      FT2 VSS rhigh w=1.0u l=7.0u m=1
+Rft2 FT2      FT3 VSS rhigh w=1.0u l=7.0u m=1
+Rft3 FT3      VFB VSS rhigh w=1.0u l=7.0u m=1
+Rfb0 VFB      FB1 VSS rhigh w=1.0u l=7.0u m=1
+Rfb1 FB1      FB2 VSS rhigh w=1.0u l=7.0u m=1
+Rfb2 FB2      FB3 VSS rhigh w=1.0u l=7.0u m=1
+Rfb3 FB3      VSS VSS rhigh w=1.0u l=7.0u m=1
+.ENDS neelshin_ldo_1v2
+
+.SUBCKT neelshin_cs_inv VDD VSS IN OUT VBP VBN
+Mhp PH  VBP VDD VDD sg13_lv_pmos w=1.0u l=0.50u
+Mp  OUT IN  PH  VDD sg13_lv_pmos w=1.0u l=0.25u
+Mn  OUT IN  NL  VSS sg13_lv_nmos w=0.5u l=0.25u
+Mhn NL  VBN VSS VSS sg13_lv_nmos w=0.5u l=0.50u
+Mcl VSS OUT VSS VSS sg13_lv_nmos w=2.0u l=0.60u
+.ENDS neelshin_cs_inv
+
+.SUBCKT neelshin_rosc_ana VDD VSS ROSC_EN SENS_MUX VBE_IN SENS_AIN ROSC_RAW
+Mmp   SENS_MUX_B SENS_MUX VDD VDD sg13_lv_pmos w=0.8u l=0.13u
+Mmn   SENS_MUX_B SENS_MUX VSS VSS sg13_lv_nmos w=0.4u l=0.13u
+Mtg0p VBE_IN   SENS_MUX   V_CTRL VDD sg13_lv_pmos w=1.0u l=0.13u
+Mtg0n VBE_IN   SENS_MUX_B V_CTRL VSS sg13_lv_nmos w=0.5u l=0.13u
+Mtg1p SENS_AIN SENS_MUX_B V_CTRL VDD sg13_lv_pmos w=1.0u l=0.13u
+Mtg1n SENS_AIN SENS_MUX   V_CTRL VSS sg13_lv_nmos w=0.5u l=0.13u
+Mvi   VBP    V_CTRL  N_DEG  VSS sg13_lv_nmos w=2.0u l=0.50u
+Rdeg  N_DEG  N_DEN   VSS        rppd w=0.5u l=30.0u m=1
+Mvien N_DEN  ROSC_EN VSS    VSS sg13_lv_nmos w=2.0u l=0.13u
+Mmp0  VBP VBP VDD VDD sg13_lv_pmos w=4.0u l=0.50u
+Mmp1  VBN VBP VDD VDD sg13_lv_pmos w=2.0u l=0.50u
+Mmn1  VBN VBN VSS VSS sg13_lv_nmos w=1.0u l=0.50u
+Mg_p1 N1  ROSC_EN VDD VDD sg13_lv_pmos w=1.0u l=0.25u
+Mg_p2 N1  N7      VDD VDD sg13_lv_pmos w=1.0u l=0.25u
+Mg_n1 N1  ROSC_EN NM0 VSS sg13_lv_nmos w=0.8u l=0.25u
+Mg_n2 NM0 N7      VSS VSS sg13_lv_nmos w=0.8u l=0.25u
+X_s1 VDD VSS N1 N2 VBP VBN neelshin_cs_inv
+X_s2 VDD VSS N2 N3 VBP VBN neelshin_cs_inv
+X_s3 VDD VSS N3 N4 VBP VBN neelshin_cs_inv
+X_s4 VDD VSS N4 N5 VBP VBN neelshin_cs_inv
+X_s5 VDD VSS N5 N6 VBP VBN neelshin_cs_inv
+X_s6 VDD VSS N6 N7 VBP VBN neelshin_cs_inv
+Mo1p OB       N7 VDD VDD sg13_lv_pmos w=1.2u l=0.13u
+Mo1n OB       N7 VSS VSS sg13_lv_nmos w=0.6u l=0.13u
+Mo2p ROSC_RAW OB VDD VDD sg13_lv_pmos w=2.4u l=0.13u
+Mo2n ROSC_RAW OB VSS VSS sg13_lv_nmos w=1.2u l=0.13u
+.ENDS neelshin_rosc_ana
+
+.SUBCKT neelshin_ams_ana VDD VDDA_1V8 VSS AMS_LDO_EN AMS_ROSC_EN AMS_SENS_MUX SENS_AIN VREG_1V2 VREF_TEST ROSC_RAW
+Morp1 OR_M      AMS_LDO_EN  VDD  VDD sg13_lv_pmos w=1.0u l=0.13u
+Morp2 BG_EN_B   AMS_ROSC_EN OR_M VDD sg13_lv_pmos w=1.0u l=0.13u
+Morn1 BG_EN_B   AMS_LDO_EN  VSS  VSS sg13_lv_nmos w=0.5u l=0.13u
+Morn2 BG_EN_B   AMS_ROSC_EN VSS  VSS sg13_lv_nmos w=0.5u l=0.13u
+Moip  BG_EN_LV  BG_EN_B     VDD  VDD sg13_lv_pmos w=1.0u l=0.13u
+Moin  BG_EN_LV  BG_EN_B     VSS  VSS sg13_lv_nmos w=0.5u l=0.13u
+X_ls_bg  VDD VDDA_1V8 VSS BG_EN_LV   BG_EN_HV  BG_EN_HV_B  neelshin_lvlshift
+X_ls_ldo VDD VDDA_1V8 VSS AMS_LDO_EN LDO_EN_HV LDO_EN_HV_B neelshin_lvlshift
+X_bg   VDDA_1V8 VSS BG_EN_HV BG_EN_HV_B VREF_TEST VBE_INT VG_BG neelshin_bandgap
+X_ldo  VDDA_1V8 VSS VREF_TEST VG_BG LDO_EN_HV LDO_EN_HV_B VREG_1V2 neelshin_ldo_1v2
+X_rosc VDD VSS AMS_ROSC_EN AMS_SENS_MUX VBE_INT SENS_AIN ROSC_RAW neelshin_rosc_ana
+.ENDS neelshin_ams_ana

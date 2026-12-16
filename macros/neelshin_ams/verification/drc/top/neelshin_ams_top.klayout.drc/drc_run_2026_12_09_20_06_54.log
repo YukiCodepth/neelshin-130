@@ -1,0 +1,7 @@
+09-Dec-2026 21:06:54 | INFO    | KLayout version detected: 0.30.14 (required >= 0.30.5)
+09-Dec-2026 21:06:54 | INFO    | Using DRC JSON file: /foss/pdks/ihp-sg13g2/libs.tech/klayout/python/sg13g2_pycell_lib/sg13g2_tech_mod.json
+09-Dec-2026 21:06:54 | INFO    | Running IHP-SG13G2 main checks on design /foss/designs/neelshin-130/macros/neelshin_ams/layout/neelshin_ams_top.gds, topcell: neelshin_ams_top
+09-Dec-2026 21:07:09 | INFO    | =====================================================================================
+09-Dec-2026 21:07:09 | INFO    | ✅ --- KLayout DRC Check Passed: No DRC violations detected in the layout. --- ✅
+09-Dec-2026 21:07:09 | INFO    | =====================================================================================
+09-Dec-2026 21:07:09 | INFO    | Total DRC Run time: 14.33 seconds (including execution, analysis, and reporting)

@@ -1,0 +1,66 @@
+library (neelshin_rf_tx_top) {
+  technology (cmos);
+  delay_model : table_lookup;
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1mA";
+  pulling_resistance_unit : "1kohm";
+  capacitive_load_unit (1, pf);
+  nom_process : 1.0;
+  nom_voltage : 1.2;
+  nom_temperature : 25.0;
+  operating_conditions (tt_1p2V_25C) {
+    process : 1.0;
+    voltage : 1.2;
+    temperature : 25.0;
+  }
+  default_operating_conditions : tt_1p2V_25C;
+  input_threshold_pct_fall : 50.0;
+  input_threshold_pct_rise : 50.0;
+  output_threshold_pct_fall : 50.0;
+  output_threshold_pct_rise : 50.0;
+  slew_lower_threshold_pct_fall : 20.0;
+  slew_lower_threshold_pct_rise : 20.0;
+  slew_upper_threshold_pct_fall : 80.0;
+  slew_upper_threshold_pct_rise : 80.0;
+
+  cell (neelshin_rf_tx_top) {
+    dont_touch : true;
+    dont_use : true;
+    is_macro_cell : true;
+    area : 628015.795;
+    pg_pin (VDD_DCO) { pg_type : primary_power; voltage_name : VDD_DCO; }
+    pg_pin (VDD_PA)  { pg_type : primary_power; voltage_name : VDD_PA; }
+    pg_pin (VSS)     { pg_type : primary_ground; voltage_name : VSS; }
+    pin (RF_DCO_EN) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (RF_PA_EN) { direction : input; capacitance : 0.02; related_power_pin : VDD_PA; related_ground_pin : VSS; }
+    pin (PA_PWR0) { direction : input; capacitance : 0.02; related_power_pin : VDD_PA; related_ground_pin : VSS; }
+    pin (PA_PWR1) { direction : input; capacitance : 0.02; related_power_pin : VDD_PA; related_ground_pin : VSS; }
+    pin (PVT0) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (PVT1) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (PVT2) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (PVT3) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (PVT4) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (PVT5) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (ACQ0) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (ACQ1) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (ACQ2) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (ACQ3) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (ACQ4) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (ACQ5) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK0) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK1) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK2) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK3) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK4) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK5) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK6) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TRK7) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (DCO_DITH) { direction : input; capacitance : 0.02; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (CLK_DIV4) { direction : output; max_capacitance : 0.25; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (PA_OUT_P) { direction : output; max_capacitance : 2.0; related_power_pin : VDD_PA; related_ground_pin : VSS; }
+    pin (PA_OUT_N) { direction : output; max_capacitance : 2.0; related_power_pin : VDD_PA; related_ground_pin : VSS; }
+    pin (TANK_P) { direction : inout; capacitance : 0.05; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+    pin (TANK_N) { direction : inout; capacitance : 0.05; related_power_pin : VDD_DCO; related_ground_pin : VSS; }
+  }
+}

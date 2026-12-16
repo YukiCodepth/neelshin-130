@@ -1,0 +1,38 @@
+// SPDX-FileCopyrightText: 2026 Aman Kumar
+(* blackbox *)
+module neelshin_rf_tx_top (
+    inout  wire VSS,
+    inout  wire VDD_DCO,
+    inout  wire VDD_PA,
+    input  wire RF_DCO_EN,
+    input  wire RF_PA_EN,
+    input  wire PA_PWR0,
+    input  wire PA_PWR1,
+    input  wire PVT0,
+    input  wire PVT1,
+    input  wire PVT2,
+    input  wire PVT3,
+    input  wire PVT4,
+    input  wire PVT5,
+    input  wire ACQ0,
+    input  wire ACQ1,
+    input  wire ACQ2,
+    input  wire ACQ3,
+    input  wire ACQ4,
+    input  wire ACQ5,
+    input  wire TRK0,
+    input  wire TRK1,
+    input  wire TRK2,
+    input  wire TRK3,
+    input  wire TRK4,
+    input  wire TRK5,
+    input  wire TRK6,
+    input  wire TRK7,
+    input  wire DCO_DITH,
+    output wire CLK_DIV4,
+    output wire PA_OUT_P,
+    output wire PA_OUT_N,
+    inout  wire TANK_P,
+    inout  wire TANK_N
+);
+endmodule

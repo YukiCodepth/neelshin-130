@@ -1,0 +1,271 @@
+# SPDX-FileCopyrightText: 2026 Aman Kumar
+# SPDX-License-Identifier: Apache-2.0 WITH SHL-2.1
+
+meta:
+  version: 3
+  flow: Chip
+  substituting_steps:
+    Checker.IllegalOverlap: null
+    KLayout.Filler: null
+
+DESIGN_NAME: neelshin_top
+VERILOG_FILES:
+  - dir::../../rtl/neelshin_top.sv
+  - dir::../../rtl/neelshin_core.sv
+
+VERILOG_DEFINES: [FUNCTIONAL]
+PRIMARY_GDSII_STREAMOUT_TOOL: klayout
+
+# ================================================================
+# Padframe: 8 pads per side, 32 bondpads (QFN-32 per doc/pinout.md)
+# ================================================================
+PAD_WEST: [
+    "g_inputs\\[1\\].input_pad",        # SPI_SCLK
+    "g_vss_pads\\[0\\].vss_pad",        # VSS
+    "g_vdd_pads\\[0\\].vdd_pad",        # VDD
+    "g_iovss_pads\\[0\\].iovss_pad",    # IOVSS
+    "g_iovdd_pads\\[0\\].iovdd_pad",    # IOVDD
+    "g_inputs\\[0\\].input_pad",        # CLK_AON
+    rst_n_pad,                          # RST_N
+    clk_pad                             # CLK_REF (16 MHz)
+]
+
+PAD_SOUTH: [
+    "g_inputs\\[2\\].input_pad",        # SPI_CS_N
+    "g_inputs\\[3\\].input_pad",        # SPI_MOSI
+    "g_outputs\\[0\\].output_pad",      # SPI_MISO
+    "g_inputs\\[4\\].input_pad",        # EXT_TAMPER_N
+    "g_outputs\\[1\\].output_pad",      # IRQ_ALARM
+    "g_outputs\\[2\\].output_pad",      # PLL_LOCK
+    "g_outputs\\[3\\].output_pad",      # TX_ACTIVE
+    "g_outputs\\[4\\].output_pad"       # DBG_CLK_DIV
+]
+
+PAD_EAST: [
+    "g_analogs\\[0\\].analog_pad",      # VSSA_RF
+    "g_analogs\\[1\\].analog_pad",      # VDDA_1V8
+    "g_analogs\\[2\\].analog_pad",      # VREG_CAP (1.2V LDO out)
+    "g_analogs\\[3\\].analog_pad",      # RF_OUT_P
+    "g_analogs\\[4\\].analog_pad",      # RF_OUT_N
+    "g_analogs\\[5\\].analog_pad",      # VSSA_SHIELD
+    "g_analogs\\[6\\].analog_pad",      # VREF_TEST
+    "g_analogs\\[7\\].analog_pad"       # SENS_AIN
+]
+
+PAD_NORTH: [
+    "g_outputs\\[5\\].output_pad",      # ANT_SW[0]
+    "g_outputs\\[6\\].output_pad",      # ANT_SW[1]
+    "g_outputs\\[7\\].output_pad",      # ANT_SW[2]
+    "g_outputs\\[8\\].output_pad",      # ANT_SW[3]
+    "g_bidirs\\[0\\].bidir_pad",        # DBG_IO[0]
+    "g_bidirs\\[1\\].bidir_pad",        # DBG_IO[1]
+    "g_bidirs\\[2\\].bidir_pad",        # DBG_IO[2]
+    "g_bidirs\\[3\\].bidir_pad"         # DBG_IO[3]
+]
+
+PAD_SPACING_MULTIPLE: 2
+
+PNR_SDC_FILE:     dir::neelshin_top.sdc
+SIGNOFF_SDC_FILE: dir::neelshin_top.sdc
+FALLBACK_SDC:     dir::neelshin_top.sdc
+
+VDD_NETS: ["VDD"]
+GND_NETS: ["VSS"]
+VERILOG_POWER_DEFINE: "USE_POWER_PINS"
+
+CLOCK_PORT: clk_PAD
+CLOCK_NET:  clk_pad/p2c
+CLOCK_PERIOD: 62.5  # 16 MHz reference clock
+
+FP_SIZING: absolute
+DIE_AREA:  [0, 0, 1600, 1600]
+CORE_AREA: [345, 345, 1255, 1255]
+
+PL_TARGET_DENSITY_PCT: 10
+GRT_ALLOW_CONGESTION:  true
+
+PAD_BONDPAD_NAME: sg13g2_ip__bondpad_70x70
+EXTRA_GDS:
+  - dir::../../ip/sg13g2_ip__bondpad_70x70/final/gds/sg13g2_ip__bondpad_70x70.gds
+EXTRA_LEFS:
+  - dir::../../ip/sg13g2_ip__bondpad_70x70/final/lef/sg13g2_ip__bondpad_70x70.lef
+
+IGNORE_DISCONNECTED_MODULES:
+  - sg13g2_ip__bondpad_70x70
+  - sg13g2_ip__jku
+  - sg13g2_ip__jku_names
+  - neelshin_rf_tx_top
+
+PDN_CORE_RING: True
+PDN_CORE_RING_VWIDTH: 15
+PDN_CORE_RING_HWIDTH: 15
+PDN_CORE_RING_VSPACING: 5
+PDN_CORE_RING_HSPACING: 5
+PDN_CORE_RING_CONNECT_TO_PADS: True
+PDN_ENABLE_PINS: False
+PDN_CFG: dir::pdn_cfg.tcl
+MAGIC_EXT_UNIQUE: notopports
+
+PDN_MACRO_CONNECTIONS:
+  - "i_neelshin_core.i_sram_puf VDD VSS VDDARRAY! VSS!"
+  - "i_neelshin_core.i_sram_puf VDD VSS VDD! VSS!"
+
+PAD_LEFS:           dir::../../ip/sg13g2_io_custom/lef/sg13g2_io.lef
+PAD_VERILOG_MODELS: dir::../../ip/sg13g2_io_custom/verilog/sg13g2_io.v
+PAD_SPICE_MODELS:
+  - dir::../../ip/sg13g2_io_custom/spice/sg13g2_io_lvs.spice
+EXTRA_SPICE_MODELS:
+  - dir::../../macros/neelshin_rf_tx/final/spice/neelshin_rf_tx_top_bb.spice
+
+PL_RESIZER_HOLD_SLACK_MARGIN: 0.5
+
+
+CELL_LIBS:
+  "*_fast_1p32V_m40C":
+    - pdk_dir::libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_fast_1p32V_m40C.lib.gz
+  "*_slow_1p08V_125C":
+    - pdk_dir::libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_slow_1p08V_125C.lib.gz
+  "*_typ_1p20V_25C":
+    - pdk_dir::libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib.gz
+
+PAD_LIBS:
+  "*_fast_1p32V_m40C":
+    - dir::../../ip/sg13g2_io_custom/lib/sg13g2_io_fast_1p32V_3p6V_m40C.lib
+  "*_slow_1p08V_125C":
+    - dir::../../ip/sg13g2_io_custom/lib/sg13g2_io_slow_1p08V_3p0V_125C.lib
+  "*_typ_1p20V_25C":
+    - dir::../../ip/sg13g2_io_custom/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib
+
+STA_CORNERS:
+  - nom_fast_1p32V_m40C
+  - nom_slow_1p08V_125C
+  - nom_typ_1p20V_25C
+DEFAULT_CORNER: nom_typ_1p20V_25C
+
+NON_DEFAULT_RULES:
+  NDR_analog:
+    width:   [Metal1, "0.5", Metal2, "0.5", Metal3, "0.5", Metal4, "0.5", Metal5, "0.5"]
+    spacing: [Metal1, "0.5", Metal2, "0.5", Metal3, "0.5", Metal4, "0.5", Metal5, "0.5"]
+    via:     ["Via1_DC1B", "Via2_DC1B", "Via3_DC1B", "Via4_DC1B"]
+
+DRT_ASSIGN_NDR:
+  "^.*PADRES.*$":  NDR_analog
+  "^.*PADBARE.*$": NDR_analog
+
+RSZ_DONT_TOUCH_LIST:
+  - "analog_PADBARE[0]"
+  - "analog_PADBARE[1]"
+  - "analog_PADBARE[2]"
+  - "analog_PADBARE[3]"
+  - "analog_PADBARE[4]"
+  - "analog_PADRES[6]"
+  - "analog_PADRES[7]"
+
+MACROS:
+  neelshin_dig_top:
+    gds:
+      - dir::../../macros/neelshin_dig/flow/final/gds/neelshin_dig_top.gds
+    lef:
+      - dir::../../macros/neelshin_dig/flow/final/lef/neelshin_dig_top.lef
+    pnl:
+      - dir::../../macros/neelshin_dig/flow/final/pnl/neelshin_dig_top.pnl.v
+    nl:
+      - dir::../../macros/neelshin_dig/flow/final/nl/neelshin_dig_top.nl.v
+    spef:
+      nom_*: dir::../../macros/neelshin_dig/flow/final/spef/nom/neelshin_dig_top.nom.spef
+    lib:
+      nom_fast_1p32V_m40C: dir::../../macros/neelshin_dig/flow/final/lib/nom_fast_1p32V_m40C/neelshin_dig_top__nom_fast_1p32V_m40C.lib
+      nom_slow_1p08V_125C: dir::../../macros/neelshin_dig/flow/final/lib/nom_slow_1p08V_125C/neelshin_dig_top__nom_slow_1p08V_125C.lib
+      nom_typ_1p20V_25C:   dir::../../macros/neelshin_dig/flow/final/lib/nom_typ_1p20V_25C/neelshin_dig_top__nom_typ_1p20V_25C.lib
+    instances:
+      i_neelshin_core.i_neelshin_dig:
+        location: [355.20, 540.54]
+        orientation: N
+
+  RM_IHPSG13_1P_64x16_c2:
+    gds:
+      - pdk_dir::libs.ref/sg13g2_sram/gds/RM_IHPSG13_1P_64x16_c2.gds
+    lef:
+      - pdk_dir::libs.ref/sg13g2_sram/lef/RM_IHPSG13_1P_64x16_c2.lef
+    vh:
+      - pdk_dir::libs.ref/sg13g2_sram/verilog/RM_IHPSG13_1P_64x16_c2.v
+      - pdk_dir::libs.ref/sg13g2_sram/verilog/RM_IHPSG13_1P_core_behavioral.v
+    lib:
+      "*_fast_1p32V_m40C":
+        - pdk_dir::libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_64x16_c2_fast_1p32V_m55C.lib.gz
+      "*_slow_1p08V_125C":
+        - pdk_dir::libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_64x16_c2_slow_1p08V_125C.lib.gz
+      "*_typ_1p20V_25C":
+        - pdk_dir::libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_64x16_c2_typ_1p20V_25C.lib.gz
+    instances:
+      i_neelshin_core.i_sram_puf:
+        location: [355.20, 393.12]
+        orientation: N
+
+  neelshin_ams_top:
+    gds:
+      - dir::../../macros/neelshin_ams/layout/neelshin_ams_top.gds
+    lef:
+      - dir::../../macros/neelshin_ams/layout/neelshin_ams_top.lef
+    vh:
+      - dir::../../macros/neelshin_ams/rtl/neelshin_ams_top_bb.v
+    lib:
+      "*":
+        - dir::../../macros/neelshin_ams/layout/neelshin_ams_top.lib
+    instances:
+      i_neelshin_core.i_ams:
+        location: [602.40, 362.88]
+        orientation: N
+
+  neelshin_rf_tx_top:
+    gds:
+      - dir::../../macros/neelshin_rf_tx/final/gds/neelshin_rf_tx_top.gds
+    lef:
+      - dir::../../macros/neelshin_rf_tx/final/lef/neelshin_rf_tx_top.lef
+    vh:
+      - dir::../../macros/neelshin_rf_tx/final/vh/neelshin_rf_tx_top.vh
+    lib:
+      "*":
+        - dir::../../macros/neelshin_rf_tx/final/lib/neelshin_rf_tx_top.lib
+    instances:
+      i_neelshin_core.i_rf_tx:
+        location: [852.48, 453.60]
+        orientation: N
+
+  sg13g2_ip__jku:
+    gds:
+      - dir::../../ip/sg13g2_ip__jku/final/gds/sg13g2_ip__jku.gds
+    lef:
+      - dir::../../ip/sg13g2_ip__jku/final/lef/sg13g2_ip__jku.lef
+    vh:
+      - dir::../../ip/sg13g2_ip__jku/final/vh/sg13g2_ip__jku.vh
+    lib:
+      "*":
+        - dir::../../ip/sg13g2_ip__jku/final/lib/sg13g2_ip__jku.lib
+    instances:
+      jku_logo:
+        location: ["expr::$DIE_AREA[0] + 36.4 + 20.4", "expr::$DIE_AREA[3] - 36.4 - 120.4"]
+        orientation: N
+
+  sg13g2_ip__jku_names:
+    gds:
+      - dir::../../ip/sg13g2_ip__jku_names/final/gds/sg13g2_ip__jku_names.gds
+    lef:
+      - dir::../../ip/sg13g2_ip__jku_names/final/lef/sg13g2_ip__jku_names.lef
+    vh:
+      - dir::../../ip/sg13g2_ip__jku_names/final/vh/sg13g2_ip__jku_names.vh
+    lib:
+      "*":
+        - dir::../../ip/sg13g2_ip__jku_names/final/lib/sg13g2_ip__jku_names.lib
+    instances:
+      jku_names:
+        location: ["expr::$DIE_AREA[2] - 36.4 - 120.4", "expr::$DIE_AREA[3] - 36.4 - 120.4"]
+        orientation: N
+
+MAGIC_GDS_FLATGLOB:
+  - "lvsres_*"
+  - "VIA_M1_*"
+  - "VIA_M2_*"
+  - "*_CELL_CORNER"
+  - "RSC_*"
+  - "*_CELL_SUB"
